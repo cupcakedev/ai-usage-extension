@@ -16,7 +16,9 @@ badge.
   exposed by the provider.
 - **Toolbar badge** showing your highest current usage at a glance.
 - **On-page overlay** on `claude.ai` — a collapsible capsule rendered in a Shadow DOM,
-  so it never clashes with the host page's styles.
+  so it never clashes with the host page's styles. Drag the side tab to move it along
+  the right edge, or drag the expanded card's header to place it anywhere; the position
+  is remembered per site, and double-clicking the header resets it.
 - **Configurable refresh**: automatic updates every 5 minutes by default, with a
   custom interval from 1 minute to 24 hours, or manual updates only via **Refresh**.
 - **Limit display**: show the used percentage (13%) or remaining percentage

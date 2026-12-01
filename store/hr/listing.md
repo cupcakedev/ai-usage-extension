@@ -1,31 +1,22 @@
-AI Usage Tracker: Kvota i ograničenja za Claudea, Codex je proširenje preglednika za ljude koji žele jasnije, predvidljivije iskustvo AI pomoćnika. Pratite ograničenja poruka, pregledajte odbrojavanja u stvarnom vremenu i prikažite nenametljive mjerače upotrebe izravno na stranicama pružatelja tako da se možete usredotočiti na svoj posao bez iznenadnih ograničenja.
+Prije duljeg rada s alatima Claude Code ili Codex otvorite proširenje u Chromeu. Ako vaš plan prikazuje oba limita, možete usporediti preostalu kvotu za sesiju s onom za cijeli tjedan. Svaka ima zasebno odbrojavanje do obnove.
 
-Bez obzira koristite li Claude i ChatGPT za kodiranje, pisanje, istraživanje ili dubinsko rješavanje problema, AI Usage Tracker pomaže u smanjenju trenja pri pogađanju graničnih blokova i daje vam izravnu kontrolu nad načinom na koji se prati vaš kapacitet. Vi birate gdje će se preklapanje pojaviti i kako ćete pratiti svoja ograničenja.
+Kako provjeriti koliko mi je ostalo u alatu Claude Code?
 
-AI Usage Tracker također podržava Kimi, MiniMax, Cursor i Xiaomi MiMo. Ovisno o podacima o računu svakog davatelja usluga, može prikazati pojedinosti o sesiji, tjedniku, planu, modelu, stanju i vremenu ponovnog postavljanja. Nije potreban API ključ ili zasebna prijava: proširenje čita samo iz već autentificiranih sesija pružatelja usluga preglednika.
+Prijavite se na claude.ai istim računom kojim se koristite za programiranje. Razgovori i Claude Code troše zajedničku kvotu pretplate. Može vam ostati 80 % kvote sesije i samo 10 % kvote za cijeli tjedan. Prije duljeg zadatka provjerite oba odbrojavanja. Uključite prikaz po modelima da biste vidjeli zasebna ograničenja za Sonnet ili Opus kada ih vaš račun prikazuje.
 
-Ključne karakteristike:
+Kada se obnavlja limit za Codex?
 
-- Praćenje ograničenja u stvarnom vremenu za Claude (claude.ai) i ChatGPT/Codex (chatgpt.com)
-- Značka na alatnoj traci koja prikazuje vaš najveći trenutačni postotak korištenja
-- Kontekstualni slojevi na stranici postavljeni odmah pored unosa za chat
-- Widget kapsule koji se može sklopiti u Shadow DOM-u za sprječavanje sukoba stilova host stranice
-- Praćenje kapaciteta na temelju sesije (5 sati) i tjedno (7 dana).
-- Odbrojavanja uživo koja točno pokazuju kada će se vaša ograničenja resetirati
-- Gumb za osvježavanje na zahtjev i automatska pozadinska sinkronizacija svakih 5 minuta
-- 100% privatno: čita izravno iz vaših vlastitih provjerenih sesija preglednika
+Otvorite karticu Codex dok ste prijavljeni u ChatGPT. Uz svako dostupno razdoblje vidljivo je vrijeme do obnove. Ako imate kredite za poništavanje limita, prikazuje se i njihov preostali broj. Detaljan prikaz može sadržavati dodatne limite za pojedine funkcije ili modele. Za ikonu na alatnoj traci odaberite sesiju ili tjedan.
 
-Zašto korisnici odabiru AI Usage Tracker:
-- Brzo, automatizirano ispitivanje korištenja bez ponovnog ručnog učitavanja stranice
-- Čišće korisničko sučelje koje se besprijekorno integrira s AI chat sučeljima
-- Bolji tempo za teške sesije kodiranja, učenja ili pisanja
-- Sigurno po dizajnu bez vanjskih poslužitelja, praćenja i telemetrije
-- Jednostavne kontrole na bočnoj ploči s opcijama brzog uključivanja/isključivanja
+- Ikona na alatnoj traci — Koristi najveći trenutni postotak među prikazanim karticama.
+- claude.ai / chatgpt.com — Prikaži sklopivu kapsulu potrošnje pokraj polja za poruku.
+- Prikažite koliko je svakog ograničenja iskorišteno ili preostalo.
+- Odaberite automatsko ili ručno osvježavanje.
 
-Izvrstan za:
-- Programeri i napredni korisnici koji koriste Claude Code ili ChatGPT ograničenja
-- Pretplatnici Plus, Pro i Team plana koji žele jasno pročitati svoje kvote
-- Profesionalci i studenti koji žele izbjeći ometanje dubinskog tijeka rada
-- Svatko umoran od udaranja "dosegli ste svoj limit" bez prethodnog upozorenja
+Prijavite se na claude.ai ili, za Codex, u ChatGPT. U istom prozoru provjerite potrošnju plana Cursor, kvote za Kimi Code i MiniMax, saldo Xiaomi MiMo te limite planova GLM i Qwen Coding Plan. Mjesečnu kvotu za OpenCode Go možete vidjeti kad dodate API ključ iz konzole usluge.
+
+U Cursoru možete pratiti potrošnju tijekom obračunskog razdoblja. Ako plan nudi te podatke, odvojeno ćete vidjeti osobnu potrošnju, zajedničku kvotu tima i korištenje na zahtjev. U OpenCode Go uz mjesečnu kvotu možete provjeriti i proračune te stanje unaprijed plaćenih sredstava.
+
+Dva stupca korisna su za usporedbu Cursora i Codexa, dok jedan daje više prostora za pregled proračuna u OpenCode Go. Interval osvježavanja možete postaviti od jedne minute do 24 sata ili osvježiti ručno prije sljedećeg zadatka. Zadnje očitane vrijednosti ostaju spremljene u pregledniku.
 
 Izvorni kod: https://github.com/cupcakedev/ai-usage-extension

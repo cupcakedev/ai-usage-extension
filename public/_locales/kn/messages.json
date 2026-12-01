@@ -1,12 +1,12 @@
 {
   "appName": {
-    "message": "AI Usage Tracker: Claude ಮತ್ತು Codex ಮಿತಿಗಳು"
+    "message": "AI Usage Tracker: Claude Code ಮತ್ತು Codex ಮಿತಿಗಳು"
   },
   "appShortName": {
     "message": "AI Usage Tracker"
   },
   "appDescription": {
-    "message": "Claude ಮತ್ತು ChatGPT (Codex) ಸೆಷನ್ ಹಾಗೂ ವಾರದ ಮಿತಿಗಳನ್ನು ಪಾಪ್‌ಅಪ್ ಮತ್ತು ಪುಟದ ಓವರ್‌ಲೇಯಲ್ಲಿ ನೋಡಿ."
+    "message": "Claude ಬಳಕೆಯ 5 ಗಂಟೆಯ ಮತ್ತು ವಾರದ ಮಿತಿಗಳನ್ನು ನೋಡಿ. ChatGPT ಖಾತೆಯ Codex ಕೋಟಾ ಎಷ್ಟು ಉಳಿದಿದೆ, ಅದು ಯಾವಾಗ ಮರುಹೊಂದಲಿದೆ ಎಂದು ತಿಳಿಯಿರಿ."
   },
   "popupTitle": {
     "message": "ಬಳಕೆ"

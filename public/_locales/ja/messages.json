@@ -1,12 +1,12 @@
 {
   "appName": {
-    "message": "AI Usage Tracker: Claude と Codex の上限"
+    "message": "AI Usage Tracker: Claude Code と Codex の上限"
   },
   "appShortName": {
     "message": "AI Usage Tracker"
   },
   "appDescription": {
-    "message": "Claude と ChatGPT (Codex) のセッション・週間上限をポップアップ、バッジ、オーバーレイで確認。プライバシー重視、設定不要。"
+    "message": "Claude の5時間・週間の利用上限と、ChatGPT アカウントの Codex 利用枠を確認。残り何％か、リセットまであと何時間かが Chrome で分かります。"
   },
   "popupTitle": {
     "message": "使用状況"

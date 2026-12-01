@@ -1,12 +1,12 @@
 {
   "appName": {
-    "message": "AI Usage Tracker: Claude un Codex limiti"
+    "message": "AI Usage Tracker: Claude Code un Codex limiti"
   },
   "appShortName": {
     "message": "AI Usage Tracker"
   },
   "appDescription": {
-    "message": "Sekojiet Claude un ChatGPT (Codex) sesijas un nedēļas limitiem uznirstošajā logā un lapas pārklājumā."
+    "message": "Skatiet, cik atlicis no Claude un ar ChatGPT saistītā Codex piecu stundu un nedēļas kvotas un kad katra kvota atjaunosies."
   },
   "popupTitle": {
     "message": "Patēriņš"

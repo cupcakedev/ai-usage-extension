@@ -1,31 +1,22 @@
-Penjejak Penggunaan AI: Kuota & Had untuk Claude, Codex ialah sambungan penyemak imbas untuk orang yang mahukan pengalaman pembantu AI yang lebih jelas dan boleh diramal. Jejaki had mesej anda, lihat kira detik masa nyata dan paparkan meter penggunaan yang tidak mengganggu terus pada halaman pembekal supaya anda boleh fokus pada kerja anda tanpa mencapai had mengejut.
+Sebelum memulakan tugas panjang dengan Claude Code atau Codex, buka sambungan pada bar alat Chrome. Jika pelan anda menyediakan kedua-dua angka, baki kuota sesi dan baki kuota mingguan dipaparkan bersebelahan. Kiraan detik menunjukkan bila setiap kuota akan diperbaharui.
 
-Sama ada anda menggunakan Claude dan ChatGPT untuk pengekodan, penulisan, penyelidikan atau penyelesaian masalah yang mendalam, Penjejak Penggunaan AI membantu mengurangkan geseran memukul blok had dan memberi anda kawalan langsung ke atas cara kapasiti anda dipantau. Anda memilih tempat tindanan muncul dan cara anda menjejaki had anda.
+Bagaimanakah saya boleh menyemak baki kuota Claude Code?
 
-Penjejak Penggunaan AI juga menyokong Kimi, MiniMax, Kursor dan Xiaomi MiMo. Bergantung pada data akaun setiap pembekal, ia boleh memaparkan butiran sesi, mingguan, pelan, model, baki dan masa tetapan semula. Tiada kunci API atau log masuk berasingan diperlukan: sambungan hanya dibaca daripada sesi penyedia penyemak imbas yang telah disahkan.
+Log masuk ke claude.ai dengan akaun yang anda gunakan untuk menulis kod. Perbualan dan Claude Code menggunakan kuota langganan yang sama. Sebagai contoh, kuota sesi mungkin masih berbaki 80% walaupun kuota minggu itu tinggal 10%. Semak kedua-dua kiraan detik sebelum tugas yang panjang. Hidupkan pecahan mengikut model untuk melihat had Sonnet atau Opus jika disediakan dalam pelan anda.
 
-ciri utama:
+Bilakah had Codex saya akan ditetapkan semula?
 
-- Penjejakan had masa nyata untuk Claude (claude.ai) dan ChatGPT/Codex (chatgpt.com)
-- Sekilas pandang lencana bar alat menunjukkan peratusan penggunaan semasa tertinggi anda
-- Tindanan pada halaman kontekstual diletakkan betul-betul di sebelah input sembang
-- Widget kapsul boleh lipat dalam Shadow DOM untuk mengelakkan pertembungan gaya halaman hos
-- Pemantauan kapasiti berasaskan sesi (5 jam) dan mingguan (7 hari).
-- Kira detik langsung menunjukkan dengan tepat bila had anda akan ditetapkan semula
-- Butang muat semula atas permintaan dan penyegerakan latar belakang automatik setiap 5 minit
-- 100% peribadi: membaca terus daripada sesi penyemak imbas anda yang disahkan
+Buka kad Codex selepas log masuk ke ChatGPT. Setiap tempoh disertakan dengan masa yang berbaki sebelum kuota diperbaharui. Jika akaun mempunyai kredit untuk menetapkan semula had, bilangannya juga dipaparkan. Paparan terperinci boleh menunjukkan had tambahan bagi model atau ciri tertentu. Pilih sesi semasa atau minggu untuk ikon bar alat.
 
-Sebab pengguna memilih Penjejak Penggunaan AI:
-- Tinjauan penggunaan yang pantas dan automatik tanpa memuat semula halaman manual
-- UI yang lebih bersih yang disepadukan dengan lancar dengan antara muka sembang AI
-- Langkah yang lebih baik untuk sesi pengekodan, pembelajaran atau penulisan yang berat
-- Selamat dengan reka bentuk tanpa pelayan luaran, tiada penjejakan dan tiada telemetri
-- Kawalan panel sisi ringkas dengan pilihan dayakan/lumpuhkan pantas
+- Ikon bar alat — Gunakan peratusan semasa tertinggi antara kad yang dipaparkan.
+- claude.ai / chatgpt.com — Tunjukkan kapsul penggunaan boleh lipat di sebelah kotak mesej.
+- Tunjukkan berapa banyak setiap had yang telah digunakan atau berbaki.
+- Pilih kemas kini automatik atau manual.
 
-Bagus untuk:
-- Pembangun dan pengguna kuasa yang menggunakan Claude Code atau ChatGPT mengehadkan dengan banyaknya
-- Pelanggan rancangan Tambahan, Pro dan Pasukan yang mahukan bacaan yang jelas pada kuota mereka
-- Profesional dan pelajar yang ingin mengelak daripada mengganggu aliran kerja mereka yang mendalam
-- Sesiapa sahaja yang bosan memukul "anda telah mencapai had anda" tanpa amaran terlebih dahulu
+Log masuk ke claude.ai untuk melihat penggunaan Claude atau ke ChatGPT untuk Codex. Dalam tetingkap yang sama, semak penggunaan pelan Cursor, kuota Kimi Code dan MiniMax, baki Xiaomi MiMo serta had pelan pengekodan GLM dan Qwen. Untuk melihat kuota bulanan OpenCode Go, tambahkan kunci API daripada konsol perkhidmatan itu.
+
+Bagi Cursor, anda boleh menyemak penggunaan dalam kitaran bil. Jika pelan memberikan pecahan, penggunaan peribadi, kuota bersama pasukan dan penggunaan atas permintaan dipaparkan secara berasingan. Bagi OpenCode Go, anda juga boleh menyemak belanjawan dan baki prabayar bersama kuota bulanan.
+
+Susunan dua lajur memudahkan perbandingan antara Cursor dengan Codex. Satu lajur memberi lebih ruang untuk butiran belanjawan OpenCode Go. Tetapkan selang kemas kini antara satu minit hingga 24 jam atau muat semula secara manual sebelum tugas seterusnya. Bacaan terakhir disimpan dalam pelayar.
 
 Kod sumber: https://github.com/cupcakedev/ai-usage-extension

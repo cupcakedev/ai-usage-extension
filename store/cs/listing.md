@@ -1,31 +1,22 @@
-AI Usage Tracker: Quota & Limits for Claude, Codex je rozšíření prohlížeče pro lidi, kteří chtějí jasnější a předvídatelnější asistent AI. Sledujte své limity zpráv, zobrazujte odpočítávání v reálném čase a zobrazujte nenápadné měřiče využití přímo na stránkách poskytovatele, abyste se mohli soustředit na svou práci, aniž byste narazili na náhlé limity.
+Před delší prací s Claude Code nebo Codexem otevřete rozšíření v Chromu. Pokud váš tarif uvádí oba limity, uvidíte vedle sebe zbývající podíl pro aktuální relaci a pro celý týden. Odpočet ukazuje, kdy se každý limit obnoví.
 
-Ať už používáte Claude a ChatGPT pro kódování, psaní, výzkum nebo hluboké řešení problémů, AI Usage Tracker pomáhá snižovat tření při narážení na limitní bloky a poskytuje vám přímou kontrolu nad tím, jak je monitorována vaše kapacita. Sami si zvolíte, kde se překryvná vrstva zobrazí a jak budete sledovat své limity.
+Jak zjistím, kolik mi zbývá v Claude Code?
 
-AI Usage Tracker také podporuje Kimi, MiniMax, Cursor a Xiaomi MiMo. V závislosti na údajích o účtu každého poskytovatele může zobrazit podrobnosti o relaci, týdnu, plánu, modelu, zůstatku a resetu. Není vyžadován žádný klíč API ani samostatné přihlášení: rozšíření čte pouze z již ověřených relací poskytovatele prohlížeče.
+Přihlaste se na claude.ai účtem, se kterým programujete. Chat i Claude Code čerpají ze stejné kvóty předplatného. Z relace může zbývat ještě 80 %, i když z celého týdne už jen 10 %. Před delší úlohou proto zkontrolujte oba odpočty. Zapnutím přehledu podle modelů uvidíte samostatné limity pro Sonnet nebo Opus, pokud je účet uvádí.
 
-Klíčové vlastnosti:
+Kdy se mi obnoví limit Codexu?
 
-- Sledování limitů v reálném čase pro Claude (claude.ai) a ChatGPT/Codex (chatgpt.com)
-- Na první pohled odznak na panelu nástrojů zobrazující nejvyšší procento aktuálního využití
-- Kontextové překryvy na stránce umístěné hned vedle vstupů do chatu
-- Skládací widget kapsle v Shadow DOM, aby se zabránilo kolizím stylu hostitelské stránky
-- Monitorování kapacity založené na relacích (5 hodin) a týdenní (7 dní).
-- Živé odpočítávání, které přesně ukazuje, kdy se vaše limity resetují
-- Tlačítko aktualizace na vyžádání a automatická synchronizace na pozadí každých 5 minut
-- 100% soukromé: čte přímo z vašich vlastních ověřených relací prohlížeče
+Otevřete kartu Codex po přihlášení do ChatGPT. U každého dostupného období najdete čas do obnovení. Jestliže účet nabízí kredity k resetování limitu, zobrazí se také jejich počet. Podrobný přehled může obsahovat další omezení pro jednotlivé modely nebo funkce. Pro ikonu na liště si můžete zvolit relaci nebo týden.
 
-Proč uživatelé volí AI Usage Tracker:
-- Rychlé, automatizované dotazování použití bez ručního opětovného načítání stránky
-- Čistší uživatelské rozhraní, které se hladce integruje s chatovacími rozhraními AI
-- Lepší tempo při náročném programování, učení nebo psaní
-- Bezpečný design bez externích serverů, bez sledování a bez telemetrie
-- Jednoduché ovládací prvky na bočním panelu s možnostmi rychlého zapnutí/vypnutí
+- Ikona na liště — Použít nejvyšší aktuální procento mezi zobrazenými kartami.
+- claude.ai / chatgpt.com — Zobrazit sbalitelnou kapsli s využitím vedle pole zprávy.
+- Zobrazte, kolik z každého limitu je využito nebo zbývá.
+- Vyberte automatické nebo ruční obnovení.
 
-Skvělé pro:
-- Vývojáři a pokročilí uživatelé, kteří silně používají Claude Code nebo ChatGPT limity
-- Předplatitelé plánů Plus, Pro a Team, kteří chtějí mít přehled o svých kvótách
-- Profesionálové a studenti, kteří se chtějí vyhnout přerušení své hluboké práce
-- Koho nebaví bít „dosáhli jste svého limitu“ bez předchozího varování
+Přihlaste se na claude.ai nebo pro Codex do ChatGPT. Ve stejném okně zkontrolujete čerpání tarifu Cursor, kvóty Kimi Code a MiniMax, zůstatek Xiaomi MiMo i limity plánů GLM a Qwen Coding Plan. Pro zobrazení měsíční kvóty OpenCode Go přidejte klíč API z konzole služby.
+
+V Cursoru můžete sledovat čerpání v průběhu fakturačního období. Pokud tarif poskytuje podrobnosti, uvidíte zvlášť osobní spotřebu, společnou kvótu týmu a využití na vyžádání. V OpenCode Go najdete vedle měsíčního limitu i dostupné rozpočty a předplacený zůstatek.
+
+Dva sloupce usnadní srovnání například Cursoru a Codexu. Jeden sloupec poskytne více místa rozpočtům OpenCode Go. Interval aktualizace lze nastavit od jedné minuty do 24 hodin. V ručním režimu zůstávají poslední hodnoty v prohlížeči a před další úlohou si vyžádáte nové.
 
 Zdrojový kód: https://github.com/cupcakedev/ai-usage-extension

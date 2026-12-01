@@ -1,12 +1,12 @@
 {
   "appName": {
-    "message": "AI Usage Tracker: limites do Claude e Codex"
+    "message": "AI Usage Tracker: limites do Claude Code e Codex"
   },
   "appShortName": {
     "message": "AI Usage Tracker"
   },
   "appDescription": {
-    "message": "Acompanhe os limites de sessão e semanais do Claude e do ChatGPT (Codex) numa janela e numa camada na página."
+    "message": "Consulte a quota disponível no Claude e no Codex através do ChatGPT. Veja os limites de 5 horas e semanais e quando são repostos."
   },
   "popupTitle": {
     "message": "Utilização"

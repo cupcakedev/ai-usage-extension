@@ -1,31 +1,22 @@
-AI Usage Tracker: Quota & Limits för Claude, Codex är ett webbläsartillägg för personer som vill ha en tydligare, mer förutsägbar AI-assistentupplevelse. Spåra dina meddelandegränser, se nedräkningar i realtid och visa diskreta användningsmätare direkt på leverantörens sidor så att du kan fokusera på ditt arbete utan att plötsliga gränser.
+Öppna tillägget i Chrome innan du börjar ett längre pass med Claude Code eller Codex. Om ditt abonnemang visar båda gränserna kan du jämföra det som återstår av sessionen med veckans kvot. En nedräkning visar när varje kvot fylls på igen.
 
-Oavsett om du använder Claude och ChatGPT för kodning, skrivning, forskning eller djupgående problemlösning, hjälper AI Usage Tracker att minska friktionen för att träffa gränsblock och ger dig direkt kontroll över hur din kapacitet övervakas. Du väljer var överlägget ska visas och hur du spårar dina gränser.
+Hur mycket har jag kvar i Claude Code?
 
-AI Usage Tracker stöder också Kimi, MiniMax, Cursor och Xiaomi MiMo. Beroende på varje leverantörs kontodata kan den visa sessions-, vecko-, plan-, modell-, saldo- och återställningstidsdetaljer. Ingen API-nyckel eller separat inloggning krävs: tillägget läser endast från webbläsarens redan autentiserade leverantörssessioner.
+Logga in på claude.ai med kontot du använder för att koda. Chatten och Claude Code delar på abonnemangets utrymme. Du kan ha 80 % kvar av sessionen men bara 10 % av veckans kvot. Titta på båda nedräkningarna innan du påbörjar ett längre jobb. Slå på uppdelningen per modell för att se separata gränser för Sonnet eller Opus när kontot rapporterar dem.
 
-Nyckelfunktioner:
+När återställs min Codex-gräns?
 
-- Spårning av realtidsgränser för Claude (claude.ai) och ChatGPT/Codex (chatgpt.com)
-- Ett kort verktygsfältsmärke som visar din högsta nuvarande användningsprocent
-- Kontextuella överlägg på sidan placerade precis bredvid chattingångar
-- Hopfällbar kapselwidget i Shadow DOM för att förhindra värdsidestilkrockar
-- Sessionsbaserad (5 timmar) och veckovis (7 dagar) kapacitetsövervakning
-- Livenedräkningar som visar exakt när dina gränser återställs
-- On-demand uppdateringsknapp och automatisk bakgrundssynkronisering var 5:e minut
-- 100 % privat: läser direkt från dina egna autentiserade webbläsarsessioner
+Öppna Codex-kortet när du är inloggad på ChatGPT. Varje tillgänglig period har en egen nedräkning. Om det finns krediter för att återställa gränsen visas även hur många som återstår. Detaljvyn kan visa ytterligare gränser för enskilda modeller eller funktioner. Välj sessionen eller veckan som underlag för ikonen i verktygsfältet.
 
-Varför användare väljer AI Usage Tracker:
-- Snabb, automatiserad användningsundersökning utan manuell omladdning av sidan
-- Renare gränssnitt som integreras sömlöst med AI-chattgränssnitt
-- Bättre tempo för tunga kodnings-, inlärnings- eller skrivsessioner
-- Säker design utan externa servrar, ingen spårning och ingen telemetri
-- Enkla sidopanelskontroller med snabba aktivera/inaktivera alternativ
+- Verktygsfältsikon — Använd den högsta aktuella procenten bland visade kort.
+- claude.ai / chatgpt.com — Visa den hopfällbara användningskapseln bredvid meddelandefältet.
+- Visa hur mycket av varje gräns som har använts eller återstår.
+- Välj automatisk eller manuell uppdatering.
 
-Perfekt för:
-- Utvecklare och avancerade användare som använder Claude Code eller ChatGPT begränsar kraftigt
-- Plus-, Pro- och Team-abonnenter som vill ha en tydlig läsning om sina kvoter
-– Proffs och studenter som vill undvika att störa deras djupa arbetsflöde
-- Alla som är trötta på att slå "du har nått din gräns" utan föregående varning
+Logga in på claude.ai eller på ChatGPT för Codex. I samma fönster kan du se förbrukningen i Cursor, kvoterna för Kimi Code och MiniMax, saldot i Xiaomi MiMo och gränserna för GLM och Qwen Coding Plan. Lägg till din API-nyckel från konsolen för att se månadskvoten i OpenCode Go.
+
+För Cursor kan du se förbrukningen under faktureringsperioden. Om abonnemanget redovisar personlig användning, teamets gemensamma kvot och användning på begäran separat kan du även se dem var för sig. För OpenCode Go kan du läsa av budgetar och förbetalt saldo tillsammans med månadskvoten.
+
+Använd två kolumner för att jämföra exempelvis Cursor och Codex. En kolumn ger mer utrymme åt budgetar i OpenCode Go. Välj uppdateringsintervall från en minut till 24 timmar eller uppdatera manuellt inför nästa uppgift. De senaste värdena sparas i webbläsaren.
 
 Källkod: https://github.com/cupcakedev/ai-usage-extension

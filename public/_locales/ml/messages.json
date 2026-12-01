@@ -1,12 +1,12 @@
 {
   "appName": {
-    "message": "AI Usage Tracker: Claude, Codex പരിധികൾ"
+    "message": "AI Usage Tracker: Claude Code, Codex പരിധികൾ"
   },
   "appShortName": {
     "message": "AI Usage Tracker"
   },
   "appDescription": {
-    "message": "Claude, ChatGPT (Codex) എന്നിവയുടെ സെഷൻ, പ്രതിവാര പരിധികൾ പോപ്പപ്പിലും പേജ് ഓവർലേയിലും കാണുക."
+    "message": "Claude ഉപയോഗത്തിന്റെ 5 മണിക്കൂർ, പ്രതിവാര പരിധികളും ChatGPT അക്കൗണ്ടിലെ Codex ക്വാട്ടയും കാണുക. എത്ര ബാക്കിയുണ്ടെന്ന് അറിയാം."
   },
   "popupTitle": {
     "message": "ഉപയോഗം"

@@ -1,12 +1,12 @@
 {
   "appName": {
-    "message": "AI Usage Tracker: limity Claude a Codex"
+    "message": "AI Usage Tracker: limity Claude Code a Codex"
   },
   "appShortName": {
     "message": "AI Usage Tracker"
   },
   "appDescription": {
-    "message": "Sledujte limity relace a týdne u Claude a ChatGPT (Codex) v popupu i v překryvu na stránce. Bez nastavování."
+    "message": "Zjistěte, kolik zbývá z pětihodinového a týdenního limitu pro Claude a pro Codex v ChatGPT. U každého vidíte čas do obnovení."
   },
   "popupTitle": {
     "message": "Využití"

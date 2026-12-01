@@ -1,31 +1,22 @@
-AI Usage Tracker: Quota & Limits for Claude, Codex is een browserextensie voor mensen die een duidelijkere, meer voorspelbare AI-assistent-ervaring willen. Houd uw berichtlimieten bij, bekijk realtime aftellingen en geef onopvallende gebruiksmeters rechtstreeks op de providerpagina's weer, zodat u zich kunt concentreren op uw werk zonder plotselinge limieten te bereiken.
+Open voor een lange taak in Claude Code of Codex het extensievenster in Chrome. Je ziet in één oogopslag wat je deze sessie en deze week nog kunt gebruiken, voor zover je abonnement die gegevens doorgeeft. Elk quotum heeft een eigen afteltimer.
 
-Of u Claude en ChatGPT nu gebruikt voor coderen, schrijven, onderzoek of diepgaande probleemoplossing, AI Usage Tracker helpt de wrijving bij het bereiken van limietblokken te verminderen en geeft u directe controle over hoe uw capaciteit wordt bewaakt. Jij kiest waar de overlay verschijnt en hoe je jouw limieten bijhoudt.
+Hoeveel ruimte heb ik nog in Claude Code?
 
-AI Usage Tracker ondersteunt ook Kimi, MiniMax, Cursor en Xiaomi MiMo. Afhankelijk van de accountgegevens van elke provider kunnen sessie-, wekelijkse, plan-, model-, balans- en resettijddetails worden weergegeven. Er is geen API-sleutel of aparte login vereist: de extensie leest alleen de reeds geverifieerde providersessies van de browser.
+Log in op claude.ai met het account waarmee je programmeert. Chat en Claude Code verbruiken hetzelfde abonnementstegoed. Er kan bijvoorbeeld nog 80% van de sessie over zijn, terwijl je voor de hele week nog maar 10% hebt. Bekijk beide timers voordat je aan een lange taak begint. Schakel de uitsplitsing per model in om aparte limieten voor Sonnet of Opus te zien als je abonnement die meldt.
 
-Belangrijkste kenmerken:
+Wanneer wordt mijn Codex-limiet vernieuwd?
 
-- Realtime limiettracking voor Claude (claude.ai) en ChatGPT/Codex (chatgpt.com)
-- In één oogopslag een werkbalkbadge die uw hoogste huidige gebruikspercentage weergeeft
-- Contextuele overlays op de pagina, direct naast chatinvoer geplaatst
-- Opvouwbare capsulewidget in Shadow DOM om botsingen met hostpaginastijlen te voorkomen
-- Sessiegebaseerde (5 uur) en wekelijkse (7 dagen) capaciteitsmonitoring
-- Live aftellingen die precies laten zien wanneer uw limieten worden gereset
-- On-demand vernieuwingsknop en automatische achtergrondsynchronisatie elke 5 minuten
-- 100% privé: leest rechtstreeks vanuit uw eigen geverifieerde browsersessies
+Open de Codex-kaart terwijl je bent ingelogd op ChatGPT. Je ziet voor elke beschikbare periode hoeveel tijd er nog over is. Als je account resetcredits heeft, staat het beschikbare aantal erbij. Bij de details kun je extra limieten per model of functie bekijken. Voor het werkbalkpictogram kies je de sessie of de week.
 
-Waarom gebruikers kiezen voor AI Usage Tracker:
-- Snelle, geautomatiseerde gebruikspeiling zonder handmatig opnieuw laden van pagina's
-- Schonere gebruikersinterface die naadloos integreert met AI-chatinterfaces
-- Beter tempo voor zware codeer-, leer- of schrijfsessies
-- Veilig door ontwerp zonder externe servers, geen tracking en geen telemetrie
-- Eenvoudige bedieningselementen op het zijpaneel met opties voor snel in-/uitschakelen
+- Werkbalkpictogram — Gebruik het hoogste actuele percentage van de getoonde kaarten.
+- claude.ai / chatgpt.com — Toon de inklapbare verbruikscapsule naast het berichtveld.
+- Toon hoeveel van elke limiet is gebruikt of resterend is.
+- Kies automatisch of handmatig vernieuwen.
 
-Geweldig voor:
-- Ontwikkelaars en ervaren gebruikers die Claude Code- of ChatGPT-limieten zwaar gebruiken
-- Abonnees van Plus-, Pro- en Team-abonnementen die duidelijk inzicht willen in hun quota
-- Professionals en studenten die hun diepe werkstroom niet willen onderbreken
-- Iedereen die het beu is om zonder voorafgaande waarschuwing te zeggen "je hebt je limiet bereikt".
+Log in op claude.ai of voor Codex op ChatGPT. In hetzelfde venster zie je het verbruik van je Cursor-abonnement, de quota van Kimi Code en MiniMax, je Xiaomi MiMo-tegoed en de limieten van de GLM- en Qwen Coding Plans. Met je API-sleutel uit de OpenCode-console bekijk je ook je maandquotum voor OpenCode Go.
+
+Bekijk bij Cursor het verbruik binnen de factuurperiode. Persoonlijk gebruik, het gedeelde teamtegoed en gebruik op aanvraag kunnen apart worden weergegeven als je abonnement die gegevens levert. Bij OpenCode Go kun je ook budgetten en je vooruitbetaalde saldo naast het maandquotum bekijken.
+
+Houd alleen de kaarten in beeld die je gebruikt. Met twee kolommen kun je Cursor en Codex naast elkaar vergelijken. Eén kolom geeft meer ruimte voor bijvoorbeeld OpenCode Go-budgetten. Stel het interval in van één minuut tot 24 uur of ververs handmatig vlak voor je volgende taak. De laatste meting blijft lokaal beschikbaar.
 
 Broncode: https://github.com/cupcakedev/ai-usage-extension

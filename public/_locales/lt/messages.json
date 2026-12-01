@@ -1,12 +1,12 @@
 {
   "appName": {
-    "message": "AI Usage Tracker: Claude ir Codex limitai"
+    "message": "AI Usage Tracker: Claude Code ir Codex limitai"
   },
   "appShortName": {
     "message": "AI Usage Tracker"
   },
   "appDescription": {
-    "message": "Stebėkite Claude ir ChatGPT (Codex) sesijos bei savaitės limitus iššokančiame lange ir puslapio perdangoje."
+    "message": "Stebėkite „Claude“ ir „Codex“ 5 valandų bei savaitės kvotų likučius ir jų atnaujinimo laiką. „Codex“ duomenys iš „ChatGPT“."
   },
   "popupTitle": {
     "message": "Naudojimas"

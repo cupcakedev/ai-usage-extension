@@ -24,8 +24,7 @@ Preview URLs: `?locale=de&shot=popup|overlay|providers|badge|privacy`,
 
 Locales: all 53 languages the Chrome Web Store supports — the same list as
 `public/_locales`, `src/promo/locale.ts` and the `LOCALES` array in
-`scripts/promo.js`. (Long-form `store/<locale>/listing.md` copy exists only for
-the ten largest markets.)
+`scripts/promo.js`. (Each locale has a matching `store/<locale>/listing.md` for the dashboard.)
 
 `ar`, `fa` and `he` render right-to-left: the copy column and the product mock
 swap sides, while the mock itself stays left-to-right, exactly as the shipped

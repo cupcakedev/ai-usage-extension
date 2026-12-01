@@ -1,12 +1,12 @@
 {
   "appName": {
-    "message": "AI Usage Tracker: giới hạn Claude và Codex"
+    "message": "AI Usage Tracker: giới hạn Claude Code và Codex"
   },
   "appShortName": {
     "message": "AI Usage Tracker"
   },
   "appDescription": {
-    "message": "Theo dõi giới hạn phiên và hằng tuần của Claude và ChatGPT (Codex) trong cửa sổ bật lên và lớp phủ trên trang."
+    "message": "Xem hạn mức 5 giờ và hằng tuần của Claude, cùng hạn mức Codex trên tài khoản ChatGPT. Biết còn bao nhiêu và khi nào được cấp lại."
   },
   "popupTitle": {
     "message": "Mức dùng"

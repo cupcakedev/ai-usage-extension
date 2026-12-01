@@ -1,12 +1,12 @@
 {
   "appName": {
-    "message": "AI Usage Tracker：Claude 與 Codex 用量上限"
+    "message": "AI Usage Tracker：Claude Code 與 Codex 用量上限"
   },
   "appShortName": {
     "message": "AI Usage Tracker"
   },
   "appDescription": {
-    "message": "在彈出視窗與頁面浮層中追蹤 Claude 和 ChatGPT（Codex）的工作階段與每週用量上限，免設定。"
+    "message": "在 Chrome 查看 Claude 的 5 小時與每週用量，以及 ChatGPT 帳戶的 Codex 剩餘額度。各項額度何時重設，倒數一目了然。"
   },
   "popupTitle": {
     "message": "使用量"

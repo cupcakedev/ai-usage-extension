@@ -1,31 +1,22 @@
-AI naudojimo stebėjimo priemonė: Claude'o kvota ir apribojimai, Codex yra naršyklės plėtinys, skirtas žmonėms, norintiems aiškesnės ir labiau nuspėjamos AI asistento patirties. Stebėkite pranešimų limitus, peržiūrėkite atgalines atskaitas realiuoju laiku ir tiesiog tiekėjo puslapiuose rodykite nepastebimus naudojimo matuoklius, kad galėtumėte sutelkti dėmesį į savo darbą nepataikydami staigių apribojimų.
+Prieš imdamiesi ilgesnės užduoties su „Claude Code“ ar „Codex“, atverkite plėtinį „Chrome“ įrankių juostoje. Jei planas pateikia abu rodiklius, greta matysite sesijos ir savaitės kvotų likučius. Laikmatis parodys, kiek liko iki kiekvienos kvotos atnaujinimo.
 
-Nesvarbu, ar naudojate „Claude“ ir „ChatGPT“ kodavimui, rašymui, tyrinėjimui ar giliam problemų sprendimui, AI naudojimo stebėjimo priemonė padeda sumažinti trintį, kai pasiekiate ribinius blokus, ir suteikia tiesioginę galimybę valdyti, kaip stebimas jūsų pajėgumas. Jūs pasirenkate, kur bus rodoma perdanga ir kaip stebėti savo ribas.
+Kaip patikrinti likusią „Claude Code“ kvotą?
 
-AI Usage Tracker taip pat palaiko Kimi, MiniMax, Cursor ir Xiaomi MiMo. Atsižvelgiant į kiekvieno teikėjo paskyros duomenis, jame gali būti pateikta sesijos, savaitės, plano, modelio, balanso ir nustatymo iš naujo laiko informacija. API rakto ar atskiro prisijungimo nereikia: plėtinys nuskaito tik iš naršyklės jau patvirtintų teikėjo seansų.
+Prisijunkite prie claude.ai paskyra, kurią naudojate programuodami. Pokalbiai ir „Claude Code“ naudoja tą pačią prenumeratos kvotą. Sesijai dar gali būti likę 80 %, o visai savaitei – vos 10 %. Prieš ilgesnę užduotį patikrinkite abu laikmačius. Įjunkite rodymą pagal modelius, jei norite matyti atskirus „Sonnet“ ar „Opus“ limitus, kai juos pateikia jūsų planas.
 
-Pagrindinės savybės:
+Kada atsinaujins „Codex“ limitas?
 
-– Claude (claude.ai) ir ChatGPT / Codex (chatgpt.com) limito stebėjimas realiuoju laiku
-- Iš pirmo žvilgsnio įrankių juostos ženklelis, rodantis didžiausią dabartinį naudojimo procentą
-- Kontekstinės puslapio perdangos, esančios šalia pokalbio įvesties
-- Sutraukiamas kapsulės valdiklis „Shadow DOM“, kad būtų išvengta pagrindinio puslapio stiliaus susidūrimų
-- Sesijų (5 valandų) ir savaitės (7 dienų) pajėgumų stebėjimas
-- Tiesioginiai atgaliniai skaičiavimai tiksliai rodo, kada jūsų limitai bus nustatyti iš naujo
-- Atnaujinimo mygtukas pagal pareikalavimą ir automatinis fono sinchronizavimas kas 5 minutes
-- 100% privatus: nuskaito tiesiai iš jūsų autentifikuotų naršyklės seansų
+Prisijungę prie „ChatGPT“ atverkite „Codex“ kortelę. Prie kiekvieno laikotarpio matysite, kiek laiko liko iki kvotos atnaujinimo. Jei paskyrai suteikta kreditų limitui nustatyti iš naujo, matysite ir jų skaičių. Išsamioje peržiūroje gali būti papildomų modelių ar funkcijų limitų. Įrankių juostos piktogramai pasirinkite sesijos arba savaitės kvotą.
 
-Kodėl vartotojai pasirenka AI naudojimo stebėjimo priemonę:
-- Greita, automatizuota naudojimo apklausa be rankinio puslapio įkėlimo iš naujo
-- Švaresnė vartotojo sąsaja, kuri sklandžiai integruojama su AI pokalbių sąsajomis
-- Geresnis tempas atliekant sunkias kodavimo, mokymosi ar rašymo sesijas
-- Saugus, be išorinių serverių, be stebėjimo ir be telemetrijos
-- Paprasti šoninio skydelio valdikliai su greitomis įjungimo / išjungimo parinktimis
+- Įrankių juostos piktograma — Naudoti didžiausią dabartinį procentą tarp rodomų kortelių.
+- claude.ai / chatgpt.com — Rodyti sutraukiamą naudojimo kapsulę šalia žinutės lauko.
+- Rodykite, kiek kiekvieno limito išnaudota arba liko.
+- Pasirinkite automatinį arba rankinį atnaujinimą.
 
-Puikiai tinka:
-– Kūrėjai ir patyrę vartotojai, naudojantys Claude Code arba ChatGPT didelius apribojimus
-- Plius, Pro ir Team planų prenumeratoriai, norintys aiškiai perskaityti savo kvotas
-- Profesionalai ir studentai, norintys nenutraukti savo gilaus darbo srauto
-- Kiekvienas, pavargęs nuo „pasiekei savo ribą“ be išankstinio įspėjimo
+Prisijunkite prie claude.ai, o norėdami matyti „Codex“ duomenis – prie „ChatGPT“. Tame pačiame lange galite tikrinti „Cursor“ plano naudojimą, „Kimi Code“ ir „MiniMax“ kvotas, „Xiaomi MiMo“ likutį bei GLM ir „Qwen Coding Plan“ ribas. Norėdami matyti „OpenCode Go“ mėnesio kvotą, pridėkite API raktą iš konsolės.
+
+„Cursor“ kortelėje galite stebėti naudojimą per atsiskaitymo laikotarpį. Jei planas pateikia šiuos duomenis, atskirai matysite asmeninį naudojimą, bendrą komandos kvotą ir naudojimą pagal poreikį. „OpenCode Go“ greta mėnesio kvotos galite patikrinti biudžetus ir iš anksto apmokėtą likutį.
+
+Dviejuose stulpeliuose patogu palyginti „Cursor“ su „Codex“, o viename lieka daugiau vietos „OpenCode Go“ biudžetams. Atnaujinimo intervalą nustatykite nuo minutės iki 24 valandų arba atnaujinkite rankiniu būdu prieš naują užduotį. Paskutiniai rodmenys išsaugomi naršyklėje.
 
 Šaltinio kodas: https://github.com/cupcakedev/ai-usage-extension

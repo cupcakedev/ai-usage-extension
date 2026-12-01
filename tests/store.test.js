@@ -50,7 +50,7 @@ const expectedPermissionHeadings = [
 const CHROME_SHORT_DESCRIPTION_MAX = 132;
 const SEO_FULL_DESCRIPTION_MIN = 600;
 const PERMISSION_RATIONALE_MIN = 60;
-// Long-form store copy is maintained for the top markets only.
+// These listings also have a legacy minimum length check.
 const localizedStoreLocales = ['en', 'es', 'fr', 'de', 'it', 'pt_BR', 'ru', 'ja', 'zh_CN', 'hi'];
 
 // The UI and the artwork cover every locale the Chrome Web Store supports.
@@ -133,6 +133,13 @@ describe('store/listing.md', () => {
       assert.ok(present.has(required), `${path} must contain a "## ${required}" heading`);
     });
   }
+
+  it('matches the packaged English metadata and the English dashboard description', () => {
+    const messages = JSON.parse(read(`public/_locales/${manifest.default_locale}/messages.json`));
+    assert.equal(sectionBody(listing, 'Name'), messages.appName.message);
+    assert.equal(sectionBody(listing, 'Short Description'), messages.appDescription.message);
+    assert.equal(sectionBody(listing, 'Full Description'), read('store/en/listing.md').trim());
+  });
 
   it('Name is a single non-empty line', () => {
     const body = sectionBody(listing, 'Name');

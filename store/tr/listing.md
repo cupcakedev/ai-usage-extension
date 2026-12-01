@@ -1,31 +1,22 @@
-AI Kullanım Takibi: Claude için Kota ve Sınırlar, Codex, daha net, daha öngörülebilir bir AI asistan deneyimi isteyen kişilere yönelik bir tarayıcı uzantısıdır. Mesaj limitlerinizi takip edin, gerçek zamanlı geri sayımları görüntüleyin ve dikkat çekmeyen kullanım ölçümlerini doğrudan sağlayıcı sayfalarında görüntüleyin, böylece ani limitlere çarpmadan işinize odaklanabilirsiniz.
+Claude Code veya Codex ile uzun bir işe başlamadan önce Chrome araç çubuğundan uzantıyı açın. Planınız her iki değeri de sunuyorsa oturum ve hafta için kalan kullanım hakkını yan yana görürsünüz. Her kota için yenilenmeye kalan süre ayrı gösterilir.
 
-Claude ve ChatGPT'yi kodlama, yazma, araştırma veya derin problem çözme için kullanıyor olsanız da, AI Kullanım İzleyici, sınır bloklarına ulaşma sürtünmesini azaltmaya yardımcı olur ve kapasitenizin nasıl izleneceği konusunda size doğrudan kontrol sağlar. Kaplamanın nerede görüneceğini ve sınırlarınızı nasıl takip edeceğinizi siz seçersiniz.
+Claude Code kotamdan ne kadar kaldığını nasıl öğrenirim?
 
-AI Kullanım İzleyici ayrıca Kimi, MiniMax, Cursor ve Xiaomi MiMo'yu da destekler. Her sağlayıcının hesap verilerine bağlı olarak oturum, haftalık, plan, model, bakiye ve sıfırlama zamanı ayrıntılarını ortaya çıkarabilir. API anahtarına veya ayrı bir oturum açmaya gerek yoktur: uzantı yalnızca tarayıcının zaten kimliği doğrulanmış sağlayıcı oturumlarından okunur.
+Kod yazarken kullandığınız hesapla claude.ai sitesine giriş yapın. Sohbetleriniz ve Claude Code aynı abonelik kotasından düşer. Oturumun %80’i dururken haftalık hakkınızın yalnızca %10’u kalmış olabilir. Uzun bir işe başlamadan önce iki sayacı da kontrol edin. Planınız bildiriyorsa model ayrıntılarını açarak Sonnet veya Opus için ayrı kullanım sınırlarını görebilirsiniz.
 
-Temel özellikler:
+Codex limitim ne zaman yenilenir?
 
-- Claude (claude.ai) ve ChatGPT/Codex (chatgpt.com) için gerçek zamanlı limit takibi
-- Mevcut en yüksek kullanım yüzdenizi gösteren bir bakışta araç çubuğu rozeti
-- Sohbet girişlerinin hemen yanına konumlandırılmış sayfa içi bağlamsal katmanlar
-- Ana sayfa stili çakışmalarını önlemek için Shadow DOM'da katlanabilir kapsül widget'ı
-- Oturum bazlı (5 saatlik) ve haftalık (7 günlük) kapasite takibi
-- Limitlerinizin ne zaman sıfırlanacağını tam olarak gösteren canlı geri sayımlar
-- İsteğe bağlı yenileme düğmesi ve her 5 dakikada bir otomatik arka plan senkronizasyonu
-- %100 özel: doğrudan kimliği doğrulanmış tarayıcı oturumlarınızdan okunur
+ChatGPT hesabınıza giriş yaptıktan sonra Codex kartını açın. Her kullanım dönemi için yenilenmeye kalan süreyi görebilirsiniz. Hesabınızda limit sıfırlama kredisi varsa kalan sayı da görünür. Ayrıntılı görünüm, planınızın bildirdiği ek model veya özellik sınırlarını gösterir. Araç çubuğundaki simge için oturum ya da hafta kotasını seçin.
 
-Kullanıcılar neden AI Kullanım İzleyiciyi seçiyor:
-- Manuel sayfa yeniden yüklemeye gerek kalmadan hızlı, otomatik kullanım yoklaması
-- AI sohbet arayüzleriyle sorunsuz bir şekilde bütünleşen daha temiz kullanıcı arayüzü
-- Ağır kodlama, öğrenme veya yazma oturumları için daha iyi ilerleme hızı
-- Harici sunucular, izleme ve telemetri olmadan tasarım gereği güvenli
-- Hızlı etkinleştirme/devre dışı bırakma seçenekleriyle basit yan panel kontrolleri
+- Araç çubuğu simgesi — Gösterilen kartlar arasındaki en yüksek güncel yüzdeyi kullan.
+- claude.ai / chatgpt.com — Mesaj alanının yanında katlanabilir kullanım kapsülünü göster.
+- Her limitin ne kadarının kullanıldığını veya kaldığını gösterin.
+- Otomatik veya elle yenilemeyi seçin.
 
-Şunun için harika:
-- Claude Code veya ChatGPT limitlerini yoğun şekilde kullanan geliştiriciler ve uzman kullanıcılar
-- Kotalarının net bir şekilde okunmasını isteyen Plus, Pro ve Team planı aboneleri
-- Derin iş akışını kesintiye uğratmak istemeyen profesyoneller ve öğrenciler
-- Önceden uyarı vermeden "sınırınıza ulaştınız" demekten yorulan herkes
+claude.ai hesabınıza, Codex içinse ChatGPT’ye giriş yapın. Aynı pencereden Cursor planınızdaki kullanımı, Kimi Code ve MiniMax kotalarını, Xiaomi MiMo bakiyesini ve GLM ile Qwen kodlama planlarının limitlerini takip edebilirsiniz. OpenCode Go aylık kotası için konsoldaki API anahtarınızı ekleyin.
+
+Cursor için fatura dönemi içindeki kullanımı kontrol edebilirsiniz. Planınız bu ayrıntıları sağlıyorsa kişisel kullanım, ekibin ortak kotası ve talep üzerine kullanım ayrı ayrı görünür. OpenCode Go’da aylık kotanın yanında bütçeleri ve ön ödemeli bakiyeyi de inceleyebilirsiniz.
+
+İki sütunlu düzen Cursor ile Codex’i yan yana karşılaştırmayı kolaylaştırır. Tek sütun OpenCode Go bütçelerinin ayrıntıları için daha geniş yer sağlar. Yenileme aralığını bir dakika ile 24 saat arasında ayarlayabilir veya yeni bir işe başlamadan önce elle yenileyebilirsiniz. Son alınan değerler tarayıcıda saklanır.
 
 Kaynak kodu: https://github.com/cupcakedev/ai-usage-extension

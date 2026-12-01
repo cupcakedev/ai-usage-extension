@@ -1,12 +1,12 @@
 {
   "appName": {
-    "message": "AI Usage Tracker: vikomo vya Claude na Codex"
+    "message": "AI Usage Tracker: vikomo vya Claude Code na Codex"
   },
   "appShortName": {
     "message": "AI Usage Tracker"
   },
   "appDescription": {
-    "message": "Fuatilia vikomo vya kipindi na vya wiki kwa Claude na ChatGPT (Codex) kwenye kidirisha ibukizi na kwenye ukurasa."
+    "message": "Angalia kiasi kilichobaki kwa saa 5 na kwa wiki kwa Claude na Codex kupitia ChatGPT, na muda kabla ya mgao kupatikana tena."
   },
   "popupTitle": {
     "message": "Matumizi"

@@ -1,31 +1,22 @@
-Trình theo dõi sử dụng AI: Hạn ngạch & Giới hạn cho Claude, Codex là một tiện ích mở rộng trình duyệt dành cho những người muốn có trải nghiệm trợ lý AI rõ ràng hơn, dễ dự đoán hơn. Theo dõi giới hạn tin nhắn của bạn, xem đếm ngược thời gian thực và hiển thị đồng hồ đo mức sử dụng kín đáo trực tiếp trên các trang của nhà cung cấp để bạn có thể tập trung vào công việc của mình mà không gặp phải giới hạn đột ngột.
+Trước khi bắt đầu một tác vụ dài với Claude Code hoặc Codex, hãy mở tiện ích từ thanh công cụ Chrome. Nếu gói của bạn cung cấp cả hai số liệu, bạn sẽ thấy phần hạn mức còn lại của phiên hiện tại và của cả tuần cạnh nhau. Mỗi hạn mức có đồng hồ đếm ngược riêng.
 
-Cho dù bạn sử dụng Claude và ChatGPT để viết mã, viết, nghiên cứu hay giải quyết vấn đề chuyên sâu, AI Usage Tracker sẽ giúp giảm ma sát khi chạm vào các khối giới hạn và cung cấp cho bạn quyền kiểm soát trực tiếp cách giám sát năng lực của bạn. Bạn chọn nơi lớp phủ xuất hiện và cách bạn theo dõi giới hạn của mình.
+Làm sao biết Claude Code còn bao nhiêu hạn mức?
 
-AI Usage Tracker cũng hỗ trợ Kimi, MiniMax, Cursor và Xiaomi MiMo. Tùy thuộc vào dữ liệu tài khoản của mỗi nhà cung cấp, nó có thể hiển thị chi tiết về phiên, hàng tuần, kế hoạch, mô hình, số dư và thời gian đặt lại. Không cần khóa API hoặc đăng nhập riêng: tiện ích mở rộng chỉ đọc từ các phiên nhà cung cấp đã được xác thực của trình duyệt.
+Đăng nhập claude.ai bằng tài khoản bạn dùng để viết mã. Cuộc trò chuyện và Claude Code cùng tiêu hao hạn mức của một gói đăng ký. Chẳng hạn, phiên hiện tại có thể còn 80% trong khi cả tuần chỉ còn 10%. Hãy xem cả hai đồng hồ trước một tác vụ dài. Bật phần chi tiết theo mô hình để xem hạn mức riêng của Sonnet hoặc Opus nếu gói của bạn cung cấp.
 
-Các tính năng chính:
+Khi nào hạn mức Codex được cấp lại?
 
-- Theo dõi giới hạn thời gian thực cho Claude (claude.ai) và ChatGPT/Codex (chatgpt.com)
-- Huy hiệu thanh công cụ xem nhanh hiển thị tỷ lệ phần trăm sử dụng hiện tại cao nhất của bạn
-- Lớp phủ trên trang theo ngữ cảnh được đặt ngay bên cạnh đầu vào trò chuyện
-- Tiện ích viên nang có thể thu gọn trong Shadow DOM để ngăn xung đột kiểu trang chủ
-- Giám sát năng lực theo phiên (5 giờ) và hàng tuần (7 ngày)
-- Đếm ngược trực tiếp hiển thị chính xác khi nào giới hạn của bạn sẽ được đặt lại
-- Nút làm mới theo yêu cầu và đồng bộ hóa nền tự động cứ sau 5 phút
-- Riêng tư 100%: đọc trực tiếp từ các phiên trình duyệt được xác thực của riêng bạn
+Mở thẻ Codex sau khi đăng nhập ChatGPT. Bên cạnh mỗi chu kỳ là thời gian còn lại trước khi hạn mức được cấp lại. Nếu tài khoản có lượt đặt lại hạn mức, thẻ cũng hiển thị số lượt còn lại. Chế độ chi tiết có thể hiển thị thêm giới hạn theo mô hình hoặc tính năng. Bạn có thể chọn theo dõi phiên hoặc cả tuần trên biểu tượng thanh công cụ.
 
-Tại sao người dùng chọn Trình theo dõi sử dụng AI:
-- Thăm dò sử dụng nhanh chóng, tự động mà không cần tải lại trang thủ công
-- Giao diện người dùng sạch hơn tích hợp hoàn hảo với giao diện trò chuyện AI
-- Tốc độ tốt hơn cho các phiên viết mã, học tập hoặc viết nặng
-- An toàn theo thiết kế không có máy chủ bên ngoài, không theo dõi và không đo từ xa
-- Điều khiển bảng điều khiển bên đơn giản với các tùy chọn bật/tắt nhanh
+- Biểu tượng thanh công cụ — Dùng phần trăm hiện tại lớn nhất trong các thẻ đang hiển thị.
+- claude.ai / chatgpt.com — Hiện viên nang mức dùng có thể thu gọn cạnh ô soạn tin.
+- Hiển thị mức đã dùng hoặc còn lại của mỗi giới hạn.
+- Chọn cập nhật tự động hoặc thủ công.
 
-Tuyệt vời cho:
-- Nhà phát triển và người dùng thành thạo sử dụng Claude Code hoặc ChatGPT rất hạn chế
-- Những người đăng ký gói Plus, Pro và Team muốn đọc rõ ràng về hạn ngạch của họ
-- Các chuyên gia và sinh viên muốn tránh làm gián đoạn dòng công việc sâu của họ
-- Bất cứ ai cảm thấy mệt mỏi khi nhấn "bạn đã đạt đến giới hạn" mà không có cảnh báo trước
+Đăng nhập vào claude.ai để xem mức sử dụng Claude hoặc vào ChatGPT để xem hạn mức Codex. Trong cùng cửa sổ, bạn có thể kiểm tra mức sử dụng gói Cursor, hạn mức Kimi Code và MiniMax, số dư Xiaomi MiMo và các gói lập trình GLM, Qwen. Để xem hạn mức tháng của OpenCode Go, hãy thêm khóa API từ bảng điều khiển của dịch vụ.
+
+Với Cursor, bạn có thể xem mức sử dụng trong kỳ thanh toán. Nếu gói cung cấp số liệu chi tiết, phần sử dụng cá nhân, hạn mức chung của nhóm và mức sử dụng theo yêu cầu sẽ hiển thị riêng. Với OpenCode Go, bạn còn có thể xem ngân sách và số dư trả trước cùng hạn mức tháng.
+
+Bố cục hai cột giúp so sánh Cursor với Codex, còn một cột dành nhiều chỗ hơn để đọc chi tiết ngân sách OpenCode Go. Bạn có thể đặt chu kỳ cập nhật từ một phút đến 24 giờ hoặc làm mới thủ công trước mỗi tác vụ. Trình duyệt lưu lại số liệu gần nhất.
 
 Mã nguồn: https://github.com/cupcakedev/ai-usage-extension

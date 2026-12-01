@@ -1,8 +1,8 @@
 const FALLBACK_MESSAGES: Record<string, string> = {
-  appName: 'AI Usage Tracker: Claude & Codex Limits',
+  appName: 'AI Usage Tracker for Claude Code & Codex',
   appShortName: 'AI Usage Tracker',
   appDescription:
-    'Track Claude and ChatGPT (Codex) session and weekly usage limits in a popup, toolbar badge, and on-page overlay. Privacy-first, no setup.',
+    'Check Claude usage and your ChatGPT plan’s Codex quota. See how much is left of each 5-hour or weekly limit and when it resets.',
   popupTitle: 'Usage',
   optionsRefreshTitle: 'Usage refresh',
   optionsRefreshDescription: 'Choose automatic or manual updates.',

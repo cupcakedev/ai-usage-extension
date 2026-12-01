@@ -1,12 +1,12 @@
 {
   "appName": {
-    "message": "AI Usage Tracker: Clauden ja Codexin rajat"
+    "message": "AI Usage Tracker: Claude Coden ja Codexin käyttörajat"
   },
   "appShortName": {
     "message": "AI Usage Tracker"
   },
   "appDescription": {
-    "message": "Seuraa Clauden ja ChatGPT:n (Codex) istunto- ja viikkorajoja ponnahdusikkunassa ja sivun peittokuvassa."
+    "message": "Tarkista Clauden ja ChatGPT-tilisi Codexin jäljellä oleva käyttökiintiö. Näet viiden tunnin ja viikon rajat sekä nollausajat."
   },
   "popupTitle": {
     "message": "Käyttö"

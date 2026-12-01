@@ -1,12 +1,12 @@
 {
   "appName": {
-    "message": "AI Usage Tracker: limite Claude și Codex"
+    "message": "AI Usage Tracker: limite Claude Code și Codex"
   },
   "appShortName": {
     "message": "AI Usage Tracker"
   },
   "appDescription": {
-    "message": "Urmărește limitele de sesiune și săptămânale pentru Claude și ChatGPT (Codex) în popup și overlay. Fără configurare."
+    "message": "Vezi cât a rămas din limita de 5 ore și din cota săptămânală pentru Claude și pentru Codex în ChatGPT și când se reînnoiesc."
   },
   "popupTitle": {
     "message": "Utilizare"

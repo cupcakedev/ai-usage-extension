@@ -1,12 +1,12 @@
 {
   "appName": {
-    "message": "AI Usage Tracker: had Claude & Codex"
+    "message": "AI Usage Tracker: had Claude Code & Codex"
   },
   "appShortName": {
     "message": "AI Usage Tracker"
   },
   "appDescription": {
-    "message": "Pantau had sesi dan mingguan Claude serta ChatGPT (Codex) dalam popup dan lapisan pada halaman. Tanpa persediaan."
+    "message": "Semak baki kuota 5 jam dan mingguan Claude serta kuota Codex daripada akaun ChatGPT. Lihat bila setiap kuota akan ditetapkan semula."
   },
   "popupTitle": {
     "message": "Penggunaan"

@@ -1,12 +1,12 @@
 {
   "appName": {
-    "message": "AI Usage Tracker: Claude ও Codex-এর লিমিট"
+    "message": "AI Usage Tracker: Claude Code ও Codex-এর লিমিট"
   },
   "appShortName": {
     "message": "AI Usage Tracker"
   },
   "appDescription": {
-    "message": "Claude ও ChatGPT (Codex)-এর সেশন ও সাপ্তাহিক লিমিট পপআপ এবং পেজ ওভারলেতে দেখুন। কোনো সেটআপ লাগে না।"
+    "message": "Claude-এর ৫ ঘণ্টা ও সাপ্তাহিক সীমা দেখুন। ChatGPT অ্যাকাউন্টে Codex-এর কতটা কোটা বাকি আর কখন তা রিসেট হবে, Chrome থেকেই জানুন।"
   },
   "popupTitle": {
     "message": "ব্যবহার"

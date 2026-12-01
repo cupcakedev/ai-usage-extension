@@ -1,12 +1,12 @@
 {
   "appName": {
-    "message": "AI Usage Tracker: limieten voor Claude en Codex"
+    "message": "AI Usage Tracker: limieten voor Claude Code en Codex"
   },
   "appShortName": {
     "message": "AI Usage Tracker"
   },
   "appDescription": {
-    "message": "Volg sessie- en weeklimieten van Claude en ChatGPT (Codex) in een pop-up en overlay op de pagina. Zonder installatie."
+    "message": "Bekijk hoeveel van je 5-uurslimiet en weeklimiet over is voor Claude en Codex via ChatGPT en wanneer elk quotum wordt vernieuwd."
   },
   "popupTitle": {
     "message": "Verbruik"

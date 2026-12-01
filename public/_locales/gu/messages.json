@@ -1,12 +1,12 @@
 {
   "appName": {
-    "message": "AI Usage Tracker: Claude અને Codex મર્યાદા"
+    "message": "AI Usage Tracker: Claude Code અને Codex મર્યાદા"
   },
   "appShortName": {
     "message": "AI Usage Tracker"
   },
   "appDescription": {
-    "message": "Claude અને ChatGPT (Codex) ની સત્ર તથા સાપ્તાહિક મર્યાદા પોપઅપ અને પેજ ઓવરલેમાં જુઓ. સેટઅપની જરૂર નથી."
+    "message": "Claudeની 5 કલાકની અને સાપ્તાહિક મર્યાદા જુઓ. ChatGPT ખાતામાં Codexનો કેટલો ક્વોટા બાકી છે અને તે ક્યારે ફરી મળશે તે જાણો."
   },
   "popupTitle": {
     "message": "વપરાશ"

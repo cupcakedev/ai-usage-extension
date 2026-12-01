@@ -1,12 +1,12 @@
 {
   "appName": {
-    "message": "AI Usage Tracker: omejitve Claude in Codex"
+    "message": "AI Usage Tracker: omejitve Claude Code in Codex"
   },
   "appShortName": {
     "message": "AI Usage Tracker"
   },
   "appDescription": {
-    "message": "Spremljajte omejitve seje in tedna za Claude in ChatGPT (Codex) v pojavnem oknu in prekrivu na strani. Brez nastavljanja."
+    "message": "Preverite, koliko vam je ostalo od peturne in tedenske omejitve za Claude ali Codex v ChatGPT ter kdaj se kvota obnovi."
   },
   "popupTitle": {
     "message": "Poraba"

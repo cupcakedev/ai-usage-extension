@@ -1,32 +1,22 @@
-Seguidor d'ús de l'IA: Quota i límits per a Claude, Codex és una extensió del navegador per a persones que volen una experiència d'assistent d'IA més clara i previsible. Feu un seguiment dels límits de missatges, visualitzeu els comptes enrere en temps real i visualitzeu comptadors d'ús discrets directament a les pàgines del proveïdor perquè pugueu centrar-vos en el vostre treball sense arribar a límits sobtats.
+Abans de començar una tasca llarga amb Claude Code o Codex, obre l’extensió a Chrome. Si el pla ofereix totes dues dades, veuràs el percentatge disponible per a la sessió i per a la setmana amb un compte enrere per a cada límit.
 
-Tant si utilitzeu Claude i ChatGPT per codificar, escriure, investigar o resoldre problemes en profunditat, AI Usage Tracker ajuda a reduir la fricció d'assolir els blocs límit i us ofereix un control directe sobre com es controla la vostra capacitat. Trieu on es mostra la superposició i com feu el seguiment dels vostres límits.
+Quanta quota em queda a Claude Code?
 
-AI Usage Tracker també és compatible amb Kimi, MiniMax, Cursor i Xiaomi MiMo. Depenent de les dades del compte de cada proveïdor, pot mostrar detalls de sessió, setmanal, pla, model, saldo i temps de restabliment. No cal cap clau API ni inici de sessió independent: l'extensió només llegeix les sessions del proveïdor ja autenticades del navegador.
+Entra a claude.ai amb el compte que fas servir per programar. El xat i Claude Code comparteixen la quota de la subscripció. Per exemple, pots tenir disponible el 80 % de la sessió però només el 10 % de la setmana. Comprova quan es renova cadascuna abans de començar una tasca llarga. Activa el detall per model per veure els límits propis de Sonnet o Opus si el teu pla els ofereix.
 
-Característiques principals:
+Quan es restableix el límit de Codex?
 
+Amb la sessió iniciada a ChatGPT, obre la targeta de Codex. Cada període disponible té el seu compte enrere. Si el compte ofereix crèdits de restabliment, també veuràs quants en queden. Pots mostrar les quotes addicionals per funció o model i triar el límit de la sessió o el de la setmana per a la icona de la barra.
 
-- Seguiment del límit en temps real per a Claude (claude.ai) i ChatGPT/Codex (chatgpt.com)
-- Insígnia de la barra d'eines d'un cop d'ull que mostra el percentatge d'ús actual més alt
-- Superposicions contextuals a la pàgina situades just al costat de les entrades de xat
-- Giny de càpsula plegable a Shadow DOM per evitar conflictes d'estil de pàgina amfitrió
-- Monitorització de la capacitat per sessions (5 hores) i setmanal (7 dies).
-- Comptes enrere en directe que mostren exactament quan es restabliran els vostres límits
-- Botó d'actualització sota demanda i sincronització automàtica de fons cada 5 minuts
-- 100% privat: llegeix directament des de les vostres sessions de navegador autenticades
+- Icona de la barra — Fes servir el percentatge actual més alt entre les targetes mostrades.
+- claude.ai / chatgpt.com — Mostra la càpsula d’ús plegable al costat del camp de missatge.
+- Mostra quant s'ha fet servir o quant queda de cada límit.
+- Tria actualitzacions automàtiques o manuals.
 
-Per què els usuaris trien AI Usage Tracker:
-- Enquesta ràpida i automatitzada d'ús sense recàrrega manual de la pàgina
-- Interfície d'usuari més neta que s'integra perfectament amb les interfícies de xat d'IA
-- Millor ritme per a sessions intenses de codificació, aprenentatge o escriptura
-- Disseny segur sense servidors externs, sense seguiment i sense telemetria
-- Controls senzills del panell lateral amb opcions ràpides d'activació/desactivació
+Inicia sessió a claude.ai o, per a Codex, a ChatGPT. A la mateixa finestra pots veure el consum de Cursor, les quotes de Kimi Code i MiniMax, el saldo de Xiaomi MiMo i els plans de programació de GLM i Qwen. Per consultar la quota mensual d’OpenCode Go, afegeix la clau API de la seva consola.
 
-Genial per a:
-- Desenvolupadors i usuaris avançats que utilitzen molt els límits de Claude Code o ChatGPT
-- Subscriptors de plans Plus, Pro i Team que volen una lectura clara de les seves quotes
-- Professionals i estudiants que volen evitar interrompre el seu profund flux de treball
-- Qualsevol persona cansada de colpejar "has arribat al teu límit" sense avís previ
+A Cursor, consulta el consum del cicle de facturació. Si el pla ho desglossa, veuràs per separat l’ús personal, la quota compartida de l’equip i el consum a demanda. A OpenCode Go també pots consultar els pressupostos i el saldo prepagat juntament amb el límit mensual.
+
+Deixa visibles les eines que fas servir. Dues columnes permeten comparar Cursor amb Codex. Una columna ofereix més espai per als pressupostos d’OpenCode Go. Ajusta l’interval entre un minut i 24 hores o actualitza manualment abans de començar. El navegador conserva les últimes dades.
 
 Codi font: https://github.com/cupcakedev/ai-usage-extension

@@ -1,12 +1,12 @@
 {
   "appName": {
-    "message": "AI Usage Tracker: Claude és Codex limitek"
+    "message": "AI Usage Tracker: Claude Code és Codex limitek"
   },
   "appShortName": {
     "message": "AI Usage Tracker"
   },
   "appDescription": {
-    "message": "Kövesd a Claude és a ChatGPT (Codex) munkamenet- és heti limitjeit felugró ablakban és oldalon megjelenő panelen."
+    "message": "Nézd meg, mennyi maradt a Claude és a ChatGPT-fiókodhoz tartozó Codex ötórás és heti keretéből, és mikor újulnak meg."
   },
   "popupTitle": {
     "message": "Felhasználás"

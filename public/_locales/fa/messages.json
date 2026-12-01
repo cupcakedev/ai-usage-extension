@@ -1,12 +1,12 @@
 {
   "appName": {
-    "message": "AI Usage Tracker: محدودیت‌های Claude و Codex"
+    "message": "AI Usage Tracker: محدودیت‌های Claude Code و Codex"
   },
   "appShortName": {
     "message": "AI Usage Tracker"
   },
   "appDescription": {
-    "message": "محدودیت‌های نشست و هفتگی Claude و ChatGPT (Codex) را در پنجره بازشو و لایه روی صفحه دنبال کنید."
+    "message": "ببینید از سهمیهٔ پنج‌ساعته و هفتگی Claude و سهمیهٔ Codex در حساب ChatGPT چقدر باقی مانده و هر سهمیه چه زمانی تمدید می‌شود."
   },
   "popupTitle": {
     "message": "مصرف"

@@ -1,12 +1,12 @@
 {
   "appName": {
-    "message": "AI Usage Tracker: Claude'i ja Codexi limiidid"
+    "message": "AI Usage Tracker: Claude Code'i ja Codexi limiidid"
   },
   "appShortName": {
     "message": "AI Usage Tracker"
   },
   "appDescription": {
-    "message": "Jälgi Claude'i ja ChatGPT (Codex) sessiooni- ja nädalalimiite hüpikaknas ning lehe ülekattes. Ilma seadistamiseta."
+    "message": "Vaata, kui palju on järel Claude’i ja ChatGPT konto Codexi viie tunni ning nädala kvoodist ja millal kumbki taastub."
   },
   "popupTitle": {
     "message": "Kasutus"

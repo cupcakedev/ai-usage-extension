@@ -1,12 +1,12 @@
 {
   "appName": {
-    "message": "AI Usage Tracker: מגבלות Claude ו-Codex"
+    "message": "AI Usage Tracker: מגבלות Claude Code ו-Codex"
   },
   "appShortName": {
     "message": "AI Usage Tracker"
   },
   "appDescription": {
-    "message": "עקבו אחר מגבלות הסשן והשבוע ב-Claude וב-ChatGPT (Codex) בחלון קופץ ובשכבה על הדף. בלי הגדרות."
+    "message": "בדקו כמה נשאר מהמכסה לחמש שעות ומהמכסה השבועית ב-Claude וב-Codex בחשבון ChatGPT, ומתי כל מכסה מתחדשת."
   },
   "popupTitle": {
     "message": "שימוש"

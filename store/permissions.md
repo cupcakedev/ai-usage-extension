@@ -1,7 +1,7 @@
 # Permissions Rationale
 
 Every entry in `manifest.json` under `permissions` and `host_permissions` must
-have a matching `## <permission>` section below. The `store:check` tests fail
+have a matching `## <permission>` section below. The store tests in `pnpm test` fail
 if a permission is added to the manifest without a documented rationale, or if
 a rationale is shorter than 60 characters.
 
@@ -11,10 +11,10 @@ not for ourselves.
 
 ## storage
 
-The extension persists the most recent usage snapshot, the cached Claude
-organization id, and the user's overlay preferences in `chrome.storage.local`
-so they survive service worker restarts and tab reloads. Nothing is read from
-or written to any other storage backend.
+The extension uses `chrome.storage.local` for the latest provider usage,
+settings and provider credentials it needs across service worker restarts. A
+locally generated identifier associates problem reports submitted from the
+same installation.
 
 ## alarms
 
@@ -27,7 +27,8 @@ only when the user presses Refresh or saves a new provider credential.
 
 Used to read the `lastActiveOrg` cookie from Claude and the `kimi-auth` cookie
 from Kimi Code, solely to make authenticated usage requests for the signed-in
-user. Cookie values are never copied off-device and are only read, never written.
+user. The extension reads the organization ID to select the Claude account and
+authenticates to Kimi's usage endpoint with the Kimi session token.
 
 ## host: https://claude.ai/*
 
@@ -84,8 +85,8 @@ plan detail, and usage endpoints; no generation API is called.
 
 Required to run a small content script on the signed-in z.ai console that reads
 the bearer token the page already keeps in its own `localStorage`, so the
-extension can query the user's GLM Coding Plan quota. The token stays on the
-device and is only ever sent back to z.ai's own API host.
+extension can query the user's GLM Coding Plan quota. The worker caches the credential locally and presents it to the
+provider's quota API to authenticate the request.
 
 ## host: https://api.z.ai/*
 
@@ -104,8 +105,8 @@ access is identical: read-only quota figures for the signed-in user.
 
 Required to read the signed-in Qwen Cloud console session token from
 `/tool/user/info.json`, which the console's own gateway requires alongside the
-existing cookies before it will return the account's Coding Plan quota. Nothing
-else on this host is read and the token never leaves the device.
+existing cookies before it will return the account's Coding Plan quota. The extension presents
+this session credential to Qwen's data gateway when requesting the quota.
 
 ## host: https://cs-data.qwencloud.com/*
 

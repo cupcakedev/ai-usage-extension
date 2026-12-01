@@ -1,12 +1,12 @@
 {
   "appName": {
-    "message": "AI Usage Tracker: grænser for Claude og Codex"
+    "message": "AI Usage Tracker: grænser for Claude Code og Codex"
   },
   "appShortName": {
     "message": "AI Usage Tracker"
   },
   "appDescription": {
-    "message": "Følg sessions- og ugegrænser for Claude og ChatGPT (Codex) i en popup og som overlay på siden. Uden opsætning."
+    "message": "Se, hvor meget du har tilbage af 5-timersgrænsen og ugekvoten for Claude og for Codex via ChatGPT, og hvornår hver kvote nulstilles."
   },
   "popupTitle": {
     "message": "Forbrug"

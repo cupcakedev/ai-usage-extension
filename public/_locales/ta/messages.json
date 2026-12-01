@@ -1,12 +1,12 @@
 {
   "appName": {
-    "message": "AI Usage Tracker: Claude மற்றும் Codex வரம்புகள்"
+    "message": "AI Usage Tracker: Claude Code மற்றும் Codex வரம்புகள்"
   },
   "appShortName": {
     "message": "AI Usage Tracker"
   },
   "appDescription": {
-    "message": "Claude மற்றும் ChatGPT (Codex) அமர்வு மற்றும் வாராந்திர வரம்புகளை பாப்அப்பிலும் பக்க மேலடுக்கிலும் கண்காணிக்கவும்."
+    "message": "Claude-இன் 5 மணி நேர, வார வரம்புகளையும் ChatGPT கணக்கின் Codex ஒதுக்கீட்டையும் காணுங்கள். எவ்வளவு மீதமுள்ளது என்று அறியலாம்."
   },
   "popupTitle": {
     "message": "பயன்பாடு"

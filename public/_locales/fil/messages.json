@@ -1,12 +1,12 @@
 {
   "appName": {
-    "message": "AI Usage Tracker: mga limitasyon ng Claude at Codex"
+    "message": "AI Usage Tracker: mga limitasyon ng Claude Code at Codex"
   },
   "appShortName": {
     "message": "AI Usage Tracker"
   },
   "appDescription": {
-    "message": "Subaybayan ang session at lingguhang limitasyon ng Claude at ChatGPT (Codex) sa popup at overlay sa pahina."
+    "message": "Tingnan ang natitirang quota ng Claude at Codex sa ChatGPT para sa 5 oras at sa buong linggo, at oras bago ito mag-reset."
   },
   "popupTitle": {
     "message": "Paggamit"

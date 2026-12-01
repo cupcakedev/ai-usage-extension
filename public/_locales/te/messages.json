@@ -1,12 +1,12 @@
 {
   "appName": {
-    "message": "AI Usage Tracker: Claude, Codex పరిమితులు"
+    "message": "AI Usage Tracker: Claude Code, Codex పరిమితులు"
   },
   "appShortName": {
     "message": "AI Usage Tracker"
   },
   "appDescription": {
-    "message": "Claude మరియు ChatGPT (Codex) సెషన్, వారపు పరిమితులను పాపప్‌లో, పేజీ ఓవర్‌లేలో గమనించండి. సెటప్ అవసరం లేదు."
+    "message": "Claude 5 గంటల, వారపు పరిమితులను చూడండి. ChatGPT ఖాతాలోని Codex కోటా ఎంత మిగిలిందో, మళ్లీ ఎప్పుడు అందుబాటులోకి వస్తుందో తెలుసుకోండి."
   },
   "popupTitle": {
     "message": "వినియోగం"

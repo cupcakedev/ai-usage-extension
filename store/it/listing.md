@@ -1,31 +1,21 @@
-AI Usage Tracker: limiti Claude e Codex è un’estensione del browser per chi vuole un’esperienza con gli assistenti IA più chiara e prevedibile. Monitora i tuoi limiti di messaggi, visualizza conti alla rovescia in tempo reale e mostra indicatori di utilizzo discreti direttamente sulle pagine dei provider, così puoi concentrarti sul lavoro senza imbatterti in limiti improvvisi.
+Prima di iniziare un lavoro lungo con Claude Code o Codex, apri l’estensione dalla barra di Chrome. Se il piano fornisce entrambi i dati, puoi confrontare la quota residua della sessione di 5 ore con quella della settimana. Ogni limite ha un conto alla rovescia separato.
 
-Che tu usi Claude e ChatGPT per programmare, scrivere, fare ricerca o risolvere problemi complessi, AI Usage Tracker aiuta a ridurre l’attrito dei blocchi per limite e ti dà controllo diretto su come viene monitorata la tua capacità. Scegli tu dove appare l’overlay e come tenere traccia dei tuoi limiti.
+Come verifico quanta quota mi resta in Claude Code?
 
-AI Usage Tracker supporta anche Kimi, MiniMax, Cursor, Xiaomi MiMo, GLM Coding Plan (z.ai) e Qwen Coding Plan. In base ai dati dell’account esposti da ciascun provider, può mostrare dettagli di sessione, settimanali, del piano, del modello, del saldo e dell’orario di reset. Non sono necessari una chiave API o un accesso separato: l’estensione legge solo le sessioni dei provider già autenticate nel browser.
+Accedi a claude.ai con l’account che usi per programmare. La chat e Claude Code condividono il consumo dell’abbonamento. Può restare l’80% della sessione ma solo il 10% della settimana. Prima di avviare un lavoro lungo, controlla il conto alla rovescia di entrambe. Nelle impostazioni puoi attivare il dettaglio per modello e vedere le soglie separate di Sonnet o Opus quando il piano le comunica.
 
-Funzioni chiave:
+Quando si rinnova il limite di Codex?
 
-- Monitoraggio in tempo reale dei limiti per Claude (claude.ai) e ChatGPT/Codex (chatgpt.com)
-- Badge nella barra degli strumenti che mostra a colpo d’occhio la percentuale di utilizzo più alta
-- Overlay contestuali nella pagina, posizionati proprio accanto ai campi di chat
-- Widget a capsula comprimibile in Shadow DOM per evitare conflitti con gli stili della pagina host
-- Monitoraggio della capacità basato su sessione (5 ore) e settimana (7 giorni)
-- Conti alla rovescia live che mostrano con precisione quando i limiti verranno reimpostati
-- Pulsante di aggiornamento su richiesta e sincronizzazione automatica in background ogni 5 minuti
-- 100% privato: legge direttamente dalle tue sessioni autenticate nel browser
+Apri la scheda Codex dopo aver effettuato l’accesso a ChatGPT. Per ciascun periodo disponibile trovi il tempo che manca al ripristino. Se il tuo account dispone di crediti di ripristino, puoi vederne il numero residuo. Il dettaglio mostra anche gli eventuali limiti aggiuntivi per modello o funzione. Per l’icona della barra puoi scegliere se seguire la sessione o la settimana.
 
-Perché gli utenti scelgono AI Usage Tracker:
-- Polling dell’utilizzo rapido e automatizzato senza ricaricare manualmente la pagina
-- UI più pulita che si integra senza problemi con le interfacce di chat IA
-- Ritmo migliore per sessioni intense di coding, apprendimento o scrittura
-- Sicuro per progettazione, senza server esterni, senza tracciamento e senza telemetria
-- Controlli semplici nel pannello laterale con opzioni rapide di attivazione/disattivazione
+- Fissa l’icona alla barra degli strumenti per seguire un servizio a tua scelta o quello con la percentuale di consumo più alta. Passa il puntatore sull’icona per leggere la percentuale.
+- Su claude.ai e in ChatGPT puoi espandere l’indicatore accanto al campo del messaggio per controllare le quote durante la conversazione.
+- Scegli se mostrare la quota usata o quella residua. I dati si aggiornano ogni cinque minuti per impostazione predefinita. Puoi cambiare l’intervallo o aggiornarli manualmente.
 
-Ideale per:
-- Sviluppatori e power user che usano intensamente Claude Code o i limiti di ChatGPT
-- Abbonati Plus, Pro e Team che vogliono una lettura chiara delle proprie quote
-- Professionisti e studenti che vogliono evitare interruzioni nel flusso di lavoro profondo
-- Chiunque sia stanco di raggiungere “hai raggiunto il limite” senza preavviso
+Accedi a claude.ai per vedere i consumi condivisi con Claude Code o a ChatGPT per controllare quelli di Codex. Nella stessa finestra trovi i consumi del piano Cursor, le quote di Kimi Code e MiniMax, il saldo Xiaomi MiMo e i limiti dei piani di programmazione GLM e Qwen. Per visualizzare la quota mensile di OpenCode Go, inserisci la chiave API della sua console.
+
+Per Cursor, controlla i consumi del ciclo di fatturazione. Se il piano li distingue, puoi vedere separatamente utilizzo personale, quota condivisa del team e consumi a richiesta. Per OpenCode Go puoi consultare i budget segnalati e il saldo prepagato insieme alla quota mensile.
+
+Tieni visibili solo le schede dei servizi che usi. Due colonne facilitano il confronto fra Cursor e Codex, mentre una colonna dà più spazio al dettaglio dei budget di OpenCode Go. Scegli un intervallo tra un minuto e 24 ore, oppure aggiorna manualmente prima del prossimo lavoro. Gli ultimi dati rimangono memorizzati nel browser.
 
 Codice sorgente: https://github.com/cupcakedev/ai-usage-extension

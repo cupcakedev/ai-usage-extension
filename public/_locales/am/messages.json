@@ -1,12 +1,12 @@
 {
   "appName": {
-    "message": "AI Usage Tracker፦ የClaude እና Codex ገደቦች"
+    "message": "AI Usage Tracker፦ የClaude Code እና Codex ገደቦች"
   },
   "appShortName": {
     "message": "AI Usage Tracker"
   },
   "appDescription": {
-    "message": "የClaude እና የChatGPT (Codex) የክፍለ ጊዜና ሳምንታዊ ገደቦችን በብቅ-ባይ መስኮትና በገጽ ላይ ይከታተሉ።"
+    "message": "የClaude የ5 ሰዓትና የሳምንት ገደብ፣ እንዲሁም በChatGPT መለያዎ ያለውን የCodex ኮታ ይመልከቱ። ምን ያህል እንደቀረና መቼ እንደሚታደስ ይወቁ።"
   },
   "popupTitle": {
     "message": "አጠቃቀም"

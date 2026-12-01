@@ -1,32 +1,22 @@
-Kifuatiliaji cha Matumizi cha AI: Kiasi na Vikomo vya Claude, Codex ni kiendelezi cha kivinjari kwa watu wanaotaka matumizi ya msaidizi wa AI yaliyo wazi zaidi, yanayotabirika zaidi. Fuatilia vikomo vya ujumbe wako, tazama muda uliosalia katika muda halisi, na uonyeshe mita za matumizi zisizovutia moja kwa moja kwenye kurasa za watoa huduma ili uweze kuzingatia kazi yako bila kuvuka mipaka ya ghafla.
+Kabla ya kuanza kazi ndefu katika Claude Code au Codex, fungua kiendelezi kwenye upau wa vidhibiti wa Chrome. Ikiwa mpango wako unaonyesha takwimu zote mbili, utaona kiasi kilichobaki kwa kipindi hiki na kwa wiki nzima. Kila mgao una kipima muda kinachoonyesha lini utapatikana tena.
 
-Iwe unatumia Claude na ChatGPT kwa usimbaji, uandishi, utafiti, au utatuzi wa kina wa matatizo, AI Usage Tracker husaidia kupunguza msuguano wa kupiga vizuizi vya kikomo na hukupa udhibiti wa moja kwa moja juu ya jinsi uwezo wako unavyofuatiliwa. Unachagua mahali ambapo kuwekelea kunatokea na jinsi ya kufuatilia mipaka yako.
+Nitaonaje kiasi kilichobaki katika Claude Code?
 
-AI Usage Tracker pia inasaidia Kimi, MiniMax, Cursor, na Xiaomi MiMo. Kulingana na data ya akaunti ya kila mtoa huduma, inaweza kuonyesha kipindi, kila wiki, mpango, muundo, salio na maelezo ya muda. Hakuna ufunguo wa API au kuingia tofauti kunahitajika: kiendelezi kinasoma tu kutoka kwa vipindi vya mtoa huduma vilivyothibitishwa tayari vya kivinjari.
+Ingia kwenye claude.ai kwa akaunti unayotumia kuandika msimbo. Gumzo na Claude Code hutumia mgao wa usajili mmoja. Kwa mfano, unaweza kuwa na 80% ya mgao wa kipindi huku mgao wa wiki nzima ukiwa umebaki 10% pekee. Angalia muda wa kila mgao kabla ya kuanza kazi ndefu. Ukiwasha maelezo ya kila modeli, utaona vikomo tofauti vya Sonnet au Opus iwapo mpango wako unavitoa.
 
-Vipengele muhimu:
+Kikomo changu cha Codex kitaanza upya lini?
 
-- Ufuatiliaji wa muda halisi wa Claude (claude.ai) na ChatGPT/Codex (chatgpt.com)
-- Beji ya upau wa vidhibiti mara moja inayoonyesha asilimia yako ya juu zaidi ya utumiaji
+Baada ya kuingia kwenye ChatGPT, fungua kadi ya Codex. Karibu na kila kipindi utaona muda uliobaki kabla ya mgao kupatikana tena. Ikiwa akaunti ina nafasi za kuweka upya kikomo, idadi iliyobaki pia huonekana. Katika maelezo unaweza kukagua vikomo vya ziada kwa modeli au kipengele maalumu. Chagua kuonyesha kipindi au wiki kwenye ikoni ya upau wa vidhibiti.
 
-- Muktadha unaowekelea kwenye ukurasa umewekwa karibu kabisa na michango ya gumzo
-- Wijeti ya kapsuli inayoweza kukunjwa katika Kivuli DOM ili kuzuia migongano ya mtindo wa ukurasa wa mwenyeji
-- Ufuatiliaji wa uwezo wa Kikao (saa 5) na kila wiki (siku 7).
-- Masalio ya moja kwa moja inayoonyesha wakati kikomo chako kitawekwa upya
-- Kitufe cha kuonyesha upya unapohitaji na kusawazisha mandharinyuma kiotomatiki kila baada ya dakika 5
-- 100% ya faragha: inasoma moja kwa moja kutoka kwa vipindi vyako vya kivinjari vilivyothibitishwa
+- Aikoni ya upau — Tumia asilimia kubwa zaidi ya sasa miongoni mwa kadi zinazoonyeshwa.
+- claude.ai / chatgpt.com — Onyesha kapsuli ya matumizi inayokunjwa karibu na kisanduku cha ujumbe.
+- Onyesha kiasi kilichotumika au kilichobaki cha kila kikomo.
+- Chagua masasisho ya moja kwa moja au ya mwenyewe.
 
-Kwa nini watumiaji kuchagua AI Usage Tracker:
-- Upigaji kura wa utumiaji wa haraka na kiotomatiki bila upakiaji upya wa ukurasa mwenyewe
-- Kiolesura Kisafi ambacho huunganishwa bila mshono na violesura vya gumzo vya AI
-- Uwekaji mwendo bora wa kuweka misimbo nzito, kujifunza, au vipindi vya kuandika
-- Salama kwa muundo bila seva za nje, hakuna ufuatiliaji, na hakuna telemetry
-- Udhibiti rahisi wa paneli ya kando na chaguzi za kuwezesha / kuzima haraka
+Ingia kwenye claude.ai kwa matumizi ya Claude au kwenye ChatGPT kwa mgao wa Codex. Katika dirisha hilo unaweza pia kuona matumizi ya mpango wa Cursor, mgao wa Kimi Code na MiniMax, salio la Xiaomi MiMo na vikomo vya mipango ya kuandika msimbo ya GLM na Qwen. Ili kuona mgao wa mwezi wa OpenCode Go, ongeza ufunguo wa API kutoka kwenye dashibodi yake.
 
-Nzuri kwa:
-- Wasanidi programu na watumiaji wa nishati wanaotumia Msimbo wa Claude au ChatGPT huweka mipaka sana
-- Pamoja, Pro, na wasajili wa mpango wa Timu ambao wanataka kusoma wazi juu ya viwango vyao
-- Wataalamu na wanafunzi ambao wanataka kuzuia kukatiza mtiririko wao wa kina wa kazi
-- Mtu yeyote aliyechoka kupiga "umefikia kikomo chako" bila onyo la awali
+Kwa Cursor, unaweza kukagua matumizi katika kipindi cha malipo. Ikiwa mpango unaonyesha maelezo, utaona matumizi binafsi, mgao wa pamoja wa timu na matumizi yanayolipiwa kulingana na mahitaji kila moja kivyake. Kwa OpenCode Go unaweza pia kukagua bajeti na salio la malipo ya awali pamoja na mgao wa mwezi.
+
+Safu mbili hukusaidia kulinganisha Cursor na Codex, na safu moja hutoa nafasi zaidi ya kusoma bajeti za OpenCode Go. Chagua muda wa kusasisha kuanzia dakika moja hadi saa 24 au usasishe mwenyewe kabla ya kazi inayofuata. Takwimu za mwisho huhifadhiwa katika kivinjari.
 
 Msimbo wa chanzo: https://github.com/cupcakedev/ai-usage-extension

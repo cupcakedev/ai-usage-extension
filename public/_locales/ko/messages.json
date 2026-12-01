@@ -1,12 +1,12 @@
 {
   "appName": {
-    "message": "AI Usage Tracker: Claude·Codex 사용 한도"
+    "message": "AI Usage Tracker: Claude Code·Codex 사용 한도"
   },
   "appShortName": {
     "message": "AI Usage Tracker"
   },
   "appDescription": {
-    "message": "Claude와 ChatGPT(Codex)의 세션·주간 사용 한도를 팝업과 페이지 오버레이에서 확인하세요. 설정 불필요."
+    "message": "Claude의 5시간·주간 사용 한도와 ChatGPT 계정의 Codex 할당량을 확인하세요. 남은 비율과 한도가 초기화되기까지의 시간을 Chrome에서 볼 수 있습니다."
   },
   "popupTitle": {
     "message": "사용량"

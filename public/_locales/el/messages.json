@@ -1,12 +1,12 @@
 {
   "appName": {
-    "message": "AI Usage Tracker: όρια Claude και Codex"
+    "message": "AI Usage Tracker: όρια Claude Code και Codex"
   },
   "appShortName": {
     "message": "AI Usage Tracker"
   },
   "appDescription": {
-    "message": "Παρακολουθήστε τα όρια συνεδρίας και εβδομάδας για Claude και ChatGPT (Codex) σε αναδυόμενο παράθυρο και επικάλυψη."
+    "message": "Δες πόσο απομένει από το όριο 5 ωρών και την εβδομαδιαία ποσόστωση για το Claude και το Codex μέσω ChatGPT και πότε ανανεώνονται."
   },
   "popupTitle": {
     "message": "Χρήση"

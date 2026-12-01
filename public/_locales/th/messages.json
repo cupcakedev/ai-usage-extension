@@ -1,12 +1,12 @@
 {
   "appName": {
-    "message": "AI Usage Tracker: ลิมิตของ Claude และ Codex"
+    "message": "AI Usage Tracker: ลิมิตของ Claude Code และ Codex"
   },
   "appShortName": {
     "message": "AI Usage Tracker"
   },
   "appDescription": {
-    "message": "ติดตามลิมิตต่อเซสชันและรายสัปดาห์ของ Claude และ ChatGPT (Codex) ในป๊อปอัปและโอเวอร์เลย์บนหน้าเว็บ"
+    "message": "ดูโควตา Claude ที่เหลือในรอบ 5 ชั่วโมงและรายสัปดาห์ พร้อมโควตา Codex จากบัญชี ChatGPT และเวลานับถอยหลังก่อนรีเซ็ต"
   },
   "popupTitle": {
     "message": "การใช้งาน"

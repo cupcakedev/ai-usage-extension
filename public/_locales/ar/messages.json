@@ -1,12 +1,12 @@
 {
   "appName": {
-    "message": "AI Usage Tracker: حدود Claude و Codex"
+    "message": "AI Usage Tracker: حدود Claude Code و Codex"
   },
   "appShortName": {
     "message": "AI Usage Tracker"
   },
   "appDescription": {
-    "message": "تابع حدود الجلسة والأسبوع في Claude و ChatGPT (Codex) في نافذة منبثقة وطبقة على الصفحة. بدون إعداد."
+    "message": "تابع ما تبقى من حصة Claude لخمس ساعات وللأسبوع، وحصة Codex في حساب ChatGPT. اعرف متى تتجدد كل حصة من شريط أدوات Chrome."
   },
   "popupTitle": {
     "message": "الاستخدام"

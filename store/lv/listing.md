@@ -1,31 +1,22 @@
-AI lietojuma izsekotājs: Kvota un ierobežojumi Klodam, Codex ir pārlūkprogrammas paplašinājums cilvēkiem, kuri vēlas skaidrāku un paredzamāku AI palīga pieredzi. Sekojiet līdzi ziņojumu ierobežojumiem, skatiet reāllaika atpakaļskaitīšanu un parādiet neuzkrītošus lietošanas skaitītājus tieši pakalpojumu sniedzēja lapās, lai jūs varētu koncentrēties uz savu darbu, nepārkāpjot pēkšņus ierobežojumus.
+Pirms ilgāka darba ar Claude Code vai Codex atveriet paplašinājumu Chrome rīkjoslā. Ja jūsu plāns sniedz abus rādītājus, blakus redzēsiet atlikušo sesijas un nedēļas kvotu. Taimeris pie katras kvotas parāda laiku līdz tās atjaunošanai.
 
-Neatkarīgi no tā, vai izmantojat Claude un ChatGPT kodēšanai, rakstīšanai, izpētei vai dziļai problēmu risināšanai, AI lietojuma izsekotājs palīdz samazināt robežu bloku berzi un sniedz jums tiešu kontroli pār to, kā tiek uzraudzīta jūsu jauda. Jūs izvēlaties, kur tiek rādīts pārklājums un kā izsekot saviem ierobežojumiem.
+Kā pārbaudīt, cik daudz kvotas atlicis Claude Code?
 
-AI lietojuma izsekotājs atbalsta arī Kimi, MiniMax, Cursor un Xiaomi MiMo. Atkarībā no katra pakalpojumu sniedzēja konta datiem tas var parādīt sesijas, nedēļas, plāna, modeļa, bilances un atiestatīšanas laika informāciju. Nav nepieciešama API atslēga vai atsevišķa pieteikšanās: paplašinājums tiek lasīts tikai no pārlūkprogrammas jau autentificētajām nodrošinātāja sesijām.
+Pierakstieties vietnē claude.ai ar kontu, kuru izmantojat programmēšanai. Tērzēšana un Claude Code izmanto vienu abonementa kvotu. Sesijai joprojām var būt pieejami 80 %, lai gan visai nedēļai atlikuši tikai 10 %. Pirms ilga uzdevuma pārbaudiet abus taimerus. Ieslēdziet sadalījumu pa modeļiem, lai redzētu atsevišķus Sonnet vai Opus limitus, ja plāns par tiem sniedz datus.
 
-Galvenās funkcijas:
+Kad atjaunojas Codex limits?
 
-- Kloda (claude.ai) un ChatGPT/Codex (chatgpt.com) ierobežojumu reāllaika izsekošana
-- Īsumā rīkjoslas emblēma, kas parāda jūsu lielāko pašreizējo lietošanas procentu
-- Kontekstuāli lapas pārklājumi, kas atrodas tieši blakus tērzēšanas ievadei
-- Saliekams kapsulas logrīks programmā Shadow DOM, lai novērstu saimniekdatora lapas stila sadursmes
-- Sesiju (5 stundu) un iknedēļas (7 dienu) kapacitātes monitorings
-- Tiešraides atpakaļskaitīšana precīzi parāda, kad jūsu ierobežojumi tiks atiestatīti
-- Atsvaidzināšanas poga pēc pieprasījuma un automātiska fona sinhronizācija ik pēc 5 minūtēm
-- 100% privāts: lasa tieši no jūsu autentificētajām pārlūkprogrammas sesijām
+Kad esat pierakstījies ChatGPT, atveriet Codex kartīti. Katram pieejamajam periodam ir norādīts laiks līdz atjaunošanai. Ja kontam ir kredīti limita atiestatīšanai, redzams arī atlikušais skaits. Detalizētajā skatā var būt norādīti papildu ierobežojumi modeļiem vai funkcijām. Rīkjoslas ikonai izvēlieties sesijas vai nedēļas kvotu.
 
-Kāpēc lietotāji izvēlas AI lietojuma izsekotāju:
-- Ātra, automatizēta lietojuma aptauja bez manuālas lapas atkārtotas ielādes
-- Tīrāks lietotāja interfeiss, kas nemanāmi integrējas ar AI tērzēšanas saskarnēm
-- Labāks temps intensīvām kodēšanas, mācīšanās vai rakstīšanas sesijām
-- Drošs pēc konstrukcijas bez ārējiem serveriem, bez izsekošanas un bez telemetrijas
-- Vienkāršas sānu paneļa vadīklas ar ātras iespējošanas/atspējošanas opcijām
+- Rīkjoslas ikona — Izmantot lielāko pašreizējo procentu no redzamajām kartēm.
+- claude.ai / chatgpt.com — Rādīt saliekamo patēriņa kapsulu blakus ziņas laukam.
+- Rādiet, cik no katra limita ir izmantots vai atlicis.
+- Izvēlieties automātisku vai manuālu atjaunināšanu.
 
-Lieliski piemērots:
-- Izstrādātāji un pieredzējuši lietotāji, kuri izmanto Kloda kodu vai ChatGPT, ir stingri ierobežojumi
-- Plus, Pro un Team plānu abonenti, kuri vēlas skaidru informāciju par savām kvotām
-- Profesionāļi un studenti, kuri vēlas izvairīties no savas dziļās darba plūsmas pārtraukšanas
-- Ikviens, kuram ir apnicis sist bez iepriekšēja brīdinājuma “esat sasniedzis savu limitu”.
+Pierakstieties vietnē claude.ai vai, lai skatītu Codex datus, ChatGPT kontā. Tajā pašā logā varat pārbaudīt Cursor plāna lietojumu, Kimi Code un MiniMax kvotas, Xiaomi MiMo atlikumu un GLM un Qwen programmēšanas plānu limitus. Lai redzētu OpenCode Go mēneša kvotu, pievienojiet API atslēgu no konsoles.
+
+Cursor kartītē varat sekot lietojumam norēķinu periodā. Ja plānā ir šāds sadalījums, atsevišķi redzams personīgais patēriņš, komandas kopējā kvota un lietojums pēc pieprasījuma. OpenCode Go līdzās mēneša kvotai varat pārbaudīt budžetus un priekšapmaksas atlikumu.
+
+Divās kolonnās ir ērti salīdzināt Cursor ar Codex. Viena kolonna dod vairāk vietas OpenCode Go budžetu detaļām. Iestatiet atsvaidzināšanas intervālu no vienas minūtes līdz 24 stundām vai atsvaidziniet manuāli pirms nākamā uzdevuma. Pēdējie dati saglabājas pārlūkā.
 
 Avota kods: https://github.com/cupcakedev/ai-usage-extension

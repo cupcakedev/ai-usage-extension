@@ -1,31 +1,22 @@
-AI kasutamise jälgija: Claude'i kvoodid ja piirangud, Codex on brauserilaiend inimestele, kes soovivad selgemat ja prognoositavamat AI-abilise kogemust. Jälgige oma sõnumite piiranguid, vaadake reaalajas loendureid ja kuvage märkamatuid kasutusmõõdikuid otse teenusepakkuja lehtedel, et saaksite keskenduda oma tööle ilma äkilisi piiranguid tabamata.
+Enne pikemat tööd Claude Code’i või Codexiga ava laiendus Chrome’i tööriistaribal. Kui sinu pakett annab mõlemad näidud, näed kõrvuti seansi ja nädala kasutamata osa. Iga kvoodi juures näitab taimer, kui kaua on selle taastumiseni.
 
-Olenemata sellest, kas kasutate Claude'i ja ChatGPT-d kodeerimiseks, kirjutamiseks, uurimiseks või sügavate probleemide lahendamiseks, aitab AI Usage Tracker vähendada hõõrdumist piirplokkide tabamisel ja annab teile otsese kontrolli selle üle, kuidas teie võimsust jälgitakse. Saate valida, kus ülekate kuvatakse ja kuidas oma limiite jälgite.
+Kui palju on Claude Code’i kvoodist alles?
 
-AI Usage Tracker toetab ka Kimi, MiniMaxi, Cursorit ja Xiaomi MiMo. Sõltuvalt iga teenusepakkuja kontoandmetest võib see kuvada seansi, nädala, plaani, mudeli, saldo ja lähtestamise aja üksikasju. API-võtit ega eraldi sisselogimist pole vaja: laiendus loeb ainult brauseri juba autentitud pakkuja seanssidest.
+Logi claude.ai lehel sisse sama kontoga, millega programmeerid. Vestlused ja Claude Code kasutavad sama tellimuse kvooti. Seansist võib olla järel veel 80%, kuid nädalast vaid 10%. Enne pikka ülesannet kontrolli mõlemat taimerit. Kui pakett näitab Sonneti või Opuse eraldi piiranguid, saad need seadetes mudelipõhises vaates sisse lülitada.
 
-Põhifunktsioonid:
+Millal Codexi piirang lähtestub?
 
-- Claude'i (claude.ai) ja ChatGPT/Codexi (chatgpt.com) reaalajas limiidi jälgimine
-- Lihtne tööriistariba märk, mis näitab teie suurimat praegust kasutusprotsenti
-- Kontekstipõhised lehe ülekatted, mis paiknevad otse vestlussisendite kõrval
-- Varju-DOM-i kokkupandav kapslividin, et vältida hostilehe stiili kokkupõrkeid
-- Seansipõhine (5-tunnine) ja iganädalane (7-päevane) võimsuse monitooring
-- Reaalajas loendurid, mis näitavad täpselt, millal teie limiidid lähtestatakse
-- Nõudmisel värskendamise nupp ja automaatne tausta sünkroonimine iga 5 minuti järel
-- 100% privaatne: loeb otse teie enda autentitud brauseri seanssidest
+Ava Codexi kaart, kui oled ChatGPT-sse sisse logitud. Iga kasutusperioodi kõrval on aeg järgmise uuenduseni. Kui kontol on limiidi lähtestamise krediite, näed ka allesjäänud krediitide arvu. Üksikasjalik vaade võib näidata täiendavaid funktsiooni- või mudelipõhiseid piiranguid. Tööriistariba ikooni jaoks vali seansi- või nädalakvoot.
 
-Miks kasutajad valivad AI kasutamise jälgija:
-- Kiire, automaatne kasutusküsitlus ilma lehe käsitsi uuesti laadimiseta
-- puhtam kasutajaliides, mis integreerub sujuvalt AI vestlusliidestega
-- Parem tempo raskete kodeerimis-, õppimis- või kirjutamisseansside jaoks
-- Turvaline, ilma väliste serveriteta, jälgimise ja telemeetriata
-- Lihtsad külgpaneeli juhtnupud koos kiirete lubamis-/keelamisvalikutega
+- Tööriistariba ikoon — Kasuta nähtavate kaartide suurimat praegust protsenti.
+- claude.ai / chatgpt.com — Näita kokkupandavat kasutuskapslit sõnumivälja kõrval.
+- Näidake, kui palju igast limiidist on kasutatud või alles.
+- Valige automaatne või käsitsi värskendamine.
 
-Suurepärane:
-- Arendajad ja võimsad kasutajad, kes kasutavad Claude Code'i või ChatGPT suuri piiranguid
-- Plus-, Pro- ja Team-plaani tellijad, kes soovivad oma kvootidest selget ülevaadet saada
-- Spetsialistid ja üliõpilased, kes soovivad vältida oma sügava töövoo katkestamist
-- Igaüks, kes on väsinud ilma eelneva hoiatuseta tabamast "olete oma piirini jõudnud".
+Logi sisse claude.ai lehel või Codexi jaoks ChatGPT-s. Samast aknast näed Cursori paketi kasutust, Kimi Code’i ja MiniMaxi kvoote, Xiaomi MiMo saldot ning GLM-i ja Qweni programmeerimispakettide piiranguid. OpenCode Go kuukvoodi vaatamiseks lisa konsoolist oma API-võti.
+
+Cursoris saad jälgida arveldusperioodi kasutust. Kui pakett eristab isiklikku kasutust, tiimi ühist kvooti ja nõudluspõhist tarbimist, saad neid ka eraldi vaadata. OpenCode Gos näed kuukvoodi kõrval teenuse teatatud eelarveid ja ettemakstud jääki.
+
+Kahes veerus saad võrrelda näiteks Cursorit ja Codexit. Üks veerg annab OpenCode Go eelarvete üksikasjadele rohkem ruumi. Vali värskendusvahemik ühest minutist 24 tunnini või värskenda käsitsi enne järgmist ülesannet. Viimati loetud väärtused jäävad brauserisse.
 
 Lähtekood: https://github.com/cupcakedev/ai-usage-extension

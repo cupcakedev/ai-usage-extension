@@ -13,10 +13,6 @@ A ChatGPT-be bejelentkezve nyisd meg a Codex kártyáját. Minden elérhető id�
 - Mutassa, hogy az egyes korlátokból mennyi fogyott el vagy maradt.
 - Válasszon automatikus vagy kézi frissítést.
 
-Jelentkezz be a claude.ai oldalra, a Codexhez pedig a ChatGPT-be. Ugyanitt követheted a Cursor-csomagod használatát, a Kimi Code és a MiniMax kvótáit, a Xiaomi MiMo egyenlegét, valamint a GLM és a Qwen fejlesztői csomagjainak keretét. Az OpenCode Go havi keretéhez add meg a konzolból származó API-kulcsot.
-
-A Cursor esetében a számlázási időszak felhasználását követheted. Ha a csomagod közli az adatokat, külön láthatod az egyéni használatot, a csapat közös keretét és az igény szerint számlázott fogyasztást. Az OpenCode Gónál a havi keret mellett a költségkereteket és a feltöltött egyenleget is megnézheted.
-
-Két oszlopban egymás mellé kerülhet például a Cursor és a Codex. Egy oszlopban több hely jut az OpenCode Go költségkereteinek. Egy perc és 24 óra között állíthatsz be frissítési időközt, vagy új feladat előtt kézzel frissíthetsz. A böngésző tárolja a legutóbbi értékeket.
+Egy perc és 24 óra között állíthatsz be frissítési időközt, vagy új feladat előtt kézzel frissíthetsz. A böngésző tárolja a legutóbbi értékeket.
 
 Forráskód: https://github.com/cupcakedev/ai-usage-extension

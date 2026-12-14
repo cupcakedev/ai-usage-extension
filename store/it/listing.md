@@ -12,10 +12,6 @@ Apri la scheda Codex dopo aver effettuato l’accesso a ChatGPT. Per ciascun per
 - Su claude.ai e in ChatGPT puoi espandere l’indicatore accanto al campo del messaggio per controllare le quote durante la conversazione.
 - Scegli se mostrare la quota usata o quella residua. I dati si aggiornano ogni cinque minuti per impostazione predefinita. Puoi cambiare l’intervallo o aggiornarli manualmente.
 
-Accedi a claude.ai per vedere i consumi condivisi con Claude Code o a ChatGPT per controllare quelli di Codex. Nella stessa finestra trovi i consumi del piano Cursor, le quote di Kimi Code e MiniMax, il saldo Xiaomi MiMo e i limiti dei piani di programmazione GLM e Qwen. Per visualizzare la quota mensile di OpenCode Go, inserisci la chiave API della sua console.
-
-Per Cursor, controlla i consumi del ciclo di fatturazione. Se il piano li distingue, puoi vedere separatamente utilizzo personale, quota condivisa del team e consumi a richiesta. Per OpenCode Go puoi consultare i budget segnalati e il saldo prepagato insieme alla quota mensile.
-
-Tieni visibili solo le schede dei servizi che usi. Due colonne facilitano il confronto fra Cursor e Codex, mentre una colonna dà più spazio al dettaglio dei budget di OpenCode Go. Scegli un intervallo tra un minuto e 24 ore, oppure aggiorna manualmente prima del prossimo lavoro. Gli ultimi dati rimangono memorizzati nel browser.
+Scegli un intervallo tra un minuto e 24 ore, oppure aggiorna manualmente prima del prossimo lavoro. Gli ultimi dati rimangono memorizzati nel browser.
 
 Codice sorgente: https://github.com/cupcakedev/ai-usage-extension

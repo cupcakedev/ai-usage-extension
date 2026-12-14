@@ -13,10 +13,6 @@ Prisijungę prie „ChatGPT“ atverkite „Codex“ kortelę. Prie kiekvieno la
 - Rodykite, kiek kiekvieno limito išnaudota arba liko.
 - Pasirinkite automatinį arba rankinį atnaujinimą.
 
-Prisijunkite prie claude.ai, o norėdami matyti „Codex“ duomenis – prie „ChatGPT“. Tame pačiame lange galite tikrinti „Cursor“ plano naudojimą, „Kimi Code“ ir „MiniMax“ kvotas, „Xiaomi MiMo“ likutį bei GLM ir „Qwen Coding Plan“ ribas. Norėdami matyti „OpenCode Go“ mėnesio kvotą, pridėkite API raktą iš konsolės.
-
-„Cursor“ kortelėje galite stebėti naudojimą per atsiskaitymo laikotarpį. Jei planas pateikia šiuos duomenis, atskirai matysite asmeninį naudojimą, bendrą komandos kvotą ir naudojimą pagal poreikį. „OpenCode Go“ greta mėnesio kvotos galite patikrinti biudžetus ir iš anksto apmokėtą likutį.
-
-Dviejuose stulpeliuose patogu palyginti „Cursor“ su „Codex“, o viename lieka daugiau vietos „OpenCode Go“ biudžetams. Atnaujinimo intervalą nustatykite nuo minutės iki 24 valandų arba atnaujinkite rankiniu būdu prieš naują užduotį. Paskutiniai rodmenys išsaugomi naršyklėje.
+Atnaujinimo intervalą nustatykite nuo minutės iki 24 valandų arba atnaujinkite rankiniu būdu prieš naują užduotį. Paskutiniai rodmenys išsaugomi naršyklėje.
 
 Šaltinio kodas: https://github.com/cupcakedev/ai-usage-extension

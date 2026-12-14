@@ -13,10 +13,6 @@ Når nullstilles Codex-grensen min?
 - Vis hvor mye av hver grense som er brukt eller gjenstår.
 - Velg automatisk eller manuell oppdatering.
 
-Logg inn på claude.ai eller på ChatGPT for Codex. I samme vindu kan du se forbruket i Cursor, kvotene for Kimi Code og MiniMax, saldoen i Xiaomi MiMo og grensene for GLM og Qwen Coding Plan. Legg inn API-nøkkelen fra konsollen for å se månedskvoten i OpenCode Go.
-
-I Cursor kan du følge forbruket i faktureringsperioden. Hvis abonnementet skiller mellom personlig bruk, teamets felles kvote og bruk etter behov, kan du se disse hver for seg. I OpenCode Go kan du se budsjetter og forhåndsbetalt saldo sammen med månedsgrensen.
-
-To kolonner gjør det enklere å sammenligne Cursor og Codex. Én kolonne gir bedre plass til budsjettene i OpenCode Go. Velg et intervall fra ett minutt til 24 timer, eller oppdater manuelt før neste oppgave. Den siste målingen ligger lagret i nettleseren.
+Velg et intervall fra ett minutt til 24 timer, eller oppdater manuelt før neste oppgave. Den siste målingen ligger lagret i nettleseren.
 
 Kildekode: https://github.com/cupcakedev/ai-usage-extension

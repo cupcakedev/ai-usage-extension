@@ -13,10 +13,6 @@ Otvorite karticu Codex dok ste prijavljeni u ChatGPT. Uz svako dostupno razdoblj
 - Prikažite koliko je svakog ograničenja iskorišteno ili preostalo.
 - Odaberite automatsko ili ručno osvježavanje.
 
-Prijavite se na claude.ai ili, za Codex, u ChatGPT. U istom prozoru provjerite potrošnju plana Cursor, kvote za Kimi Code i MiniMax, saldo Xiaomi MiMo te limite planova GLM i Qwen Coding Plan. Mjesečnu kvotu za OpenCode Go možete vidjeti kad dodate API ključ iz konzole usluge.
-
-U Cursoru možete pratiti potrošnju tijekom obračunskog razdoblja. Ako plan nudi te podatke, odvojeno ćete vidjeti osobnu potrošnju, zajedničku kvotu tima i korištenje na zahtjev. U OpenCode Go uz mjesečnu kvotu možete provjeriti i proračune te stanje unaprijed plaćenih sredstava.
-
-Dva stupca korisna su za usporedbu Cursora i Codexa, dok jedan daje više prostora za pregled proračuna u OpenCode Go. Interval osvježavanja možete postaviti od jedne minute do 24 sata ili osvježiti ručno prije sljedećeg zadatka. Zadnje očitane vrijednosti ostaju spremljene u pregledniku.
+Interval osvježavanja možete postaviti od jedne minute do 24 sata ili osvježiti ručno prije sljedećeg zadatka. Zadnje očitane vrijednosti ostaju spremljene u pregledniku.
 
 Izvorni kod: https://github.com/cupcakedev/ai-usage-extension

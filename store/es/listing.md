@@ -12,10 +12,6 @@ Abre la tarjeta de Codex con tu cuenta de ChatGPT conectada. Cada periodo que of
 - En claude.ai y en ChatGPT puedes desplegar el indicador junto al cuadro de texto y consultar el límite sin salir de la conversación.
 - Elige si prefieres ver la cuota consumida o la disponible. Los datos se actualizan cada cinco minutos de forma predeterminada. Puedes cambiar el intervalo o actualizarlos a mano.
 
-Inicia sesión en claude.ai para ver el consumo que compartes con Claude Code, o en ChatGPT para consultar tu cuota de Codex. En la misma ventana puedes ver el uso de tu plan de Cursor, las cuotas de Kimi Code y MiniMax, el saldo de Xiaomi MiMo y los límites de los planes de programación de GLM y Qwen. Para consultar la cuota mensual de OpenCode Go, añade la clave API de su consola.
-
-En Cursor puedes comprobar el consumo del ciclo de facturación y distinguir el uso personal, la cuota compartida del equipo y el consumo bajo demanda si el plan los desglosa. En OpenCode Go puedes consultar los presupuestos y el saldo de prepago junto al límite mensual.
-
-Si utilizas varias herramientas, deja visibles las tarjetas que necesitas. Dos columnas facilitan comparar, por ejemplo, Cursor con Codex. Una sola columna deja más espacio para los presupuestos de OpenCode Go. El intervalo se puede ajustar entre un minuto y 24 horas. Con la actualización manual, los últimos datos se conservan en el navegador y puedes pedir una lectura nueva antes de empezar.
+El intervalo se puede ajustar entre un minuto y 24 horas. Con la actualización manual, los últimos datos se conservan en el navegador y puedes pedir una lectura nueva antes de empezar.
 
 Código fuente: https://github.com/cupcakedev/ai-usage-extension

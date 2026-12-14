@@ -13,10 +13,6 @@ Otwórz kartę Codex po zalogowaniu się w ChatGPT. Przy każdym dostępnym okre
 - Pokazuj, ile z każdego limitu zużyto lub pozostało.
 - Wybierz automatyczne lub ręczne odświeżanie.
 
-Zaloguj się w claude.ai lub w ChatGPT, aby odczytać limit Codex. W tym samym oknie sprawdzisz zużycie planu Cursor, limity Kimi Code i MiniMax, saldo Xiaomi MiMo oraz limity planów programistycznych GLM i Qwen. Aby zobaczyć miesięczny limit OpenCode Go, dodaj klucz API z konsoli tej usługi.
-
-W Cursor sprawdzisz zużycie w okresie rozliczeniowym. Jeśli plan podaje te dane, osobno zobaczysz użycie indywidualne, współdzieloną pulę zespołu i użycie na żądanie. W OpenCode Go obok miesięcznej kwoty możesz także sprawdzić dostępne budżety i saldo przedpłacone.
-
-W dwóch kolumnach łatwiej porównać Cursor z Codex, a jedna daje więcej miejsca na budżety OpenCode Go. Ustaw odstęp między odświeżeniami od minuty do 24 godzin lub odświeżaj ręcznie przed kolejnym zadaniem. Ostatni odczyt pozostaje zapisany w przeglądarce.
+Ustaw odstęp między odświeżeniami od minuty do 24 godzin lub odświeżaj ręcznie przed kolejnym zadaniem. Ostatni odczyt pozostaje zapisany w przeglądarce.
 
 Kod źródłowy: https://github.com/cupcakedev/ai-usage-extension

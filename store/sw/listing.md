@@ -13,10 +13,6 @@ Baada ya kuingia kwenye ChatGPT, fungua kadi ya Codex. Karibu na kila kipindi ut
 - Onyesha kiasi kilichotumika au kilichobaki cha kila kikomo.
 - Chagua masasisho ya moja kwa moja au ya mwenyewe.
 
-Ingia kwenye claude.ai kwa matumizi ya Claude au kwenye ChatGPT kwa mgao wa Codex. Katika dirisha hilo unaweza pia kuona matumizi ya mpango wa Cursor, mgao wa Kimi Code na MiniMax, salio la Xiaomi MiMo na vikomo vya mipango ya kuandika msimbo ya GLM na Qwen. Ili kuona mgao wa mwezi wa OpenCode Go, ongeza ufunguo wa API kutoka kwenye dashibodi yake.
-
-Kwa Cursor, unaweza kukagua matumizi katika kipindi cha malipo. Ikiwa mpango unaonyesha maelezo, utaona matumizi binafsi, mgao wa pamoja wa timu na matumizi yanayolipiwa kulingana na mahitaji kila moja kivyake. Kwa OpenCode Go unaweza pia kukagua bajeti na salio la malipo ya awali pamoja na mgao wa mwezi.
-
-Safu mbili hukusaidia kulinganisha Cursor na Codex, na safu moja hutoa nafasi zaidi ya kusoma bajeti za OpenCode Go. Chagua muda wa kusasisha kuanzia dakika moja hadi saa 24 au usasishe mwenyewe kabla ya kazi inayofuata. Takwimu za mwisho huhifadhiwa katika kivinjari.
+Chagua muda wa kusasisha kuanzia dakika moja hadi saa 24 au usasishe mwenyewe kabla ya kazi inayofuata. Takwimu za mwisho huhifadhiwa katika kivinjari.
 
 Msimbo wa chanzo: https://github.com/cupcakedev/ai-usage-extension

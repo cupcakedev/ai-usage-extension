@@ -13,10 +13,6 @@ Deschide cardul Codex după ce te-ai conectat la ChatGPT. Pentru fiecare perioad
 - Afișați cât s-a folosit sau cât a rămas din fiecare limită.
 - Alegeți actualizări automate sau manuale.
 
-Conectează-te la claude.ai sau, pentru Codex, la ChatGPT. În aceeași fereastră poți vedea consumul din Cursor, cotele pentru Kimi Code și MiniMax, soldul Xiaomi MiMo și limitele planurilor de programare GLM și Qwen. Pentru cota lunară OpenCode Go adaugă cheia API din consola serviciului.
-
-În Cursor poți urmări consumul pe ciclul de facturare. Dacă planul le raportează, vezi separat consumul personal, cota comună a echipei și utilizarea la cerere. În OpenCode Go poți verifica și bugetele disponibile și soldul preplătit, alături de cota lunară.
-
-Două coloane te ajută să compari Cursor cu Codex. O singură coloană oferă mai mult loc pentru bugetele OpenCode Go. Alege un interval de actualizare între un minut și 24 de ore sau actualizează manual înainte de următoarea sarcină. Ultimele valori rămân salvate în browser.
+Alege un interval de actualizare între un minut și 24 de ore sau actualizează manual înainte de următoarea sarcină. Ultimele valori rămân salvate în browser.
 
 Cod sursă: https://github.com/cupcakedev/ai-usage-extension

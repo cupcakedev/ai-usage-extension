@@ -15,14 +15,6 @@ Keep your quota in view while you work
 - On claude.ai and ChatGPT, expand the meter beside the message box to check usage as you write. Collapse it again to make room for the conversation.
 - Switch between percentage used and percentage remaining. If one view says 72% used, the other shows 28% left.
 
-What can I track alongside Claude and Codex?
-
-- Cursor. Check your plan usage against the billing cycle. Accounts that report separate personal, pooled team or on-demand usage can display those figures in the detailed view.
-- Kimi Code and MiniMax. Check the coding allowance left in your Kimi session or week. For MiniMax Token Plan, compare the usage windows reported for individual models.
-- Xiaomi MiMo. View your prepaid balance and token plan usage when available. Choose which figures to keep on the card.
-- GLM Coding Plan and Qwen Coding Plan. Check session and weekly quotas. GLM can use your z.ai session or an API key entered in settings.
-- OpenCode Go. Connect your Console API key to see rolling, weekly and monthly usage, along with reported budgets and prepaid balance.
-
 Getting started
 
 Sign in to the services you use in the same Chrome profile, pin AI Usage Tracker and open the popup. Start with the two default cards or add providers in settings. A two-column layout lets you compare accounts, while a single column gives each card more room. Usage refreshes every five minutes by default. Set your own interval from one minute to 24 hours, or switch to manual refresh and check just before a task. The latest usage snapshot is cached in your browser.

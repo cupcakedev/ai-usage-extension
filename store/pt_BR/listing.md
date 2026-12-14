@@ -12,10 +12,6 @@ Com sua conta do ChatGPT conectada, abra o cartão do Codex. Cada período dispo
 - No claude.ai e no ChatGPT, abra o indicador ao lado do campo de mensagem para consultar sua cota durante a conversa.
 - Escolha entre ver o percentual usado ou o que ainda resta. Por padrão, os dados são atualizados a cada cinco minutos. Você pode ajustar o intervalo ou atualizar manualmente.
 
-Entre em claude.ai para consultar o consumo compartilhado com o Claude Code ou no ChatGPT para ver o do Codex. Na mesma janela, confira o uso do seu plano do Cursor, as cotas do Kimi Code e do MiniMax, o saldo do Xiaomi MiMo e os planos de programação do GLM e do Qwen. Para ver a cota mensal do OpenCode Go, adicione a chave de API do console.
-
-No Cursor, confira o uso no ciclo de cobrança. Se o plano discriminar os dados, você verá separadamente o consumo pessoal, a cota compartilhada da equipe e o uso sob demanda. No OpenCode Go, consulte os orçamentos informados e o saldo pré-pago junto com o limite mensal.
-
-Mantenha visíveis os serviços que você usa. Duas colunas facilitam comparar Cursor e Codex, enquanto uma coluna dá mais espaço para os detalhes de orçamento do OpenCode Go. Ajuste o intervalo entre um minuto e 24 horas ou atualize manualmente antes de uma tarefa. Os últimos dados ficam salvos no navegador.
+Ajuste o intervalo entre um minuto e 24 horas ou atualize manualmente antes de uma tarefa. Os últimos dados ficam salvos no navegador.
 
 Código-fonte: https://github.com/cupcakedev/ai-usage-extension

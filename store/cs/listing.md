@@ -13,10 +13,6 @@ Otevřete kartu Codex po přihlášení do ChatGPT. U každého dostupného obdo
 - Zobrazte, kolik z každého limitu je využito nebo zbývá.
 - Vyberte automatické nebo ruční obnovení.
 
-Přihlaste se na claude.ai nebo pro Codex do ChatGPT. Ve stejném okně zkontrolujete čerpání tarifu Cursor, kvóty Kimi Code a MiniMax, zůstatek Xiaomi MiMo i limity plánů GLM a Qwen Coding Plan. Pro zobrazení měsíční kvóty OpenCode Go přidejte klíč API z konzole služby.
-
-V Cursoru můžete sledovat čerpání v průběhu fakturačního období. Pokud tarif poskytuje podrobnosti, uvidíte zvlášť osobní spotřebu, společnou kvótu týmu a využití na vyžádání. V OpenCode Go najdete vedle měsíčního limitu i dostupné rozpočty a předplacený zůstatek.
-
-Dva sloupce usnadní srovnání například Cursoru a Codexu. Jeden sloupec poskytne více místa rozpočtům OpenCode Go. Interval aktualizace lze nastavit od jedné minuty do 24 hodin. V ručním režimu zůstávají poslední hodnoty v prohlížeči a před další úlohou si vyžádáte nové.
+Interval aktualizace lze nastavit od jedné minuty do 24 hodin. V ručním režimu zůstávají poslední hodnoty v prohlížeči a před další úlohou si vyžádáte nové.
 
 Zdrojový kód: https://github.com/cupcakedev/ai-usage-extension

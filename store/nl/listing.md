@@ -13,10 +13,6 @@ Open de Codex-kaart terwijl je bent ingelogd op ChatGPT. Je ziet voor elke besch
 - Toon hoeveel van elke limiet is gebruikt of resterend is.
 - Kies automatisch of handmatig vernieuwen.
 
-Log in op claude.ai of voor Codex op ChatGPT. In hetzelfde venster zie je het verbruik van je Cursor-abonnement, de quota van Kimi Code en MiniMax, je Xiaomi MiMo-tegoed en de limieten van de GLM- en Qwen Coding Plans. Met je API-sleutel uit de OpenCode-console bekijk je ook je maandquotum voor OpenCode Go.
-
-Bekijk bij Cursor het verbruik binnen de factuurperiode. Persoonlijk gebruik, het gedeelde teamtegoed en gebruik op aanvraag kunnen apart worden weergegeven als je abonnement die gegevens levert. Bij OpenCode Go kun je ook budgetten en je vooruitbetaalde saldo naast het maandquotum bekijken.
-
-Houd alleen de kaarten in beeld die je gebruikt. Met twee kolommen kun je Cursor en Codex naast elkaar vergelijken. Eén kolom geeft meer ruimte voor bijvoorbeeld OpenCode Go-budgetten. Stel het interval in van één minuut tot 24 uur of ververs handmatig vlak voor je volgende taak. De laatste meting blijft lokaal beschikbaar.
+Stel het interval in van één minuut tot 24 uur of ververs handmatig vlak voor je volgende taak. De laatste meting blijft lokaal beschikbaar.
 
 Broncode: https://github.com/cupcakedev/ai-usage-extension

@@ -13,10 +13,6 @@ ChatGPT hesabınıza giriş yaptıktan sonra Codex kartını açın. Her kullan�
 - Her limitin ne kadarının kullanıldığını veya kaldığını gösterin.
 - Otomatik veya elle yenilemeyi seçin.
 
-claude.ai hesabınıza, Codex içinse ChatGPT’ye giriş yapın. Aynı pencereden Cursor planınızdaki kullanımı, Kimi Code ve MiniMax kotalarını, Xiaomi MiMo bakiyesini ve GLM ile Qwen kodlama planlarının limitlerini takip edebilirsiniz. OpenCode Go aylık kotası için konsoldaki API anahtarınızı ekleyin.
-
-Cursor için fatura dönemi içindeki kullanımı kontrol edebilirsiniz. Planınız bu ayrıntıları sağlıyorsa kişisel kullanım, ekibin ortak kotası ve talep üzerine kullanım ayrı ayrı görünür. OpenCode Go’da aylık kotanın yanında bütçeleri ve ön ödemeli bakiyeyi de inceleyebilirsiniz.
-
-İki sütunlu düzen Cursor ile Codex’i yan yana karşılaştırmayı kolaylaştırır. Tek sütun OpenCode Go bütçelerinin ayrıntıları için daha geniş yer sağlar. Yenileme aralığını bir dakika ile 24 saat arasında ayarlayabilir veya yeni bir işe başlamadan önce elle yenileyebilirsiniz. Son alınan değerler tarayıcıda saklanır.
+Yenileme aralığını bir dakika ile 24 saat arasında ayarlayabilir veya yeni bir işe başlamadan önce elle yenileyebilirsiniz. Son alınan değerler tarayıcıda saklanır.
 
 Kaynak kodu: https://github.com/cupcakedev/ai-usage-extension

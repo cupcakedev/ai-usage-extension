@@ -13,10 +13,6 @@ Buka kad Codex selepas log masuk ke ChatGPT. Setiap tempoh disertakan dengan mas
 - Tunjukkan berapa banyak setiap had yang telah digunakan atau berbaki.
 - Pilih kemas kini automatik atau manual.
 
-Log masuk ke claude.ai untuk melihat penggunaan Claude atau ke ChatGPT untuk Codex. Dalam tetingkap yang sama, semak penggunaan pelan Cursor, kuota Kimi Code dan MiniMax, baki Xiaomi MiMo serta had pelan pengekodan GLM dan Qwen. Untuk melihat kuota bulanan OpenCode Go, tambahkan kunci API daripada konsol perkhidmatan itu.
-
-Bagi Cursor, anda boleh menyemak penggunaan dalam kitaran bil. Jika pelan memberikan pecahan, penggunaan peribadi, kuota bersama pasukan dan penggunaan atas permintaan dipaparkan secara berasingan. Bagi OpenCode Go, anda juga boleh menyemak belanjawan dan baki prabayar bersama kuota bulanan.
-
-Susunan dua lajur memudahkan perbandingan antara Cursor dengan Codex. Satu lajur memberi lebih ruang untuk butiran belanjawan OpenCode Go. Tetapkan selang kemas kini antara satu minit hingga 24 jam atau muat semula secara manual sebelum tugas seterusnya. Bacaan terakhir disimpan dalam pelayar.
+Tetapkan selang kemas kini antara satu minit hingga 24 jam atau muat semula secara manual sebelum tugas seterusnya. Bacaan terakhir disimpan dalam pelayar.
 
 Kod sumber: https://github.com/cupcakedev/ai-usage-extension

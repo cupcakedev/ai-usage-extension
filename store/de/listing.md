@@ -12,10 +12,6 @@ Wann wird mein Codex-Limit zurückgesetzt?
 - Auf claude.ai und in ChatGPT kannst du die Anzeige neben dem Eingabefeld ausklappen und direkt im Chat zwischen Sitzung und Woche vergleichen.
 - Wähle, ob du die verbrauchte oder die verbleibende Quote sehen möchtest. Die Werte werden standardmäßig alle fünf Minuten aktualisiert. Du kannst das Intervall ändern oder sie manuell abrufen.
 
-Melde dich bei claude.ai oder für Codex bei ChatGPT an. Im selben Fenster kannst du die Nutzung deines Cursor-Tarifs, die Kontingente von Kimi Code und MiniMax sowie dein Guthaben bei Xiaomi MiMo prüfen. Auch die Coding-Pläne von GLM und Qwen werden unterstützt. Für das Monatskontingent von OpenCode Go hinterlegst du deinen API-Schlüssel aus der Konsole.
-
-Bei Cursor lohnt sich ein Blick auf den Abrechnungszeitraum. Je nach Tarif lassen sich persönliche Nutzung, gemeinsames Teamkontingent und Zusatzverbrauch getrennt anzeigen. In OpenCode Go kannst du neben dem Monatslimit auch ein gemeldetes Budget und das verbleibende Guthaben prüfen.
-
-Wenn du mehrere Dienste nutzt, blende nur die passenden Karten ein. In zwei Spalten stehen etwa Cursor und Codex direkt nebeneinander. Für Budgetdetails bei OpenCode Go bietet die einspaltige Ansicht mehr Platz. Das Aktualisierungsintervall reicht von einer Minute bis zu 24 Stunden. Im manuellen Modus kannst du die im Browser gespeicherten Werte vor der nächsten Aufgabe gezielt auffrischen.
+Das Aktualisierungsintervall reicht von einer Minute bis zu 24 Stunden. Im manuellen Modus kannst du die im Browser gespeicherten Werte vor der nächsten Aufgabe gezielt auffrischen.
 
 Quellcode: https://github.com/cupcakedev/ai-usage-extension

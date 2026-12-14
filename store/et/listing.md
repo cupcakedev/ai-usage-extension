@@ -13,10 +13,6 @@ Ava Codexi kaart, kui oled ChatGPT-sse sisse logitud. Iga kasutusperioodi kõrva
 - Näidake, kui palju igast limiidist on kasutatud või alles.
 - Valige automaatne või käsitsi värskendamine.
 
-Logi sisse claude.ai lehel või Codexi jaoks ChatGPT-s. Samast aknast näed Cursori paketi kasutust, Kimi Code’i ja MiniMaxi kvoote, Xiaomi MiMo saldot ning GLM-i ja Qweni programmeerimispakettide piiranguid. OpenCode Go kuukvoodi vaatamiseks lisa konsoolist oma API-võti.
-
-Cursoris saad jälgida arveldusperioodi kasutust. Kui pakett eristab isiklikku kasutust, tiimi ühist kvooti ja nõudluspõhist tarbimist, saad neid ka eraldi vaadata. OpenCode Gos näed kuukvoodi kõrval teenuse teatatud eelarveid ja ettemakstud jääki.
-
-Kahes veerus saad võrrelda näiteks Cursorit ja Codexit. Üks veerg annab OpenCode Go eelarvete üksikasjadele rohkem ruumi. Vali värskendusvahemik ühest minutist 24 tunnini või värskenda käsitsi enne järgmist ülesannet. Viimati loetud väärtused jäävad brauserisse.
+Vali värskendusvahemik ühest minutist 24 tunnini või värskenda käsitsi enne järgmist ülesannet. Viimati loetud väärtused jäävad brauserisse.
 
 Lähtekood: https://github.com/cupcakedev/ai-usage-extension

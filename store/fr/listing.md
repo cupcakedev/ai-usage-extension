@@ -12,10 +12,6 @@ Ouvrez la carte Codex avec votre compte ChatGPT connecté. Chaque période dispo
 - Sur claude.ai et dans ChatGPT, dépliez la jauge près du champ de saisie pour consulter vos limites en cours de conversation.
 - Les données sont actualisées toutes les cinq minutes par défaut. Vous pouvez modifier cet intervalle ou choisir de les actualiser à la demande.
 
-Connectez-vous à claude.ai pour retrouver la consommation partagée avec Claude Code, ou à ChatGPT pour consulter celle de Codex. La même fenêtre affiche aussi la consommation de votre forfait Cursor, les quotas de Kimi Code et MiniMax, le solde Xiaomi MiMo et les quotas des offres GLM et Qwen Coding Plan. Pour suivre le quota mensuel d’OpenCode Go, ajoutez votre clé API depuis sa console.
-
-Pour Cursor, vérifiez où vous en êtes dans le cycle de facturation. Lorsque le forfait distingue l’usage individuel, la réserve partagée de l’équipe et l’usage à la demande, ces montants apparaissent séparément. Pour OpenCode Go, vous pouvez aussi consulter les budgets communiqués par le service et le solde prépayé.
-
-Pour suivre plusieurs abonnements, gardez les cartes qui vous intéressent et disposez-les sur deux colonnes. Une seule colonne laisse davantage de place aux détails, par exemple pour consulter un budget OpenCode Go. Réglez la fréquence de mise à jour entre une minute et 24 heures ou actualisez manuellement avant de commencer. Les dernières valeurs restent consultables dans le navigateur.
+Réglez la fréquence de mise à jour entre une minute et 24 heures ou actualisez manuellement avant de commencer. Les dernières valeurs restent consultables dans le navigateur.
 
 Code source: https://github.com/cupcakedev/ai-usage-extension

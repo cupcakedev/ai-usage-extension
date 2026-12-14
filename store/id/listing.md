@@ -13,10 +13,6 @@ Buka kartu Codex setelah masuk ke ChatGPT. Waktu menuju reset ditampilkan di sam
 - Tampilkan berapa banyak dari setiap batas yang terpakai atau tersisa.
 - Pilih pembaruan otomatis atau manual.
 
-Masuk ke claude.ai untuk melihat penggunaan Claude, atau ke ChatGPT untuk Codex. Di jendela yang sama, periksa pemakaian paket Cursor, kuota Kimi Code dan MiniMax, saldo Xiaomi MiMo, serta batas paket coding GLM dan Qwen. Untuk melihat kuota bulanan OpenCode Go, tambahkan kunci API dari konsol layanan tersebut.
-
-Di Cursor, periksa pemakaian dalam siklus penagihan. Jika paket menyediakan rinciannya, pemakaian pribadi, kuota bersama tim, dan pemakaian sesuai permintaan bisa dilihat secara terpisah. Untuk OpenCode Go, Anda juga dapat memeriksa anggaran serta saldo prabayar bersama kuota bulanan.
-
-Dua kolom memudahkan perbandingan antara Cursor dan Codex. Satu kolom memberi lebih banyak ruang untuk rincian anggaran OpenCode Go. Atur interval pembaruan dari satu menit hingga 24 jam, atau segarkan secara manual sebelum pekerjaan berikutnya. Hasil pembacaan terakhir tersimpan di browser.
+Atur interval pembaruan dari satu menit hingga 24 jam, atau segarkan secara manual sebelum pekerjaan berikutnya. Hasil pembacaan terakhir tersimpan di browser.
 
 Kode sumber: https://github.com/cupcakedev/ai-usage-extension

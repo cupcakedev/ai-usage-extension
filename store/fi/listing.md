@@ -13,10 +13,6 @@ Avaa Codex-kortti, kun olet kirjautunut ChatGPT:hen. Näet kunkin käyttöjakson
 - Näytä, kuinka paljon kustakin rajasta on käytetty tai jäljellä.
 - Valitse automaattinen tai manuaalinen päivitys.
 
-Kirjaudu claude.ai-palveluun tai Codexia varten ChatGPT:hen. Samasta ikkunasta näet Cursorin käytön, Kimi Coden ja MiniMaxin kiintiöt, Xiaomi MiMon saldon sekä GLM- ja Qwen Coding Plan -tilausten rajat. OpenCode Gon kuukausikiintiön saat näkyviin lisäämällä konsolin API-avaimen.
-
-Cursorissa voit seurata laskutuskauden kulutusta. Henkilökohtainen käyttö, tiimin yhteinen kiintiö ja kysynnän mukaan laskutettava käyttö näkyvät erikseen, jos tilauksesi ilmoittaa ne. OpenCode Gossa näet kuukausikiintiön lisäksi palvelun ilmoittamat budjetit ja ennakkoon maksetun saldon.
-
-Kahdessa sarakkeessa voit vertailla esimerkiksi Cursorin ja Codexin käyttöä rinnakkain. Yhdessä sarakkeessa OpenCode Gon budjeteille jää enemmän tilaa. Päivitysväliksi voi asettaa minuutista 24 tuntiin. Manuaalitilassa edellinen mittaus säilyy selaimessa, ja uuden voi noutaa ennen seuraavaa tehtävää.
+Päivitysväliksi voi asettaa minuutista 24 tuntiin. Manuaalitilassa edellinen mittaus säilyy selaimessa, ja uuden voi noutaa ennen seuraavaa tehtävää.
 
 Lähdekoodi: https://github.com/cupcakedev/ai-usage-extension

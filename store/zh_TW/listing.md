@@ -13,10 +13,6 @@ Codex 的用量上限何時重設？
 - 顯示每項額度的已用量或剩餘量。
 - 選擇自動或手動更新。
 
-登入 claude.ai 可查看與 Claude Code 共用的訂閱額度。若要查看 Codex，請登入對應的 ChatGPT 帳戶。在同一個視窗也能查看 Cursor 方案用量、Kimi Code 和 MiniMax 配額、Xiaomi MiMo 餘額，以及 GLM 和 Qwen 程式開發方案的用量。輸入 OpenCode 主控台的 API 金鑰後，即可查看 OpenCode Go 每月額度。
-
-使用 Cursor 時，可以依帳單週期查看用量。若方案分別提供個人用量、團隊共享額度和隨用隨付的用量，可在明細中查看各項數值。在 OpenCode Go 中，也能將當月預算與預付餘額一起查看。
-
-經常切換工具時，可以用雙欄排列對照 Cursor 與 Codex。查看 OpenCode Go 的預算明細時，換成單欄會有更多空間。自動更新間隔可設為 1 分鐘到 24 小時。改用手動更新後，瀏覽器會保留上次取得的數值，開始下一項工作前再重新整理即可。
+自動更新間隔可設為 1 分鐘到 24 小時。改用手動更新後，瀏覽器會保留上次取得的數值，開始下一項工作前再重新整理即可。
 
 原始碼：https://github.com/cupcakedev/ai-usage-extension

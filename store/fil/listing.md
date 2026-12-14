@@ -13,10 +13,6 @@ Buksan ang Codex card habang naka-sign in sa ChatGPT. Makikita sa tabi ng bawat 
 - Ipakita kung gaano karami sa bawat limitasyon ang nagamit o natitira.
 - Pumili ng awtomatiko o manwal na pag-update.
 
-Mag-sign in sa claude.ai para sa paggamit ng Claude o sa ChatGPT para sa Codex. Sa parehong window, puwede mong tingnan ang paggamit ng Cursor plan, mga quota ng Kimi Code at MiniMax, balanse sa Xiaomi MiMo at mga limitasyon ng coding plan ng GLM at Qwen. Para makita ang buwanang quota ng OpenCode Go, idagdag ang API key mula sa console nito.
-
-Sa Cursor, makikita ang paggamit sa loob ng billing cycle. Kung ibinibigay ng plan ang detalye, magkahiwalay mong makikita ang personal na paggamit, quota na pinaghahatian ng team at on-demand na paggamit. Sa OpenCode Go, makikita rin ang mga budget at prepaid na balanse kasama ng buwanang quota.
-
-Sa dalawang column, madaling paghambingin ang Cursor at Codex. Sa iisang column, mas maluwag basahin ang mga budget ng OpenCode Go. Pumili ng pagitan ng mga update mula isang minuto hanggang 24 oras o mag-refresh nang mano-mano bago ang susunod na gawain. Naka-save sa browser ang pinakahuling datos.
+Pumili ng pagitan ng mga update mula isang minuto hanggang 24 oras o mag-refresh nang mano-mano bago ang susunod na gawain. Naka-save sa browser ang pinakahuling datos.
 
 Source code: https://github.com/cupcakedev/ai-usage-extension

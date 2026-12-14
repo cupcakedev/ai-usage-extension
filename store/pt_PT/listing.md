@@ -13,10 +13,6 @@ Com a sessão iniciada no ChatGPT, abra o cartão do Codex. Cada período dispon
 - Mostre quanto de cada limite foi utilizado ou ainda resta.
 - Escolha atualizações automáticas ou manuais.
 
-Inicie sessão em claude.ai para consultar o consumo partilhado com o Claude Code, ou no ChatGPT para ver a quota do Codex. Na mesma janela pode consultar o seu plano do Cursor, as quotas do Kimi Code e do MiniMax, o saldo do Xiaomi MiMo e os planos de programação do GLM e do Qwen. Para ver a quota mensal do OpenCode Go, introduza a chave de API da consola.
-
-No Cursor pode consultar o consumo durante o ciclo de faturação. Se o plano fornecer os detalhes, verá em separado o uso individual, a quota partilhada pela equipa e o consumo a pedido. No OpenCode Go pode consultar os orçamentos e o saldo pré-pago juntamente com o limite mensal.
-
-Mantenha visíveis os cartões dos serviços que utiliza. Duas colunas facilitam a comparação entre Cursor e Codex. Uma coluna dá mais espaço aos detalhes dos orçamentos do OpenCode Go. Escolha um intervalo entre um minuto e 24 horas ou atualize manualmente antes de começar. Os últimos dados ficam guardados no navegador.
+Escolha um intervalo entre um minuto e 24 horas ou atualize manualmente antes de começar. Os últimos dados ficam guardados no navegador.
 
 Código fonte: https://github.com/cupcakedev/ai-usage-extension

@@ -41,6 +41,7 @@ export const PROVIDER_IDS: ProviderId[] = [
   'glm',
   'qwen',
   'opencode',
+  'gemini',
 ];
 
 /**
@@ -50,7 +51,8 @@ export const PROVIDER_IDS: ProviderId[] = [
  * - `models` needs a non-empty breakdown — Kimi and MiMo always report an empty list.
  * - `plan` is a footnote skipped for Claude, whose snapshot pins the plan to 'unknown',
  *   and Codex, whose snapshot has no plan field at all.
- * - `summary` is the balance or spend footnote MiMo, Cursor and OpenCode produce.
+ * - `summary` is the balance or spend footnote MiMo, Cursor and OpenCode produce, and the
+ *   main account footnote for Gemini.
  * Metrics outside this list would be dead toggles, so they are neither offered nor stored.
  */
 export const PROVIDER_SUPPORTED_METRICS: Record<ProviderId, ProviderMetric[]> = {
@@ -63,6 +65,7 @@ export const PROVIDER_SUPPORTED_METRICS: Record<ProviderId, ProviderMetric[]> = 
   glm: ['session', 'weekly', 'models', 'reset', 'plan'],
   qwen: ['session', 'weekly', 'reset', 'plan'],
   opencode: ['session', 'weekly', 'models', 'reset', 'plan', 'summary'],
+  gemini: ['session', 'weekly', 'models', 'reset', 'summary'],
 };
 
 const PROVIDER_DEFAULTS: Record<ProviderId, ProviderDisplaySettings> = {
@@ -75,6 +78,7 @@ const PROVIDER_DEFAULTS: Record<ProviderId, ProviderDisplaySettings> = {
   glm: { visible: false, metrics: ['session', 'weekly', 'reset'] },
   qwen: { visible: false, metrics: ['session', 'weekly', 'reset'] },
   opencode: { visible: false, metrics: ['session', 'weekly', 'models', 'reset', 'summary'] },
+  gemini: { visible: false, metrics: ['session', 'weekly', 'models', 'reset', 'summary'] },
 };
 
 const defaultProvider = (provider: ProviderId): ProviderDisplaySettings => ({

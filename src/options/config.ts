@@ -1,6 +1,7 @@
 import claudeBrandAsset from '../assets/brands/claude-anthropic.jpg';
 import codexBrandAsset from '../assets/brands/codex-openai.jpg';
 import cursorBrandAsset from '../assets/brands/cursor.webp';
+import geminiBrandAsset from '../assets/brands/gemini.webp';
 import kimiBrandAsset from '../assets/brands/kimi.webp';
 import minimaxBrandAsset from '../assets/brands/minimax.webp';
 import mimoBrandAsset from '../assets/brands/xiaomimimo.webp';
@@ -21,6 +22,7 @@ export const PROVIDER_DETAILS: Record<ProviderId, { name: string; icon: string }
   glm: { name: 'GLM Coding Plan', icon: zaiBrandAsset },
   qwen: { name: 'Qwen Coding Plan', icon: qwenBrandAsset },
   opencode: { name: 'OpenCode', icon: opencodeBrandAsset },
+  gemini: { name: 'Gemini', icon: geminiBrandAsset },
 };
 
 /** Resolves a file shipped in the extension root (icons/…) from an extension page. */
@@ -51,6 +53,7 @@ const METRIC_LABEL_OVERRIDES: Partial<Record<ProviderId, Partial<Record<Provider
   {
     cursor: { session: msg('planUsage') },
     mimo: { session: msg('tokenPlan'), summary: msg('optionsMetricBalance') },
+    gemini: { models: msg('optionsMetricOtherAccounts'), summary: msg('optionsMetricAccount') },
   };
 
 export const metricLabel = (provider: ProviderId, metric: ProviderMetric): string =>

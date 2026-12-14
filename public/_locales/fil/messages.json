@@ -89,6 +89,9 @@
   "emptyQwen": {
     "message": "Wala pang data. Buksan ang qwencloud.com habang naka-sign in, tapos mag-refresh."
   },
+  "emptyGemini": {
+    "message": "Wala pang data. Buksan ang gemini.google.com habang naka-sign in, tapos mag-refresh."
+  },
   "emptyOpenCode": {
     "message": "Wala pang data. Magdagdag ng API key mula sa opencode.ai/console sa settings, pagkatapos ay i-refresh."
   },
@@ -277,6 +280,12 @@
   },
   "optionsMetricBalance": {
     "message": "Balanse"
+  },
+  "optionsMetricOtherAccounts": {
+    "message": "Iba pang account"
+  },
+  "optionsMetricAccount": {
+    "message": "Account"
   },
   "optionsGlmKeyLabel": {
     "message": "GLM API key"

@@ -134,3 +134,13 @@ and billing status — with the API key the user pastes into settings, so the
 extension can show the OpenCode Go 5-hour, weekly, and monthly limits, monthly
 budgets, and the prepaid balance. Cookies are not sent, no inference endpoint
 is ever called, and the key never leaves the device except to opencode.ai.
+
+## optional host: https://gemini.google.com/*
+
+Optional, requested only when the user turns on the Gemini card in settings.
+Used to load the signed-in Gemini app page once per refresh to read its
+anti-forgery token and account address, then to call the same read-only quota
+request the Gemini usage page makes, so the extension can show the 5-hour and
+weekly limits and their reset times. When several Google accounts are signed
+in, the same two requests are repeated under each account's `/u/N/` path. Existing Google cookies are sent only to
+gemini.google.com, and no prompt, chat, or generation endpoint is ever called.

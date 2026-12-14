@@ -89,6 +89,9 @@
   "emptyQwen": {
     "message": "Ingen data endnu. Åbn qwencloud.com, mens du er logget ind, og opdater."
   },
+  "emptyGemini": {
+    "message": "Ingen data endnu. Åbn gemini.google.com, mens du er logget ind, og opdater."
+  },
   "emptyOpenCode": {
     "message": "Ingen data endnu. Tilføj en API-nøgle fra opencode.ai/console i indstillingerne, og opdater."
   },
@@ -277,6 +280,12 @@
   },
   "optionsMetricBalance": {
     "message": "Saldo"
+  },
+  "optionsMetricOtherAccounts": {
+    "message": "Andre konti"
+  },
+  "optionsMetricAccount": {
+    "message": "Konto"
   },
   "optionsGlmKeyLabel": {
     "message": "GLM API-nøgle"

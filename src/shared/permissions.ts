@@ -2,6 +2,7 @@ import type { ProviderId } from './types';
 
 export const PROVIDER_ORIGINS: Partial<Record<ProviderId, string[]>> = {
   opencode: ['https://opencode.ai/*'],
+  gemini: ['https://gemini.google.com/*'],
 };
 
 export const hasProviderAccess = async (provider: ProviderId): Promise<boolean> => {

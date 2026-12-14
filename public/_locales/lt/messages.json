@@ -89,6 +89,9 @@
   "emptyQwen": {
     "message": "Duomenų dar nėra. Prisijungę atidarykite qwencloud.com ir atnaujinkite."
   },
+  "emptyGemini": {
+    "message": "Duomenų dar nėra. Prisijungę atidarykite gemini.google.com ir atnaujinkite."
+  },
   "emptyOpenCode": {
     "message": "Duomenų dar nėra. Nustatymuose pridėkite API raktą iš opencode.ai/console ir atnaujinkite."
   },
@@ -277,6 +280,12 @@
   },
   "optionsMetricBalance": {
     "message": "Likutis"
+  },
+  "optionsMetricOtherAccounts": {
+    "message": "Kitos paskyros"
+  },
+  "optionsMetricAccount": {
+    "message": "Paskyra"
   },
   "optionsGlmKeyLabel": {
     "message": "GLM API raktas"

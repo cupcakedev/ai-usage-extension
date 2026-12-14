@@ -89,6 +89,9 @@
   "emptyQwen": {
     "message": "ഇതുവരെ ഡാറ്റയില്ല. സൈൻ ഇൻ ചെയ്ത് qwencloud.com തുറന്ന് പുതുക്കുക."
   },
+  "emptyGemini": {
+    "message": "ഇതുവരെ ഡാറ്റയില്ല. സൈൻ ഇൻ ചെയ്ത് gemini.google.com തുറന്ന് പുതുക്കുക."
+  },
   "emptyOpenCode": {
     "message": "ഇതുവരെ ഡാറ്റയില്ല. ക്രമീകരണങ്ങളിൽ opencode.ai/console ൽ നിന്നുള്ള API കീ ചേർത്ത് പുതുക്കുക."
   },
@@ -277,6 +280,12 @@
   },
   "optionsMetricBalance": {
     "message": "ബാലൻസ്"
+  },
+  "optionsMetricOtherAccounts": {
+    "message": "മറ്റ് അക്കൗണ്ടുകൾ"
+  },
+  "optionsMetricAccount": {
+    "message": "അക്കൗണ്ട്"
   },
   "optionsGlmKeyLabel": {
     "message": "GLM API കീ"

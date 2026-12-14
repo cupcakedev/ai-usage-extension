@@ -89,6 +89,9 @@
   "emptyQwen": {
     "message": "এখনও ডেটা নেই। সাইন ইন করা অবস্থায় qwencloud.com খুলে রিফ্রেশ করুন।"
   },
+  "emptyGemini": {
+    "message": "এখনও ডেটা নেই। সাইন ইন করা অবস্থায় gemini.google.com খুলে রিফ্রেশ করুন।"
+  },
   "emptyOpenCode": {
     "message": "এখনও কোনো ডেটা নেই। সেটিংসে opencode.ai/console থেকে একটি API কী যোগ করুন, তারপর রিফ্রেশ করুন।"
   },
@@ -277,6 +280,12 @@
   },
   "optionsMetricBalance": {
     "message": "ব্যালেন্স"
+  },
+  "optionsMetricOtherAccounts": {
+    "message": "অন্যান্য অ্যাকাউন্ট"
+  },
+  "optionsMetricAccount": {
+    "message": "অ্যাকাউন্ট"
   },
   "optionsGlmKeyLabel": {
     "message": "GLM API কী"

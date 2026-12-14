@@ -89,6 +89,9 @@
   "emptyQwen": {
     "message": "Nog geen gegevens. Open qwencloud.com terwijl je bent ingelogd en vernieuw."
   },
+  "emptyGemini": {
+    "message": "Nog geen gegevens. Open gemini.google.com terwijl je bent ingelogd en vernieuw."
+  },
   "emptyOpenCode": {
     "message": "Nog geen gegevens. Voeg in de instellingen een API-sleutel van opencode.ai/console toe en vernieuw."
   },
@@ -277,6 +280,12 @@
   },
   "optionsMetricBalance": {
     "message": "Saldo"
+  },
+  "optionsMetricOtherAccounts": {
+    "message": "Andere accounts"
+  },
+  "optionsMetricAccount": {
+    "message": "Account"
   },
   "optionsGlmKeyLabel": {
     "message": "GLM API-sleutel"

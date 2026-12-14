@@ -89,6 +89,9 @@
   "emptyQwen": {
     "message": "Încă nu există date. Deschide qwencloud.com autentificat, apoi reîmprospătează."
   },
+  "emptyGemini": {
+    "message": "Încă nu există date. Deschide gemini.google.com autentificat, apoi reîmprospătează."
+  },
   "emptyOpenCode": {
     "message": "Încă nu există date. Adaugă o cheie API de la opencode.ai/console în setări, apoi reîmprospătează."
   },
@@ -277,6 +280,12 @@
   },
   "optionsMetricBalance": {
     "message": "Sold"
+  },
+  "optionsMetricOtherAccounts": {
+    "message": "Alte conturi"
+  },
+  "optionsMetricAccount": {
+    "message": "Cont"
   },
   "optionsGlmKeyLabel": {
     "message": "Cheie API GLM"

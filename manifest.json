@@ -27,7 +27,8 @@
     "https://cs-data.qianwenai.com/*"
   ],
   "optional_host_permissions": [
-    "https://opencode.ai/*"
+    "https://opencode.ai/*",
+    "https://gemini.google.com/*"
   ],
   "background": {
     "service_worker": "src/background/index.ts",

@@ -89,6 +89,9 @@
   "emptyQwen": {
     "message": "Még nincs adat. Nyisd meg a qwencloud.com oldalt bejelentkezve, majd frissíts."
   },
+  "emptyGemini": {
+    "message": "Még nincs adat. Nyisd meg a gemini.google.com oldalt bejelentkezve, majd frissíts."
+  },
   "emptyOpenCode": {
     "message": "Még nincs adat. Adj hozzá egy API-kulcsot a(z) opencode.ai/console oldalról a beállításokban, majd frissíts."
   },
@@ -277,6 +280,12 @@
   },
   "optionsMetricBalance": {
     "message": "Egyenleg"
+  },
+  "optionsMetricOtherAccounts": {
+    "message": "Egyéb fiókok"
+  },
+  "optionsMetricAccount": {
+    "message": "Fiók"
   },
   "optionsGlmKeyLabel": {
     "message": "GLM API-kulcs"

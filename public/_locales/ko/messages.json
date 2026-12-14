@@ -89,6 +89,9 @@
   "emptyQwen": {
     "message": "아직 데이터가 없습니다. 로그인한 상태로 qwencloud.com을 열고 새로고침하세요."
   },
+  "emptyGemini": {
+    "message": "아직 데이터가 없습니다. 로그인한 상태로 gemini.google.com를 열고 새로고침하세요."
+  },
   "emptyOpenCode": {
     "message": "아직 데이터가 없습니다. 설정에서 opencode.ai/console의 API 키를 추가한 뒤 새로고침하세요."
   },
@@ -277,6 +280,12 @@
   },
   "optionsMetricBalance": {
     "message": "잔액"
+  },
+  "optionsMetricOtherAccounts": {
+    "message": "다른 계정"
+  },
+  "optionsMetricAccount": {
+    "message": "계정"
   },
   "optionsGlmKeyLabel": {
     "message": "GLM API 키"

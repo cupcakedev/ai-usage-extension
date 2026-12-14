@@ -89,6 +89,9 @@
   "emptyQwen": {
     "message": "Andmeid veel pole. Ava sisselogituna qwencloud.com ja värskenda."
   },
+  "emptyGemini": {
+    "message": "Andmeid veel pole. Ava sisselogituna gemini.google.com ja värskenda."
+  },
   "emptyOpenCode": {
     "message": "Andmeid veel pole. Lisa seadetes opencode.ai/console API-võti ja värskenda."
   },
@@ -277,6 +280,12 @@
   },
   "optionsMetricBalance": {
     "message": "Jääk"
+  },
+  "optionsMetricOtherAccounts": {
+    "message": "Teised kontod"
+  },
+  "optionsMetricAccount": {
+    "message": "Konto"
   },
   "optionsGlmKeyLabel": {
     "message": "GLM-i API-võti"

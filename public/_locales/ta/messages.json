@@ -89,6 +89,9 @@
   "emptyQwen": {
     "message": "இதுவரை தரவு இல்லை. உள்நுழைந்த நிலையில் qwencloud.com ஐத் திறந்து புதுப்பிக்கவும்."
   },
+  "emptyGemini": {
+    "message": "இதுவரை தரவு இல்லை. உள்நுழைந்த நிலையில் gemini.google.com ஐத் திறந்து புதுப்பிக்கவும்."
+  },
   "emptyOpenCode": {
     "message": "இன்னும் தரவு இல்லை. அமைப்புகளில் opencode.ai/console இலிருந்து API விசையைச் சேர்த்து, பின்னர் புதுப்பிக்கவும்."
   },
@@ -277,6 +280,12 @@
   },
   "optionsMetricBalance": {
     "message": "இருப்பு"
+  },
+  "optionsMetricOtherAccounts": {
+    "message": "பிற கணக்குகள்"
+  },
+  "optionsMetricAccount": {
+    "message": "கணக்கு"
   },
   "optionsGlmKeyLabel": {
     "message": "GLM API விசை"

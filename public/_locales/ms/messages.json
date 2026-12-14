@@ -89,6 +89,9 @@
   "emptyQwen": {
     "message": "Belum ada data. Buka qwencloud.com sambil log masuk, kemudian muat semula."
   },
+  "emptyGemini": {
+    "message": "Belum ada data. Buka gemini.google.com sambil log masuk, kemudian muat semula."
+  },
   "emptyOpenCode": {
     "message": "Belum ada data. Tambah kunci API daripada opencode.ai/console dalam tetapan, kemudian muat semula."
   },
@@ -277,6 +280,12 @@
   },
   "optionsMetricBalance": {
     "message": "Baki"
+  },
+  "optionsMetricOtherAccounts": {
+    "message": "Akaun lain"
+  },
+  "optionsMetricAccount": {
+    "message": "Akaun"
   },
   "optionsGlmKeyLabel": {
     "message": "Kunci API GLM"

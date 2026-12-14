@@ -89,6 +89,9 @@
   "emptyQwen": {
     "message": "Brak danych. Otwórz qwencloud.com po zalogowaniu i odśwież."
   },
+  "emptyGemini": {
+    "message": "Brak danych. Otwórz gemini.google.com po zalogowaniu i odśwież."
+  },
   "emptyOpenCode": {
     "message": "Brak danych. Dodaj w ustawieniach klucz API z opencode.ai/console, a następnie odśwież."
   },
@@ -277,6 +280,12 @@
   },
   "optionsMetricBalance": {
     "message": "Saldo"
+  },
+  "optionsMetricOtherAccounts": {
+    "message": "Inne konta"
+  },
+  "optionsMetricAccount": {
+    "message": "Konto"
   },
   "optionsGlmKeyLabel": {
     "message": "Klucz API GLM"

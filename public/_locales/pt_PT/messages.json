@@ -89,6 +89,9 @@
   "emptyQwen": {
     "message": "Ainda sem dados. Abra qwencloud.com conectado e atualize."
   },
+  "emptyGemini": {
+    "message": "Ainda sem dados. Abra gemini.google.com conectado e atualize."
+  },
   "emptyOpenCode": {
     "message": "Ainda sem dados. Adicione uma chave de API do opencode.ai/console nas definições e atualize."
   },
@@ -277,6 +280,12 @@
   },
   "optionsMetricBalance": {
     "message": "Saldo"
+  },
+  "optionsMetricOtherAccounts": {
+    "message": "Outras contas"
+  },
+  "optionsMetricAccount": {
+    "message": "Conta"
   },
   "optionsGlmKeyLabel": {
     "message": "Chave de API do GLM"

@@ -5,6 +5,7 @@ import {
   ClaudeUsage,
   CodexUsage,
   CursorUsage,
+  GeminiUsage,
   GlmUsage,
   KimiUsage,
   MiniMaxUsage,
@@ -36,6 +37,9 @@ const ENDPOINTS = {
   opencodeGo: 'https://opencode.ai/zen/go/v1/usage',
   opencodeBudgets: 'https://opencode.ai/console/api/policies/current-budgets',
   opencodeBilling: 'https://opencode.ai/console/api/billing/status',
+  geminiApp: (account: number) => `https://gemini.google.com/u/${account}/app`,
+  geminiQuota: (account: number) =>
+    `https://gemini.google.com/u/${account}/_/BardChatUi/data/batchexecute?rpcids=jSf9Qc&source-path=/usage`,
 } as const;
 
 const QWEN_REGIONS = [
@@ -905,6 +909,135 @@ const buildOpenCodeUsage = (
   };
 };
 
+const GEMINI_QUOTA_RPC = 'jSf9Qc';
+
+const GEMINI_WINDOW_TYPES = { 1: 'session', 2: 'weekly' } as const;
+
+const firstJsonArray = (text: string): string | null => {
+  const start = text.indexOf('[');
+  if (start === -1) return null;
+  let depth = 0;
+  let inString = false;
+  let escaped = false;
+  for (let i = start; i < text.length; i++) {
+    const char = text[i];
+    if (escaped) {
+      escaped = false;
+      continue;
+    }
+    if (inString && char === '\\') {
+      escaped = true;
+      continue;
+    }
+    if (char === '"') {
+      inString = !inString;
+      continue;
+    }
+    if (inString) continue;
+    if (char === '[') depth++;
+    else if (char === ']' && --depth === 0) return text.slice(start, i + 1);
+  }
+  return null;
+};
+
+const geminiQuotaRows = (text: string): unknown[] | null => {
+  const block = firstJsonArray(text);
+  if (!block) return null;
+  try {
+    const envelope = asArray(JSON.parse(block) as unknown).find(
+      (entry) => Array.isArray(entry) && entry[1] === GEMINI_QUOTA_RPC,
+    );
+    const payload = Array.isArray(envelope) ? readString(envelope[2]) : null;
+    if (!payload) return null;
+    const rows = asArray(JSON.parse(payload) as unknown)[1];
+    return Array.isArray(rows) ? rows : null;
+  } catch {
+    return null;
+  }
+};
+
+const geminiWindow = (row: unknown[]): UsageLimit | null => {
+  const ratio = readNumber(row[1]);
+  if (ratio === null || ratio < 0 || ratio > 1) return null;
+  const reset = asArray(asArray(row[3])[0])[0];
+  return buildLimit(ratio * 100, epochToIso(reset));
+};
+
+const GEMINI_MAX_ACCOUNTS = 10;
+
+interface GeminiAccount {
+  index: number;
+  email: string | null;
+  session: UsageLimit;
+  weekly: UsageLimit;
+}
+
+interface GeminiPage {
+  token: string;
+  identity: string | null;
+  email: string | null;
+}
+
+const geminiWindows = (text: string): Pick<GeminiAccount, 'session' | 'weekly'> | null => {
+  const rows = geminiQuotaRows(text);
+  if (!rows) return null;
+
+  const windows = { session: unavailableLimit(), weekly: unavailableLimit() };
+  for (const row of rows) {
+    if (!Array.isArray(row)) continue;
+    const kind = GEMINI_WINDOW_TYPES[row[2] as keyof typeof GEMINI_WINDOW_TYPES];
+    const limit = kind ? geminiWindow(row) : null;
+    if (kind && limit) windows[kind] = limit;
+  }
+  if (!isLimitAvailable(windows.session) && !isLimitAvailable(windows.weekly)) return null;
+  return windows;
+};
+
+const wizValue = (html: string, key: string): string | null => {
+  const match = html.match(new RegExp(`"${key}":"((?:[^"\\\\]|\\\\.)*)"`));
+  if (!match) return null;
+  try {
+    return readString(JSON.parse(`"${match[1]}"`));
+  } catch {
+    return null;
+  }
+};
+
+const geminiPageFrom = (html: string): GeminiPage | null => {
+  const token = wizValue(html, 'SNlM0e');
+  if (!token) return null;
+  const email = wizValue(html, 'oPEP7c');
+  return { token, email, identity: firstString(email, wizValue(html, 'S06Grb')) };
+};
+
+const geminiAccountLabel = (account: GeminiAccount): string =>
+  account.email ?? `Account ${account.index + 1}`;
+
+const buildGeminiUsage = (accounts: GeminiAccount[]): GeminiUsage | null => {
+  const [primary, ...others] = accounts;
+  if (!primary) return null;
+
+  return {
+    ...finalize({ session: primary.session, weekly: primary.weekly }),
+    models: others.flatMap((account) =>
+      (
+        [
+          ['5h', account.session],
+          ['7d', account.weekly],
+        ] as const
+      )
+        .filter(([, limit]) => isLimitAvailable(limit))
+        .map(([tag, limit]) => ({
+          id: `gemini:${account.index}:${tag}`,
+          label: `${geminiAccountLabel(account)} · ${tag}`,
+          limit,
+        })),
+    ),
+    ...(primary.email ? { summary: primary.email } : {}),
+    raw: { accounts: accounts.map(({ index, email }) => ({ index, email })) },
+  };
+};
+
 /* -------------------- HTTP -------------------- */
 
 const isChallengeResponse = (headers: Headers): boolean =>
@@ -1061,6 +1194,7 @@ export class UsageService {
       refreshProvider('qwen', () => this.fetchQwenUsage()),
       refreshKeyedProvider('glm', () => this.fetchGlmUsage()),
       refreshKeyedProvider('opencode', () => this.fetchOpenCodeUsage()),
+      refreshProvider('gemini', () => this.fetchGeminiUsage()),
     ]);
 
     // Keep the refresh in flight until every provider has settled, even if a
@@ -1227,6 +1361,53 @@ export class UsageService {
     const rejected =
       !usage && results.some((result) => result?.ok === false && result.status === 401);
     return { usage, rejected };
+  }
+
+  static async fetchGeminiUsage(): Promise<GeminiUsage | null> {
+    if (!(await hasProviderAccess('gemini'))) return null;
+
+    const accounts: GeminiAccount[] = [];
+    const seen = new Set<string>();
+    for (let index = 0; index < GEMINI_MAX_ACCOUNTS; index++) {
+      const page = await this.fetchGeminiPage(index).catch(() => null);
+      if (!page) break;
+      if (index > 0 && (!page.identity || seen.has(page.identity))) break;
+      if (page.identity) seen.add(page.identity);
+
+      const windows = await this.fetchGeminiWindows(index, page.token).catch(() => null);
+      if (windows) accounts.push({ index, email: page.email, ...windows });
+    }
+    return buildGeminiUsage(accounts);
+  }
+
+  private static async fetchGeminiPage(account: number): Promise<GeminiPage | null> {
+    const response = await fetch(ENDPOINTS.geminiApp(account), {
+      signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS),
+      cache: 'no-store',
+      credentials: 'include',
+    });
+    if (!response.ok) return null;
+    if (account > 0 && !new URL(response.url).pathname.startsWith(`/u/${account}/`)) return null;
+    return geminiPageFrom(await response.text());
+  }
+
+  private static async fetchGeminiWindows(
+    account: number,
+    token: string,
+  ): Promise<Pick<GeminiAccount, 'session' | 'weekly'> | null> {
+    const response = await fetch(ENDPOINTS.geminiQuota(account), {
+      method: 'POST',
+      signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS),
+      cache: 'no-store',
+      credentials: 'include',
+      headers: { 'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8' },
+      body: new URLSearchParams({
+        'f.req': JSON.stringify([[[GEMINI_QUOTA_RPC, '[]', null, 'generic']]]),
+        at: token,
+      }).toString(),
+    });
+    if (!response.ok) return null;
+    return geminiWindows(await response.text());
   }
 
   private static async fetchQwenSecToken(region: QwenRegion): Promise<string | null> {

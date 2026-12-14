@@ -89,6 +89,9 @@
   "emptyQwen": {
     "message": "Још нема података. Отворите qwencloud.com пријављени и освежите."
   },
+  "emptyGemini": {
+    "message": "Још нема података. Отворите gemini.google.com пријављени и освежите."
+  },
   "emptyOpenCode": {
     "message": "Још нема података. Додајте API кључ са opencode.ai/console у подешавањима, па освежите."
   },
@@ -277,6 +280,12 @@
   },
   "optionsMetricBalance": {
     "message": "Стање"
+  },
+  "optionsMetricOtherAccounts": {
+    "message": "Други налози"
+  },
+  "optionsMetricAccount": {
+    "message": "Налог"
   },
   "optionsGlmKeyLabel": {
     "message": "GLM API кључ"

@@ -89,6 +89,9 @@
   "emptyQwen": {
     "message": "هنوز داده‌ای نیست. با حساب واردشده qwencloud.com را باز کنید و به‌روزرسانی کنید."
   },
+  "emptyGemini": {
+    "message": "هنوز داده‌ای نیست. با حساب واردشده gemini.google.com را باز کنید و به‌روزرسانی کنید."
+  },
   "emptyOpenCode": {
     "message": "هنوز داده‌ای نیست. یک کلید API از opencode.ai/console را در تنظیمات اضافه کنید، سپس بازخوانی کنید."
   },
@@ -277,6 +280,12 @@
   },
   "optionsMetricBalance": {
     "message": "موجودی"
+  },
+  "optionsMetricOtherAccounts": {
+    "message": "حساب‌های دیگر"
+  },
+  "optionsMetricAccount": {
+    "message": "حساب"
   },
   "optionsGlmKeyLabel": {
     "message": "کلید API جی‌ال‌ام"

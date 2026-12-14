@@ -89,6 +89,9 @@
   "emptyQwen": {
     "message": "Inga data än. Öppna qwencloud.com när du är inloggad och uppdatera."
   },
+  "emptyGemini": {
+    "message": "Inga data än. Öppna gemini.google.com när du är inloggad och uppdatera."
+  },
   "emptyOpenCode": {
     "message": "Inga data ännu. Lägg till en API-nyckel från opencode.ai/console i inställningarna och uppdatera."
   },
@@ -277,6 +280,12 @@
   },
   "optionsMetricBalance": {
     "message": "Saldo"
+  },
+  "optionsMetricOtherAccounts": {
+    "message": "Andra konton"
+  },
+  "optionsMetricAccount": {
+    "message": "Konto"
   },
   "optionsGlmKeyLabel": {
     "message": "GLM API-nyckel"

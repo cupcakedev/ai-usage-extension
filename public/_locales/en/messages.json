@@ -89,6 +89,9 @@
   "emptyQwen": {
     "message": "No data yet. Open qwencloud.com while signed in, then refresh."
   },
+  "emptyGemini": {
+    "message": "No data yet. Open gemini.google.com while signed in, then refresh."
+  },
   "emptyOpenCode": {
     "message": "No data yet. Add an API key from opencode.ai/console in settings, then refresh."
   },
@@ -277,6 +280,12 @@
   },
   "optionsMetricBalance": {
     "message": "Balance"
+  },
+  "optionsMetricOtherAccounts": {
+    "message": "Other accounts"
+  },
+  "optionsMetricAccount": {
+    "message": "Account"
   },
   "optionsGlmKeyLabel": {
     "message": "GLM API key"

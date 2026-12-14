@@ -13,7 +13,8 @@ export type ProviderId =
   | 'mimo'
   | 'glm'
   | 'qwen'
-  | 'opencode';
+  | 'opencode'
+  | 'gemini';
 
 export type OverlayProviderId = Extract<ProviderId, 'claude' | 'codex'>;
 
@@ -77,6 +78,7 @@ export type MiMoUsage = ExternalProviderUsage;
 export type GlmUsage = ExternalProviderUsage;
 export type QwenUsage = ExternalProviderUsage;
 export type OpenCodeUsage = ExternalProviderUsage;
+export type GeminiUsage = ExternalProviderUsage;
 
 export type ProviderIssue = 'auth';
 
@@ -90,6 +92,7 @@ export interface UsageState {
   glm?: GlmUsage;
   qwen?: QwenUsage;
   opencode?: OpenCodeUsage;
+  gemini?: GeminiUsage;
   issues?: Partial<Record<ProviderId, ProviderIssue>>;
 }
 

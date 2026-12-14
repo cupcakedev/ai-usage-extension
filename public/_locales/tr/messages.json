@@ -89,6 +89,9 @@
   "emptyQwen": {
     "message": "Henüz veri yok. Oturum açıkken qwencloud.com'u açın, sonra yenileyin."
   },
+  "emptyGemini": {
+    "message": "Henüz veri yok. Oturum açıkken gemini.google.com'yi açın, sonra yenileyin."
+  },
   "emptyOpenCode": {
     "message": "Henüz veri yok. Ayarlardan opencode.ai/console adresinden aldığınız API anahtarını ekleyin, ardından yenileyin."
   },
@@ -277,6 +280,12 @@
   },
   "optionsMetricBalance": {
     "message": "Bakiye"
+  },
+  "optionsMetricOtherAccounts": {
+    "message": "Diğer hesaplar"
+  },
+  "optionsMetricAccount": {
+    "message": "Hesap"
   },
   "optionsGlmKeyLabel": {
     "message": "GLM API anahtarı"

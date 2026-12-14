@@ -89,6 +89,9 @@
   "emptyQwen": {
     "message": "ఇంకా డేటా లేదు. సైన్ ఇన్ అయి qwencloud.com తెరిచి రిఫ్రెష్ చేయండి."
   },
+  "emptyGemini": {
+    "message": "ఇంకా డేటా లేదు. సైన్ ఇన్ అయి gemini.google.com తెరిచి రిఫ్రెష్ చేయండి."
+  },
   "emptyOpenCode": {
     "message": "ఇంకా డేటా లేదు. సెట్టింగ్‌లలో opencode.ai/console నుండి API కీని జోడించి, ఆపై రిఫ్రెష్ చేయండి."
   },
@@ -277,6 +280,12 @@
   },
   "optionsMetricBalance": {
     "message": "బ్యాలెన్స్"
+  },
+  "optionsMetricOtherAccounts": {
+    "message": "ఇతర ఖాతాలు"
+  },
+  "optionsMetricAccount": {
+    "message": "ఖాతా"
   },
   "optionsGlmKeyLabel": {
     "message": "GLM API కీ"

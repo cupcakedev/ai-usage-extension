@@ -89,6 +89,9 @@
   "emptyQwen": {
     "message": "Ei vielä tietoja. Avaa qwencloud.com kirjautuneena ja päivitä."
   },
+  "emptyGemini": {
+    "message": "Ei vielä tietoja. Avaa gemini.google.com kirjautuneena ja päivitä."
+  },
   "emptyOpenCode": {
     "message": "Ei vielä tietoja. Lisää asetuksiin API-avain osoitteesta opencode.ai/console ja päivitä."
   },
@@ -277,6 +280,12 @@
   },
   "optionsMetricBalance": {
     "message": "Saldo"
+  },
+  "optionsMetricOtherAccounts": {
+    "message": "Muut tilit"
+  },
+  "optionsMetricAccount": {
+    "message": "Tili"
   },
   "optionsGlmKeyLabel": {
     "message": "GLM API -avain"

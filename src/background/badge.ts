@@ -58,6 +58,7 @@ const PROVIDER_TITLE: Record<ProviderId, string> = {
   glm: 'GLM',
   qwen: 'Qwen',
   opencode: 'OpenCode',
+  gemini: 'Gemini',
 };
 /** Read lazily so a language change is picked up without a worker restart. */
 const metricLabel = (metric: BadgeMetric): string =>
@@ -94,6 +95,7 @@ const summarizeUsage = (state: UsageState, settings: ExtensionSettings): UsageSu
             'glm',
             'qwen',
             'opencode',
+            'gemini',
           ] as const
         ).filter((provider) => settings.providers[provider].visible);
 

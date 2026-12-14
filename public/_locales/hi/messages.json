@@ -89,6 +89,9 @@
   "emptyQwen": {
     "message": "अभी कोई डेटा नहीं है। साइन इन करके qwencloud.com खोलें, फिर अपडेट करें।"
   },
+  "emptyGemini": {
+    "message": "अभी कोई डेटा नहीं है। साइन इन करके gemini.google.com खोलें, फिर अपडेट करें।"
+  },
   "emptyOpenCode": {
     "message": "अभी कोई डेटा नहीं है। सेटिंग्स में opencode.ai/console से API कुंजी जोड़ें, फिर रीफ़्रेश करें।"
   },
@@ -277,6 +280,12 @@
   },
   "optionsMetricBalance": {
     "message": "बैलेंस"
+  },
+  "optionsMetricOtherAccounts": {
+    "message": "अन्य खाते"
+  },
+  "optionsMetricAccount": {
+    "message": "खाता"
   },
   "optionsGlmKeyLabel": {
     "message": "GLM API कुंजी"

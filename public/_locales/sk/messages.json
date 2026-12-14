@@ -89,6 +89,9 @@
   "emptyQwen": {
     "message": "Zatiaľ žiadne dáta. Otvorte qwencloud.com prihlásení a obnovte."
   },
+  "emptyGemini": {
+    "message": "Zatiaľ žiadne dáta. Otvorte gemini.google.com prihlásení a obnovte."
+  },
   "emptyOpenCode": {
     "message": "Zatiaľ žiadne údaje. Pridajte v nastaveniach kľúč API z opencode.ai/console a obnovte."
   },
@@ -277,6 +280,12 @@
   },
   "optionsMetricBalance": {
     "message": "Zostatok"
+  },
+  "optionsMetricOtherAccounts": {
+    "message": "Ďalšie účty"
+  },
+  "optionsMetricAccount": {
+    "message": "Účet"
   },
   "optionsGlmKeyLabel": {
     "message": "API kľúč GLM"

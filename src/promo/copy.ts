@@ -30,6 +30,7 @@ export const PROVIDER_HOSTS: Record<string, string> = {
   glm: 'z.ai',
   qwen: 'qwencloud.com',
   opencode: 'opencode.ai',
+  gemini: 'gemini.google.com',
 };
 
 const TRANSLATIONS = import.meta.glob<PromoCopy>('./copy/*.json', {

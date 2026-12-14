@@ -89,6 +89,9 @@
   "emptyQwen": {
     "message": "እስካሁን መረጃ የለም። ገብተው qwencloud.com ን ይክፈቱና ያድሱ።"
   },
+  "emptyGemini": {
+    "message": "እስካሁን መረጃ የለም። ገብተው gemini.google.com ን ይክፈቱና ያድሱ።"
+  },
   "emptyOpenCode": {
     "message": "እስካሁን ምንም ውሂብ የለም። ከ opencode.ai/console የተገኘ የAPI ቁልፍ በቅንብሮች ውስጥ ያክሉ፣ ከዚያ ያድሱ።"
   },
@@ -277,6 +280,12 @@
   },
   "optionsMetricBalance": {
     "message": "ቀሪ ሒሳብ"
+  },
+  "optionsMetricOtherAccounts": {
+    "message": "ሌሎች መለያዎች"
+  },
+  "optionsMetricAccount": {
+    "message": "መለያ"
   },
   "optionsGlmKeyLabel": {
     "message": "የGLM API ቁልፍ"

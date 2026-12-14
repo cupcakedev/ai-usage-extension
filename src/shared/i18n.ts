@@ -41,6 +41,7 @@ const FALLBACK_MESSAGES: Record<string, string> = {
   emptyMiMo: 'No data yet. Open platform.xiaomimimo.com while signed in, then refresh.',
   emptyGlm: 'No data yet. Open z.ai while signed in, then refresh.',
   emptyQwen: 'No data yet. Open qwencloud.com while signed in, then refresh.',
+  emptyGemini: 'No data yet. Open gemini.google.com while signed in, then refresh.',
   emptyOpenCode: 'No data yet. Add an API key from opencode.ai/console in settings, then refresh.',
   planUsage: 'Plan usage',
   tokenPlan: 'Token plan',
@@ -110,6 +111,8 @@ const FALLBACK_MESSAGES: Record<string, string> = {
   optionsMetricPlan: 'Plan',
   optionsMetricSummary: 'Balance / summary',
   optionsMetricBalance: 'Balance',
+  optionsMetricOtherAccounts: 'Other accounts',
+  optionsMetricAccount: 'Account',
   optionsGlmKeyLabel: 'GLM API key',
   optionsGlmKeyHint:
     'Optional. Use it when this browser is not signed in to z.ai, or for BigModel accounts.',

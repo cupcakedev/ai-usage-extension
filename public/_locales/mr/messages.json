@@ -89,6 +89,9 @@
   "emptyQwen": {
     "message": "अद्याप डेटा नाही. साइन इन असताना qwencloud.com उघडा आणि रिफ्रेश करा."
   },
+  "emptyGemini": {
+    "message": "अद्याप डेटा नाही. साइन इन असताना gemini.google.com उघडा आणि रिफ्रेश करा."
+  },
   "emptyOpenCode": {
     "message": "अद्याप डेटा नाही. सेटिंग्जमध्ये opencode.ai/console वरील API की जोडा, नंतर रिफ्रेश करा."
   },
@@ -277,6 +280,12 @@
   },
   "optionsMetricBalance": {
     "message": "शिल्लक"
+  },
+  "optionsMetricOtherAccounts": {
+    "message": "इतर खाती"
+  },
+  "optionsMetricAccount": {
+    "message": "खाते"
   },
   "optionsGlmKeyLabel": {
     "message": "GLM API की"

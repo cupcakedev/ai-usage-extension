@@ -89,6 +89,9 @@
   "emptyQwen": {
     "message": "Bado hakuna data. Fungua qwencloud.com ukiwa umeingia, kisha onyesha upya."
   },
+  "emptyGemini": {
+    "message": "Bado hakuna data. Fungua gemini.google.com ukiwa umeingia, kisha onyesha upya."
+  },
   "emptyOpenCode": {
     "message": "Bado hakuna data. Ongeza ufunguo wa API kutoka opencode.ai/console katika mipangilio, kisha onyesha upya."
   },
@@ -277,6 +280,12 @@
   },
   "optionsMetricBalance": {
     "message": "Salio"
+  },
+  "optionsMetricOtherAccounts": {
+    "message": "Akaunti nyingine"
+  },
+  "optionsMetricAccount": {
+    "message": "Akaunti"
   },
   "optionsGlmKeyLabel": {
     "message": "Ufunguo wa API wa GLM"

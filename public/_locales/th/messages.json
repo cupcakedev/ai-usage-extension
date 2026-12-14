@@ -89,6 +89,9 @@
   "emptyQwen": {
     "message": "ยังไม่มีข้อมูล เปิด qwencloud.com ขณะลงชื่อเข้าใช้แล้วรีเฟรช"
   },
+  "emptyGemini": {
+    "message": "ยังไม่มีข้อมูล เปิด gemini.google.com ขณะลงชื่อเข้าใช้แล้วรีเฟรช"
+  },
   "emptyOpenCode": {
     "message": "ยังไม่มีข้อมูล เพิ่มคีย์ API จาก opencode.ai/console ในการตั้งค่า แล้วรีเฟรช"
   },
@@ -277,6 +280,12 @@
   },
   "optionsMetricBalance": {
     "message": "ยอดคงเหลือ"
+  },
+  "optionsMetricOtherAccounts": {
+    "message": "บัญชีอื่น"
+  },
+  "optionsMetricAccount": {
+    "message": "บัญชี"
   },
   "optionsGlmKeyLabel": {
     "message": "คีย์ API ของ GLM"

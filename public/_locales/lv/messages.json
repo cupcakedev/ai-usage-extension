@@ -89,6 +89,9 @@
   "emptyQwen": {
     "message": "Datu vēl nav. Atveriet qwencloud.com, esot pieteicies, un atsvaidziniet."
   },
+  "emptyGemini": {
+    "message": "Datu vēl nav. Atveriet gemini.google.com, esot pieteicies, un atsvaidziniet."
+  },
   "emptyOpenCode": {
     "message": "Vēl nav datu. Iestatījumos pievienojiet API atslēgu no opencode.ai/console un atsvaidziniet."
   },
@@ -277,6 +280,12 @@
   },
   "optionsMetricBalance": {
     "message": "Atlikums"
+  },
+  "optionsMetricOtherAccounts": {
+    "message": "Citi konti"
+  },
+  "optionsMetricAccount": {
+    "message": "Konts"
   },
   "optionsGlmKeyLabel": {
     "message": "GLM API atslēga"

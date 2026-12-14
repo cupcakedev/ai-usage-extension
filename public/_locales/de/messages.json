@@ -89,6 +89,9 @@
   "emptyQwen": {
     "message": "Noch keine Daten. Öffne qwencloud.com angemeldet und aktualisiere."
   },
+  "emptyGemini": {
+    "message": "Noch keine Daten. Öffne gemini.google.com angemeldet und aktualisiere."
+  },
   "emptyOpenCode": {
     "message": "Noch keine Daten. Füge in den Einstellungen einen API-Schlüssel von opencode.ai/console hinzu und aktualisiere."
   },
@@ -277,6 +280,12 @@
   },
   "optionsMetricBalance": {
     "message": "Guthaben"
+  },
+  "optionsMetricOtherAccounts": {
+    "message": "Weitere Konten"
+  },
+  "optionsMetricAccount": {
+    "message": "Konto"
   },
   "optionsGlmKeyLabel": {
     "message": "GLM-API-Schlüssel"

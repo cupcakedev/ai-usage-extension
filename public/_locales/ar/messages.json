@@ -89,6 +89,9 @@
   "emptyQwen": {
     "message": "لا توجد بيانات بعد. افتح qwencloud.com بعد تسجيل الدخول ثم حدّث."
   },
+  "emptyGemini": {
+    "message": "لا توجد بيانات بعد. افتح gemini.google.com بعد تسجيل الدخول ثم حدّث."
+  },
   "emptyOpenCode": {
     "message": "لا توجد بيانات بعد. أضف مفتاح API من opencode.ai/console في الإعدادات، ثم حدّث."
   },
@@ -277,6 +280,12 @@
   },
   "optionsMetricBalance": {
     "message": "الرصيد"
+  },
+  "optionsMetricOtherAccounts": {
+    "message": "حسابات أخرى"
+  },
+  "optionsMetricAccount": {
+    "message": "الحساب"
   },
   "optionsGlmKeyLabel": {
     "message": "مفتاح GLM API"

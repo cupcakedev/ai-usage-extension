@@ -89,6 +89,9 @@
   "emptyQwen": {
     "message": "אין נתונים עדיין. פתחו את qwencloud.com כשאתם מחוברים ורעננו."
   },
+  "emptyGemini": {
+    "message": "אין נתונים עדיין. פתחו את gemini.google.com כשאתם מחוברים ורעננו."
+  },
   "emptyOpenCode": {
     "message": "אין עדיין נתונים. הוסיפו מפתח API מ-opencode.ai/console בהגדרות ורעננו."
   },
@@ -277,6 +280,12 @@
   },
   "optionsMetricBalance": {
     "message": "יתרה"
+  },
+  "optionsMetricOtherAccounts": {
+    "message": "חשבונות אחרים"
+  },
+  "optionsMetricAccount": {
+    "message": "חשבון"
   },
   "optionsGlmKeyLabel": {
     "message": "מפתח API של GLM"

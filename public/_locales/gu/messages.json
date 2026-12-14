@@ -89,6 +89,9 @@
   "emptyQwen": {
     "message": "હજુ ડેટા નથી. સાઇન ઇન હોય ત્યારે qwencloud.com ખોલો અને રિફ્રેશ કરો."
   },
+  "emptyGemini": {
+    "message": "હજુ ડેટા નથી. સાઇન ઇન હોય ત્યારે gemini.google.com ખોલો અને રિફ્રેશ કરો."
+  },
   "emptyOpenCode": {
     "message": "હજી કોઈ ડેટા નથી. સેટિંગ્સમાં opencode.ai/console પરથી API કી ઉમેરો, પછી રિફ્રેશ કરો."
   },
@@ -277,6 +280,12 @@
   },
   "optionsMetricBalance": {
     "message": "બેલેન્સ"
+  },
+  "optionsMetricOtherAccounts": {
+    "message": "અન્ય એકાઉન્ટ"
+  },
+  "optionsMetricAccount": {
+    "message": "એકાઉન્ટ"
   },
   "optionsGlmKeyLabel": {
     "message": "GLM API કી"

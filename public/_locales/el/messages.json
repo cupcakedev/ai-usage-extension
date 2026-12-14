@@ -89,6 +89,9 @@
   "emptyQwen": {
     "message": "Δεν υπάρχουν δεδομένα. Ανοίξτε το qwencloud.com συνδεδεμένοι και ανανεώστε."
   },
+  "emptyGemini": {
+    "message": "Δεν υπάρχουν δεδομένα. Ανοίξτε το gemini.google.com συνδεδεμένοι και ανανεώστε."
+  },
   "emptyOpenCode": {
     "message": "Δεν υπάρχουν δεδομένα ακόμη. Προσθέστε ένα κλειδί API από το opencode.ai/console στις ρυθμίσεις και ανανεώστε."
   },
@@ -277,6 +280,12 @@
   },
   "optionsMetricBalance": {
     "message": "Υπόλοιπο"
+  },
+  "optionsMetricOtherAccounts": {
+    "message": "Άλλοι λογαριασμοί"
+  },
+  "optionsMetricAccount": {
+    "message": "Λογαριασμός"
   },
   "optionsGlmKeyLabel": {
     "message": "Κλειδί API GLM"

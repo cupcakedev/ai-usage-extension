@@ -89,6 +89,9 @@
   "emptyQwen": {
     "message": "尚無資料。登入後開啟 qwencloud.com，再重新整理。"
   },
+  "emptyGemini": {
+    "message": "尚無資料。登入後開啟 gemini.google.com，再重新整理。"
+  },
   "emptyOpenCode": {
     "message": "尚無資料。請在設定中新增來自 opencode.ai/console 的 API 金鑰，然後重新整理。"
   },
@@ -277,6 +280,12 @@
   },
   "optionsMetricBalance": {
     "message": "餘額"
+  },
+  "optionsMetricOtherAccounts": {
+    "message": "其他帳號"
+  },
+  "optionsMetricAccount": {
+    "message": "帳號"
   },
   "optionsGlmKeyLabel": {
     "message": "GLM API 金鑰"

@@ -1,6 +1,7 @@
 import claudeBrandAsset from '../assets/brands/claude-anthropic.jpg';
 import codexBrandAsset from '../assets/brands/codex-openai.jpg';
 import cursorBrandAsset from '../assets/brands/cursor.webp';
+import geminiBrandAsset from '../assets/brands/gemini.webp';
 import kimiBrandAsset from '../assets/brands/kimi.webp';
 import minimaxBrandAsset from '../assets/brands/minimax.webp';
 import mimoBrandAsset from '../assets/brands/xiaomimimo.webp';
@@ -110,6 +111,14 @@ const PROVIDERS: Array<{
     iconAlt: 'OpenCode',
     emptyHint: msg('emptyOpenCode'),
     emptyHintLink: { host: 'opencode.ai/console', url: 'https://opencode.ai/console' },
+  },
+  {
+    id: 'gemini',
+    title: 'Gemini',
+    iconSrc: geminiBrandAsset,
+    iconAlt: 'Google Gemini',
+    emptyHint: msg('emptyGemini'),
+    emptyHintLink: { host: 'gemini.google.com', url: 'https://gemini.google.com/usage' },
   },
 ];
 

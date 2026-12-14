@@ -89,6 +89,9 @@
   "emptyQwen": {
     "message": "Chưa có dữ liệu. Mở qwencloud.com khi đã đăng nhập rồi làm mới."
   },
+  "emptyGemini": {
+    "message": "Chưa có dữ liệu. Mở gemini.google.com khi đã đăng nhập rồi làm mới."
+  },
   "emptyOpenCode": {
     "message": "Chưa có dữ liệu. Thêm khóa API từ opencode.ai/console trong cài đặt, sau đó làm mới."
   },
@@ -277,6 +280,12 @@
   },
   "optionsMetricBalance": {
     "message": "Số dư"
+  },
+  "optionsMetricOtherAccounts": {
+    "message": "Tài khoản khác"
+  },
+  "optionsMetricAccount": {
+    "message": "Tài khoản"
   },
   "optionsGlmKeyLabel": {
     "message": "Khóa API GLM"

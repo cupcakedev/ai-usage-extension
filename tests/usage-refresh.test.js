@@ -81,7 +81,7 @@ describe('provider refresh', () => {
     const settings = {
       providers: { claude: { visible: false }, codex: { visible: false }, cursor: { visible: true } },
       badge: { mode: 'provider', provider: 'kimi' },
-      overlays: { claude: false, codex: true },
+      overlays: { claude: false, codex: true, gemini: false },
     };
     const { UsageService } = serviceHarness({}, {}, settings);
     const called = [];
@@ -253,7 +253,7 @@ function workerHarness(alarm, refresh = { mode: 'auto', intervalMinutes: 5 }) {
       clear: async (name) => calls.clear.push(name),
     },
     storage: { onChanged: event(), local: { get: async () => ({}), set: async () => {} } },
-    permissions: { onAdded: event() },
+    permissions: { onAdded: event(), onRemoved: event() },
     tabs: { create: async () => {} },
   };
   loadTypeScript('src/background/index.ts', {
@@ -263,6 +263,7 @@ function workerHarness(alarm, refresh = { mode: 'auto', intervalMinutes: 5 }) {
       '../shared/locales': { loadLocaleMessages: async () => ({}) },
       '../shared/settings': { readExtensionSettings: async () => ({ language: 'auto', refresh }) },
       './badge': { updateBadge: async (state) => calls.badges.push(state) },
+      './geminiOverlay': { syncGeminiOverlayScript: async () => {} },
       './services/analytics': { track: async () => true },
       './services/UsageService': {
         UsageService: {

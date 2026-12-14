@@ -16,7 +16,7 @@ export type ProviderId =
   | 'opencode'
   | 'gemini';
 
-export type OverlayProviderId = Extract<ProviderId, 'claude' | 'codex'>;
+export type OverlayProviderId = Extract<ProviderId, 'claude' | 'codex' | 'gemini'>;
 
 export interface UsageLimit {
   percentage: number;

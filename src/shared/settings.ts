@@ -8,11 +8,12 @@ import type {
   ProviderMetric,
 } from './types';
 
-export const OVERLAY_PROVIDER_IDS: OverlayProviderId[] = ['claude', 'codex'];
+export const OVERLAY_PROVIDER_IDS: OverlayProviderId[] = ['claude', 'codex', 'gemini'];
 
 export const OVERLAY_DEFAULTS: Record<OverlayProviderId, boolean> = {
   claude: true,
   codex: true,
+  gemini: true,
 };
 
 export const OVERLAY_STORAGE_KEYS: Record<
@@ -28,6 +29,11 @@ export const OVERLAY_STORAGE_KEYS: Record<
     enabled: STORAGE_KEYS.codexOverlayEnabled,
     collapsed: STORAGE_KEYS.codexOverlayCollapsed,
     position: STORAGE_KEYS.codexOverlayPosition,
+  },
+  gemini: {
+    enabled: STORAGE_KEYS.geminiOverlayEnabled,
+    collapsed: STORAGE_KEYS.geminiOverlayCollapsed,
+    position: STORAGE_KEYS.geminiOverlayPosition,
   },
 };
 

@@ -2,6 +2,7 @@ import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { createRoot } from 'react-dom/client';
 import claudeBrandAsset from '../assets/brands/claude-anthropic.jpg?inline';
 import codexBrandAsset from '../assets/brands/codex-openai.jpg?inline';
+import geminiBrandAsset from '../assets/brands/gemini.webp?inline';
 import limitBrandAsset from '../../public/icons/limit-icon-2.0.png?inline';
 import { STORAGE_KEYS } from '../shared/constants';
 import {
@@ -60,13 +61,12 @@ interface DragState {
   current: OverlayPosition;
 }
 
-type AnyUsage = {
+type OverlayLimits = {
   session: UsageLimit;
   weekly: UsageLimit;
-  lastUpdated: number;
 };
 
-const nextReset = (usage: AnyUsage, now: number): string => {
+const nextReset = (usage: OverlayLimits, now: number): string => {
   const upcoming = [usage.session.resetsAt, usage.weekly.resetsAt]
     .filter((value): value is string => Boolean(value))
     .map((value) => new Date(value).getTime())
@@ -140,10 +140,43 @@ const OVERLAY_HOSTS: Record<OverlayProviderId, OverlayHostConfig> = {
     inputSelector:
       '#prompt-textarea, [data-testid="composer-footer-actions"], [data-testid="chat-input"], [data-composer-markdown][contenteditable="true"][role="textbox"]',
   },
+  gemini: {
+    brandAsset: geminiBrandAsset,
+    title: 'Gemini',
+    inputSelector: 'input-area-v2, rich-textarea, .ql-editor[contenteditable="true"]',
+  },
 };
 
 const hostname = window.location.hostname;
-const usageField: OverlayProviderId = hostname.includes('claude.ai') ? 'claude' : 'codex';
+const usageField: OverlayProviderId = hostname.includes('claude.ai')
+  ? 'claude'
+  : hostname.includes('gemini.google.com')
+    ? 'gemini'
+    : 'codex';
+
+const UNAVAILABLE: UsageLimit = { percentage: 0, resetsAt: null, available: false };
+
+const geminiAccountIndex = (): number =>
+  Number(window.location.pathname.match(/^\/u\/(\d+)(\/|$)/)?.[1] ?? 0);
+
+const geminiPrimaryIndex = (usage: ExternalProviderUsage): number => {
+  const accounts = usage.raw?.accounts;
+  const first = Array.isArray(accounts) ? (accounts[0] as { index?: unknown } | undefined) : null;
+  return typeof first?.index === 'number' ? first.index : 0;
+};
+
+const overlayLimits = (
+  usage: ClaudeUsage | CodexUsage | ExternalProviderUsage | null,
+): OverlayLimits | null => {
+  if (!usage) return null;
+  if (usageField !== 'gemini') return usage;
+  const account = geminiAccountIndex();
+  if (account === geminiPrimaryIndex(usage)) return usage;
+  const pick = (tag: string): UsageLimit =>
+    usage.models.find((model) => model.id === `gemini:${account}:${tag}`)?.limit ?? UNAVAILABLE;
+  const limits = { session: pick('5h'), weekly: pick('7d') };
+  return isLimitAvailable(limits.session) || isLimitAvailable(limits.weekly) ? limits : null;
+};
 const enabledKey = OVERLAY_STORAGE_KEYS[usageField].enabled;
 const collapsedKey = OVERLAY_STORAGE_KEYS[usageField].collapsed;
 const positionKey = OVERLAY_STORAGE_KEYS[usageField].position;
@@ -165,6 +198,7 @@ const UsageOverlay: React.FC = () => {
   const dragRef = useRef<DragState | null>(null);
   const suppressClickRef = useRef(false);
   const now = useNow(60_000);
+  const limits = useMemo(() => overlayLimits(usage), [usage]);
 
   useEffect(
     () =>
@@ -471,8 +505,8 @@ const UsageOverlay: React.FC = () => {
               <p className="aiu-subtitle">
                 {isRefreshing
                   ? msg('refreshing')
-                  : usage
-                    ? `${msg('updated', formatRelativeTime(usage.lastUpdated, now))} · ${msg('nextResetLabel', nextReset(usage, now))}`
+                  : usage && limits
+                    ? `${msg('updated', formatRelativeTime(usage.lastUpdated, now))} · ${msg('nextResetLabel', nextReset(limits, now))}`
                     : msg('waitingForSnapshot')}
               </p>
             </div>
@@ -499,20 +533,20 @@ const UsageOverlay: React.FC = () => {
             </button>
           </div>
 
-          {usage ? (
+          {limits ? (
             <>
-              {isLimitAvailable(usage.session) && (
+              {isLimitAvailable(limits.session) && (
                 <OverlayMetric
                   label={msg('sessionLimit')}
-                  limit={usage.session}
+                  limit={limits.session}
                   now={now}
                   percentageDisplay={percentageDisplay}
                 />
               )}
-              {isLimitAvailable(usage.weekly) && (
+              {isLimitAvailable(limits.weekly) && (
                 <OverlayMetric
                   label={msg('weeklyLimit')}
-                  limit={usage.weekly}
+                  limit={limits.weekly}
                   now={now}
                   percentageDisplay={percentageDisplay}
                 />

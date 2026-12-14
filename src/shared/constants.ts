@@ -18,6 +18,9 @@ export const STORAGE_KEYS = {
   /** User-dragged overlay position (`{ top, right }` in px from the viewport edges). */
   claudeOverlayPosition: 'claude_overlay_position',
   codexOverlayPosition: 'codex_overlay_position',
+  geminiOverlayEnabled: 'gemini_overlay_enabled',
+  geminiOverlayCollapsed: 'gemini_overlay_collapsed',
+  geminiOverlayPosition: 'gemini_overlay_position',
   glmApiKey: 'glm_api_key',
   opencodeApiKey: 'opencode_api_key',
   /** User-configurable display, badge, and overlay preferences. */

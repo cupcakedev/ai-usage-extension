@@ -23,6 +23,15 @@ usage limits in automatic mode. It defaults to five minutes and follows the
 user's configured interval. Manual mode removes this alarm and fetches usage
 only when the user presses Refresh or saves a new provider credential.
 
+## scripting
+
+Used only to register the on-page usage overlay for gemini.google.com after the
+user grants that optional site access. The overlay is the same read-only
+capsule shown on claude.ai and chatgpt.com; it is registered with
+`chrome.scripting.registerContentScripts` rather than declared in the manifest
+so that Gemini access stays optional, and it is unregistered when that access
+is removed. No script is ever injected into any other page.
+
 ## cookies
 
 Used to read the `lastActiveOrg` cookie from Claude and the `kimi-auth` cookie
@@ -142,5 +151,7 @@ Used to load the signed-in Gemini app page once per refresh to read its
 anti-forgery token and account address, then to call the same read-only quota
 request the Gemini usage page makes, so the extension can show the 5-hour and
 weekly limits and their reset times. When several Google accounts are signed
-in, the same two requests are repeated under each account's `/u/N/` path. Existing Google cookies are sent only to
+in, the same two requests are repeated under each account's `/u/N/` path.
+The same access lets the on-page overlay show these limits beside the Gemini
+message composer. Existing Google cookies are sent only to
 gemini.google.com, and no prompt, chat, or generation endpoint is ever called.

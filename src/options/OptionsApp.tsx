@@ -139,9 +139,17 @@ export const OptionsApp = () => {
           />
           <OverlaySettingsSection
             overlays={settings.overlays}
-            onOverlayChange={(provider, enabled) =>
-              updateSettings((current) => withOverlayEnabled(current, provider, enabled))
-            }
+            onOverlayChange={(provider, enabled) => {
+              if (!enabled) {
+                updateSettings((current) => withOverlayEnabled(current, provider, false));
+                return;
+              }
+              void requestProviderAccess(provider).then((granted) => {
+                if (granted) {
+                  updateSettings((current) => withOverlayEnabled(current, provider, true));
+                }
+              });
+            }}
           />
 
           <footer className="auo-footer">

@@ -9,6 +9,7 @@ import type {
   UsageState,
 } from '../shared/types';
 import { updateBadge } from './badge';
+import { syncGeminiOverlayScript } from './geminiOverlay';
 import { track } from './services/analytics';
 import { UsageService } from './services/UsageService';
 
@@ -86,6 +87,7 @@ void languageReady
 // Alarms can disappear across browser restarts or extension disable/enable.
 // Check on every worker start without postponing an existing alarm.
 void syncRefreshAlarm().catch(() => undefined);
+void syncGeminiOverlayScript().catch(() => undefined);
 
 chrome.runtime.onInstalled.addListener((details) => {
   void refreshAutomatically().catch(() => undefined);
@@ -106,7 +108,12 @@ chrome.alarms.onAlarm.addListener((alarm) => {
 });
 
 chrome.permissions.onAdded.addListener(() => {
+  void syncGeminiOverlayScript().catch(() => undefined);
   void refreshAfterInFlight().catch(() => undefined);
+});
+
+chrome.permissions.onRemoved.addListener(() => {
+  void syncGeminiOverlayScript().catch(() => undefined);
 });
 
 chrome.storage.onChanged.addListener((changes, areaName) => {

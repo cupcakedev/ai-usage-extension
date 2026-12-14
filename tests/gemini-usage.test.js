@@ -33,20 +33,17 @@ function harness({
   const chrome = { permissions: { contains: async () => granted } };
   const fetch = async (url, init = {}) => {
     requests.push({ url, init });
-    const index = Number(new URL(url).pathname.match(/^\/u\/(\d+)\//)[1]);
+    const index = Number(new URL(url).pathname.match(/^\/u\/(\d+)\//)?.[1] ?? 0);
     const account = accounts[index];
     if (url.includes('batchexecute')) {
       const body = quotas[index] ?? quota(account.session, account.weekly);
       return { ok: true, status: 200, url, text: async () => body };
     }
     if (!account && redirectBeyond) {
-      const first = accounts[0];
-      return {
-        ok: true,
-        status: 200,
-        url: 'https://gemini.google.com/app',
-        text: async () => page(first.token, first.email, first.id),
-      };
+      if (init.redirect !== 'manual') {
+        throw new TypeError('Failed to fetch: blocked by CORS policy on accounts.google.com');
+      }
+      return { ok: false, status: 0, type: 'opaqueredirect', url, text: async () => '' };
     }
     const html = pages[index] ?? (account ? page(account.token, account.email, account.id) : '');
     return { ok: true, status: 200, url, text: async () => html };
@@ -70,7 +67,7 @@ describe('gemini usage', () => {
     assert.deepEqual(structuredClone(usage.models), []);
 
     const quotaRequest = requests.find((request) => request.url.includes('batchexecute'));
-    assert.match(quotaRequest.url, /^https:\/\/gemini\.google\.com\/u\/0\//);
+    assert.match(quotaRequest.url, /^https:\/\/gemini\.google\.com\/_\/BardChatUi\//);
     const body = new URLSearchParams(quotaRequest.init.body);
     assert.equal(body.get('at'), 'tok-0');
     assert.equal(body.get('f.req'), '[[["jSf9Qc","[]",null,"generic"]]]');
@@ -90,7 +87,9 @@ describe('gemini usage', () => {
     );
     const quota1 = requests.find((r) => r.url.includes('/u/1/') && r.url.includes('batchexecute'));
     assert.equal(new URLSearchParams(quota1.init.body).get('at'), 'tok-1');
-    assert.equal(requests.filter((r) => r.url.includes('/u/2/')).length, 1);
+    const probe = requests.filter((r) => r.url.includes('/u/2/'));
+    assert.equal(probe.length, 1);
+    assert.equal(probe[0].init.redirect, 'manual');
   });
 
   it('stops when a later slot serves an account it has already seen', async () => {

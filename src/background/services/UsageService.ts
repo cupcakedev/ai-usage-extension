@@ -20,6 +20,8 @@ import {
 } from '../../shared/types';
 import { clampPercent, getUsageTone, isLimitAvailable } from '../../shared/utils';
 
+const geminiAccountPath = (account: number): string => (account > 0 ? `/u/${account}` : '');
+
 const ENDPOINTS = {
   claudeOrgs: 'https://claude.ai/api/organizations',
   claudeUsage: (orgId: string) => `https://claude.ai/api/organizations/${orgId}/usage`,
@@ -37,9 +39,9 @@ const ENDPOINTS = {
   opencodeGo: 'https://opencode.ai/zen/go/v1/usage',
   opencodeBudgets: 'https://opencode.ai/console/api/policies/current-budgets',
   opencodeBilling: 'https://opencode.ai/console/api/billing/status',
-  geminiApp: (account: number) => `https://gemini.google.com/u/${account}/app`,
+  geminiApp: (account: number) => `https://gemini.google.com${geminiAccountPath(account)}/app`,
   geminiQuota: (account: number) =>
-    `https://gemini.google.com/u/${account}/_/BardChatUi/data/batchexecute?rpcids=jSf9Qc&source-path=/usage`,
+    `https://gemini.google.com${geminiAccountPath(account)}/_/BardChatUi/data/batchexecute?rpcids=jSf9Qc&source-path=/usage`,
 } as const;
 
 const QWEN_REGIONS = [
@@ -1385,9 +1387,9 @@ export class UsageService {
       signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS),
       cache: 'no-store',
       credentials: 'include',
+      redirect: account > 0 ? 'manual' : 'follow',
     });
     if (!response.ok) return null;
-    if (account > 0 && !new URL(response.url).pathname.startsWith(`/u/${account}/`)) return null;
     return geminiPageFrom(await response.text());
   }
 

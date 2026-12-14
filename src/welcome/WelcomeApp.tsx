@@ -7,7 +7,6 @@ import { STAGE_KEYFRAMES, THEME_VARS } from './theme';
 
 export default function WelcomeApp() {
   const iconUrl = chrome.runtime.getURL('icons/icon-128.png');
-  const videoUrl = chrome.runtime.getURL('onboarding.webp');
 
   return (
     <div
@@ -25,7 +24,7 @@ export default function WelcomeApp() {
       </div>
       <main className="relative z-10 min-h-screen flex items-center justify-center px-5 py-24 sm:px-8 lg:px-12">
         <div className="welcome-stage w-full">
-          <StepPin videoUrl={videoUrl} onDone={() => window.close()} />
+          <StepPin onDone={() => window.close()} />
         </div>
       </main>
     </div>

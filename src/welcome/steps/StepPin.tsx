@@ -1,7 +1,6 @@
 import type { ReactNode } from 'react';
 
 import { msg } from '../../shared/i18n';
-import { Frame } from '../components/Frame';
 import { InstructionRow } from '../components/InstructionRow';
 
 function PuzzleIcon() {
@@ -22,9 +21,9 @@ function PuzzleIcon() {
 const withIcon = (template: string, icon: ReactNode): ReactNode[] =>
   template.split('{icon}').flatMap((part, index) => (index === 0 ? [part] : [icon, part]));
 
-export function StepPin({ videoUrl, onDone }: { videoUrl: string; onDone: () => void }) {
+export function StepPin({ onDone }: { onDone: () => void }) {
   return (
-    <div className="mx-auto grid w-full max-w-[1120px] items-center gap-10 lg:grid-cols-[410px_minmax(0,1fr)] lg:gap-16">
+    <div className="mx-auto w-full max-w-[520px]">
       <section className="flex flex-col items-start">
         <h1 className="welcome-title max-w-[560px] text-[54px] font-semibold leading-[0.98] tracking-[-1.8px] text-[var(--w-text)]">
           {msg('welcomeTitle')}
@@ -50,10 +49,6 @@ export function StepPin({ videoUrl, onDone }: { videoUrl: string; onDone: () => 
           </button>
           <span className="text-[13px] text-[var(--w-text-mute)]">{msg('welcomeCtaHint')}</span>
         </div>
-      </section>
-
-      <section className="w-full">
-        <Frame src={videoUrl} />
       </section>
     </div>
   );
